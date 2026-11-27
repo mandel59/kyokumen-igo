@@ -234,6 +234,12 @@
       "architecture": "v3",
       "title": "盤面別の固定モデル切替の比較",
       "path": "v3/2026-10-29-topology-routing/"
+    },
+    {
+      "id": "v3/2026-11-27-search-budgets",
+      "architecture": "v3",
+      "title": "探索予算の可変化と実交点数でのGNN推論",
+      "path": "v3/2026-11-27-search-budgets/"
     }
   ]
 }

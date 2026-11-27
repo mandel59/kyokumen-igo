@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "positions": 141,
+  "capped": 0,
+  "completedGames": 3,
+  "seed": 2026112720,
+  "requestedVisits": 32,
+  "budgetMs": 10,
+  "model": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+  "searchHash": "6df38760cc7b2ff74a7688d22a71e0d0ac416fb4b15618c5a0f691f1552205ca",
+  "fpu": 1,
+  "searchMode": "halving",
+  "boards": [
+    {
+      "kind": "plane",
+      "size": 7,
+      "model": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+      "attempted": 3,
+      "completed": 3,
+      "capped": 0
+    }
+  ]
+}

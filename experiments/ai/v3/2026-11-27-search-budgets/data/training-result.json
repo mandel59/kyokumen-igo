@@ -1,0 +1,231 @@
+{
+  "seed": 2026112721,
+  "epochs": 1,
+  "trainPositions": 167,
+  "validationPositions": 44,
+  "trainGames": [
+    "selfplay-df7de3ab83ce-2026112711-plane7-0-ms5-ab4d55db618ae361",
+    "selfplay-df7de3ab83ce-2026112720-plane7-0-ms10-d7db914aec5aff3a",
+    "selfplay-df7de3ab83ce-2026112720-plane7-2-ms10-a7bfd36eec7a444d"
+  ],
+  "validationGames": [
+    "selfplay-df7de3ab83ce-2026112720-plane7-1-ms10-5801bec537df61d3"
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "sampledPositions": 167,
+      "optimizerSteps": 6,
+      "trainLoss": 2.927968644810294,
+      "validationLoss": 2.2584471702575684,
+      "selectionLoss": 2.2584471702575684,
+      "learningRate": 1e-05,
+      "validation": {
+        "loss": 2.2584471702575684,
+        "unweightedLoss": 2.258447126908736,
+        "policyTop1": 0.7045454545454546,
+        "policyTop5": 1.0,
+        "policyKL": 0.26463339545510034,
+        "wdlAccuracy": 0.75,
+        "wdlBrier": 0.18329479477622293,
+        "wdlCE": 0.2695560672066428,
+        "scoreMAE": 4.991046211936257,
+        "ownershipAccuracy": 0.9002782648259943,
+        "passRecall": 1.0,
+        "passPrecision": 0.5,
+        "positions": 44,
+        "policyPositions": 44
+      },
+      "selection": {
+        "loss": 2.2584471702575684,
+        "unweightedLoss": 2.258447126908736,
+        "policyTop1": 0.7045454545454546,
+        "policyTop5": 1.0,
+        "policyKL": 0.26463339545510034,
+        "wdlAccuracy": 0.75,
+        "wdlBrier": 0.18329479477622293,
+        "wdlCE": 0.2695560672066428,
+        "scoreMAE": 4.991046211936257,
+        "ownershipAccuracy": 0.9002782648259943,
+        "passRecall": 1.0,
+        "passPrecision": 0.5,
+        "positions": 44,
+        "policyPositions": 44
+      }
+    }
+  ],
+  "device": "cpu",
+  "torchVersion": "2.14.1+cu130",
+  "learningRate": 1e-05,
+  "selectedEpoch": 1,
+  "selection": "last epoch",
+  "validationMetrics": {
+    "loss": 2.2584471702575684,
+    "unweightedLoss": 2.258447126908736,
+    "policyTop1": 0.7045454545454546,
+    "policyTop5": 1.0,
+    "policyKL": 0.26463339545510034,
+    "wdlAccuracy": 0.75,
+    "wdlBrier": 0.18329479477622293,
+    "wdlCE": 0.2695560672066428,
+    "scoreMAE": 4.991046211936257,
+    "ownershipAccuracy": 0.9002782648259943,
+    "passRecall": 1.0,
+    "passPrecision": 0.5,
+    "positions": 44,
+    "policyPositions": 44
+  },
+  "initialValidationMetrics": {
+    "loss": 2.260216236114502,
+    "unweightedLoss": 2.2602161060680044,
+    "policyTop1": 0.75,
+    "policyTop5": 1.0,
+    "policyKL": 0.268008600581776,
+    "wdlAccuracy": 0.7272727272727273,
+    "wdlBrier": 0.18260847438465466,
+    "wdlCE": 0.2681760787963867,
+    "scoreMAE": 5.0318991921164775,
+    "ownershipAccuracy": 0.9002782648259943,
+    "passRecall": 1.0,
+    "passPrecision": 0.5,
+    "positions": 44,
+    "policyPositions": 44
+  },
+  "validationBySource": {
+    "selfplay": {
+      "loss": 2.2584471702575684,
+      "unweightedLoss": 2.258447126908736,
+      "policyTop1": 0.7045454545454546,
+      "policyTop5": 1.0,
+      "policyKL": 0.26463339545510034,
+      "wdlAccuracy": 0.75,
+      "wdlBrier": 0.18329479477622293,
+      "wdlCE": 0.2695560672066428,
+      "scoreMAE": 4.991046211936257,
+      "ownershipAccuracy": 0.9002782648259943,
+      "passRecall": 1.0,
+      "passPrecision": 0.5,
+      "positions": 44,
+      "policyPositions": 44
+    }
+  },
+  "initialValidationBySource": {
+    "selfplay": {
+      "loss": 2.260216236114502,
+      "unweightedLoss": 2.2602161060680044,
+      "policyTop1": 0.75,
+      "policyTop5": 1.0,
+      "policyKL": 0.268008600581776,
+      "wdlAccuracy": 0.7272727272727273,
+      "wdlBrier": 0.18260847438465466,
+      "wdlCE": 0.2681760787963867,
+      "scoreMAE": 5.0318991921164775,
+      "ownershipAccuracy": 0.9002782648259943,
+      "passRecall": 1.0,
+      "passPrecision": 0.5,
+      "positions": 44,
+      "policyPositions": 44
+    }
+  },
+  "sampling": "uniform positions",
+  "selfplayMass": 0.7,
+  "samplesPerEpoch": 167,
+  "freshGenerationFraction": null,
+  "emaDecay": 0.0,
+  "learningRateSchedule": "constant",
+  "minimumLearningRate": 3e-05,
+  "splitManifestSha256": "7ded1854f0d8aed0aebf4e751162e8cdfaed18995de7b3840593189728c8f298",
+  "dataSources": {
+    "train": {
+      "selfplay": {
+        "positions": 167,
+        "games": 3
+      }
+    },
+    "validation": {
+      "selfplay": {
+        "positions": 44,
+        "games": 1
+      }
+    }
+  },
+  "policyTemperature": 1.0,
+  "minimumPolicyConfidence": 0.0,
+  "policyAnchorSha256": null,
+  "policyAnchorWeight": 0.0,
+  "curveAnchorSha256": null,
+  "curveAnchorWeight": 0.0,
+  "auxiliarySoftPolicy": null,
+  "trainable": "all",
+  "trainableParameters": 120905,
+  "normalTraining": false,
+  "normalSelection": false,
+  "normalizePolicy": false,
+  "checkpointEvery": 0,
+  "balanceGenerations": false,
+  "policySurpriseFraction": 0.0,
+  "refreshPolicySurprise": false,
+  "requireValidationPolicy": false,
+  "selectionMetrics": {
+    "loss": 2.2584471702575684,
+    "unweightedLoss": 2.258447126908736,
+    "policyTop1": 0.7045454545454546,
+    "policyTop5": 1.0,
+    "policyKL": 0.26463339545510034,
+    "wdlAccuracy": 0.75,
+    "wdlBrier": 0.18329479477622293,
+    "wdlCE": 0.2695560672066428,
+    "scoreMAE": 4.991046211936257,
+    "ownershipAccuracy": 0.9002782648259943,
+    "passRecall": 1.0,
+    "passPrecision": 0.5,
+    "positions": 44,
+    "policyPositions": 44
+  },
+  "initialSelectionMetrics": {
+    "loss": 2.260216236114502,
+    "unweightedLoss": 2.2602161060680044,
+    "policyTop1": 0.75,
+    "policyTop5": 1.0,
+    "policyKL": 0.268008600581776,
+    "wdlAccuracy": 0.7272727272727273,
+    "wdlBrier": 0.18260847438465466,
+    "wdlCE": 0.2681760787963867,
+    "scoreMAE": 5.0318991921164775,
+    "ownershipAccuracy": 0.9002782648259943,
+    "passRecall": 1.0,
+    "passPrecision": 0.5,
+    "positions": 44,
+    "policyPositions": 44
+  },
+  "selectionCorpusSha256": "80a919fb87d9b7e4ace89a17f208ff535d728d5154751f8c34cd554e3bb00ddd",
+  "initialValidationGroups": null,
+  "validationGroups": null,
+  "dataSha256": {
+    "tools/ai-gnn/target/budget-pilot-20261127/reanalysis-t2.jsonl.gz": "d80e223d870ddc0a97c4177511aa23be223bc4c923bb6b9d2783e10e1e12c5cf",
+    "tools/ai-gnn/target/budget-pilot-20261127/combined.jsonl": "68d85990f24e621e13f0c9629a7103b6ec4270c1149046ff797808df4d21bc7b"
+  },
+  "architecture": "v3",
+  "featureVersion": 1,
+  "points": 160,
+  "channels": 32,
+  "globals": 8,
+  "hidden": 64,
+  "blocks": 6,
+  "parameters": 120905,
+  "model": "model.onnx",
+  "sha256": "818b37920061dbad4b74ffb905914cf8446982952ed4e8a63939f1faf0155a7e",
+  "status": "experimental",
+  "accepted": false,
+  "compact": {
+    "model": "compact.onnx",
+    "sourceSha256": "818b37920061dbad4b74ffb905914cf8446982952ed4e8a63939f1faf0155a7e",
+    "sha256": "7fd5b374329c5af5b5fc3353ff3cdb3820b951a46af908246b92ef7b609f115f"
+  },
+  "webgpu": {
+    "formatVersion": 1,
+    "model": "weights.f32",
+    "sha256": "76185595405bbf99abb881252822a68f1aca4a279a1933cae3f33dbe85f38466",
+    "sourceSha256": "818b37920061dbad4b74ffb905914cf8446982952ed4e8a63939f1faf0155a7e"
+  }
+}

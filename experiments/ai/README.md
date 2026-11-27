@@ -92,3 +92,5 @@
 - [新規平面教師データ追加の比較](v3/2026-10-28-fresh-data-study/README.md)
 - [曲面保持とcompleted-Q教師の比較](v3/2026-10-29-curve-retention/README.md)
 - [盤面別の固定モデル切替の比較](v3/2026-10-29-topology-routing/README.md)
+
+[探索予算の可変化と実交点数でのGNN推論](v3/2026-11-27-search-budgets/README.md)では、ブラウザーの応答時間、難易度別・同時間の対戦、自己対局から再学習までを検証しました。

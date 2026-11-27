@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-11-27-search-budgets",
+  "architecture": "v3",
+  "title": "探索予算の可変化と実交点数でのGNN推論",
+  "source": {
+    "baseCommit": "aff06e754112c530addbaabb7d3e8b1ad2cdcece",
+    "comparison": "b865784b8cb8699c14fe0aa4d37b7aa9a491a25d",
+    "uiCommit": "afe0859a92cad182d36e39e6196cc33cd599a11c"
+  },
+  "variants": [
+    "deployed-v3",
+    "cached-root",
+    "compact-cpu",
+    "narrow-root-16",
+    "16/64/256 visits"
+  ],
+  "result": {
+    "path": "data/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/audit.mjs",
+      "sha256": "9f468ccd2c67ec92e4ad4909c3b8d962bcbd1ab592fc9fa7fb3734f102ac3ef5"
+    },
+    {
+      "path": "data/baseline.wasm",
+      "sha256": "4c7fa7d7c3df631b8af43eb921459312b938cc8d2a11ec6d054ca042bdbc1020"
+    },
+    {
+      "path": "data/bench-compact.mjs",
+      "sha256": "9a4bfcd67ade4ae7be4f49493683fb05bdc70a1bd67e4b14d76c9ebf0b7843d9"
+    },
+    {
+      "path": "data/browser-pilot.mjs",
+      "sha256": "5ed44b35db5f5cfc629f02f7b86e036a6c82cae49551fb1ffe0e77a476bb2479"
+    },
+    {
+      "path": "data/browser-regression.json",
+      "sha256": "a27e8caa76d0af2caf52d4a8bf6562c3ea97d298eaaaf6a69030ac21943ced10"
+    },
+    {
+      "path": "data/combined-report.json",
+      "sha256": "4548c082b50273428e5fd5fa892da7448e39a9aa512efadefdda67174bc4c8dc"
+    },
+    {
+      "path": "data/combined.jsonl.gz",
+      "sha256": "01c2a71a39f2b83b276e9c1bf8555eb2cebb2675ee0422e59c5865766320efbc"
+    },
+    {
+      "path": "data/compact-cpu.json",
+      "sha256": "bf915c01ed56ba7cf1a188adadec4de226818bb794ec37dfe287fdaba62afb88"
+    },
+    {
+      "path": "data/compact.py",
+      "sha256": "37de61f6ed7da7ce98eb3b0307afc146fccdce8e67d1481f572d4bd7a0e93beb"
+    },
+    {
+      "path": "data/conditions.json",
+      "sha256": "ab1019e4ec4adc59d7f2a08dc05019108437bdc5c77d59cca28adaa8f79174d6"
+    },
+    {
+      "path": "data/deep-standard.json",
+      "sha256": "1d6c702a7456c456a855ca73bb704257751f1345902da5be462bd5c673bbc230"
+    },
+    {
+      "path": "data/edge-300ms.json",
+      "sha256": "4e0c2c85122abe3e20ffe7307d1d8780ede5ad8ccad178b666d184a8f28ee5a0"
+    },
+    {
+      "path": "data/edge-compact.json",
+      "sha256": "4b1a770ff5571aff5c78b425a687783a8d7988a6e9234e17bf88c9fae19b5043"
+    },
+    {
+      "path": "data/edge-wasm.json",
+      "sha256": "3b892d086721cfaf5ac2bcaa8071c41db55fdc58a82c20617a6daf9b0283e42a"
+    },
+    {
+      "path": "data/mobile-smoke.json",
+      "sha256": "85662fea6f9e64e856803f1fb0971122135fbdc9bf4b7a70552393141eea2de3"
+    },
+    {
+      "path": "data/mobile-smoke.mjs",
+      "sha256": "93695f3f7089b18cc58439bbeceb4d918436f680f3d906cc8549e3fc0a0c9fe7"
+    },
+    {
+      "path": "data/narrow.wasm",
+      "sha256": "a732820c5f7f452941c30eefe3d10ae9ff2e2772bf488f460dfcf9273911b66e"
+    },
+    {
+      "path": "data/reanalysis-report.json",
+      "sha256": "50f0322fe032e74ba91cf195377999ff22e66bcec70b6b315af133d515f4d16d"
+    },
+    {
+      "path": "data/reanalysis-t2.jsonl.gz",
+      "sha256": "d80e223d870ddc0a97c4177511aa23be223bc4c923bb6b9d2783e10e1e12c5cf"
+    },
+    {
+      "path": "data/selfplay-report.json",
+      "sha256": "04e848b748b864d21cd0b85c56fce1d4065d4d2098b4c9ac931e4e75fed6e2b1"
+    },
+    {
+      "path": "data/selfplay.jsonl.gz",
+      "sha256": "2945eb551da0ce99c1d9921e2e5263960a044ff62c8629f478cbd14170f48bc7"
+    },
+    {
+      "path": "data/standard-easy.json",
+      "sha256": "3e779e149991af3ce146cb362c02a5398d137137d6507240704eaa1e7a122827"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "61b53800efa3fe454c30057fcc74da4c648050cc12193a616e4b2ab148b2ba2b"
+    },
+    {
+      "path": "data/training-result.json",
+      "sha256": "295e43f809154e75a93bd27ef5803e5a72d1162e5520f210a673184f70eb2c49"
+    },
+    {
+      "path": "data/width-match.json",
+      "sha256": "35f215e41cd4ba0a362c9a9c613fd7378a3542be5c273256bf4c770dfe9bd6be"
+    }
+  ]
+}

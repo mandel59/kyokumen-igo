@@ -1,0 +1,72 @@
+{
+  "baseCommit": "b865784b8cb8699c14fe0aa4d37b7aa9a491a25d",
+  "implementation": "aff06e754112c530addbaabb7d3e8b1ad2cdcece",
+  "node": "v26.13.0",
+  "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "hashes": {
+    "dist/ai-v3.wasm": "6df38760cc7b2ff74a7688d22a71e0d0ac416fb4b15618c5a0f691f1552205ca",
+    "dist/models/v3/model.onnx": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+    "dist/models/v3/compact.onnx": "98bdb6e19595a8cd62afebe94cd6a1911b2faa5682b0357ce52e207ed3d2a27f",
+    "dist/models/v3/plane/model.onnx": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+    "dist/models/v3/plane/compact.onnx": "5af9762344db7ead6c0cbae1b9589d32315261f3a8f5cadf56efbe0abf6754ac",
+    "experiments/ai/v3/2026-11-27-search-budgets/data/narrow.wasm": "a732820c5f7f452941c30eefe3d10ae9ff2e2772bf488f460dfcf9273911b66e"
+  },
+  "fixedVisitMatch": {
+    "backend": "native ONNX CPU; current topology routing and FPU 1; finite root halving; two shared four-move opening pairs per board; komi 6.5",
+    "timing": "Different experiments may overlap. Native match time is not a performance measurement.",
+    "budgets": [
+      [
+        16,
+        16
+      ],
+      [
+        64,
+        16
+      ],
+      [
+        256,
+        64
+      ]
+    ],
+    "seeds": [
+      20261127,
+      2026112713,
+      2026112714
+    ]
+  },
+  "widthVariant": {
+    "source": "aff06e754112c530addbaabb7d3e8b1ad2cdcece",
+    "files": [
+      "tools/ai-tuner/src/mcts.rs"
+    ],
+    "replace": "active.truncate(HALVING_ACTIONS.min",
+    "with": "let width = if self.root_budget <= 16 { 4 } else { HALVING_ACTIONS };\\n            active.truncate(width.min",
+    "otherRustSources": "identical to final commit",
+    "artifact": "narrow.wasm",
+    "baselineWasmCommit": "b865784b8cb8699c14fe0aa4d37b7aa9a491a25d"
+  },
+  "browserPilot": {
+    "timing": "Warm sequential requests in one desktop Edge module Worker, native browser WASM backend, wall time around chooseMove, including root work and worker yields. Excludes model initialization and UI delay.",
+    "fixedVisit": 64,
+    "repeats": 4,
+    "operatingSystems": "Windows desktop; mobile UI tested with a separate emulated Pixel 7 profile.",
+    "stages": {
+      "edge-wasm.json": "Base versus cached root, progress counters and batched scheduling, original fixed-shape ONNX.",
+      "edge-compact.json": "Base versus cached root/scheduling plus compact ONNX. Intermediate WASM also exposed an unused limited-PUCT export. Both players use finite halving for these matches.",
+      "edge-300ms.json": "Pinned final implementation against base, separate seed, three middle-size boards; maximum 256 visits."
+    }
+  },
+  "trainingSmoke": {
+    "epochs": 1,
+    "seed": 2026112721,
+    "learningRate": 0.00001,
+    "board": "plane7",
+    "newCheckpointInstalled": false,
+    "inputs": [
+      "reanalysis-t2.jsonl.gz",
+      "combined.jsonl.gz"
+    ],
+    "sourceCheckpoint": "tools/ai-gnn/target/fresh-data-study-20261028/NewData-r0-model/weights.pt",
+    "checkpointSha256": "fa89ab9c30a414249fbcc55b4a0b31212eb44bda78e65285195c6d2f9baa1bc9"
+  }
+}

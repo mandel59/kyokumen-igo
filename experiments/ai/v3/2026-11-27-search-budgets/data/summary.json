@@ -1,0 +1,106 @@
+{
+  "matches": {
+    "width-match": {
+      "wins": 16,
+      "losses": 20,
+      "draws": 0,
+      "paired95": [
+        0.3611111111111111,
+        0.5277777777777778
+      ]
+    },
+    "standard-easy": {
+      "wins": 21,
+      "losses": 15,
+      "draws": 0,
+      "paired95": [
+        0.4444444444444444,
+        0.7222222222222222
+      ]
+    },
+    "deep-standard": {
+      "wins": 27,
+      "losses": 9,
+      "draws": 0,
+      "paired95": [
+        0.6944444444444444,
+        0.8055555555555556
+      ]
+    },
+    "edge-wasm": {
+      "wins": 10,
+      "losses": 8,
+      "draws": 0,
+      "paired95": null
+    },
+    "edge-compact": {
+      "wins": 8,
+      "losses": 10,
+      "draws": 0,
+      "paired95": null
+    },
+    "edge-300ms": {
+      "wins": 2,
+      "losses": 4,
+      "draws": 0,
+      "paired95": null
+    }
+  },
+  "browser": {
+    "edge-wasm": {
+      "old": {
+        "samples": 108,
+        "medianMs": 152.10000002384186,
+        "p95Ms": 165.10000002384186,
+        "matchMeanVisits": 43.47759433962264,
+        "matchMeanMs": 96.20412736133022
+      },
+      "current": {
+        "samples": 108,
+        "medianMs": 143.10000002384186,
+        "p95Ms": 156.69999992847443,
+        "matchMeanVisits": 44.591764705882355,
+        "matchMeanMs": 92.21564705876743
+      }
+    },
+    "edge-compact": {
+      "old": {
+        "samples": 108,
+        "medianMs": 153,
+        "p95Ms": 167.19999992847443,
+        "matchMeanVisits": 42.34798534798535,
+        "matchMeanMs": 96.46056165887323
+      },
+      "current": {
+        "samples": 108,
+        "medianMs": 65.79999995231628,
+        "p95Ms": 141.5,
+        "matchMeanVisits": 76.96210268948656,
+        "matchMeanMs": 95.085085576933
+      }
+    },
+    "edge-300ms": {
+      "old": {
+        "samples": 36,
+        "medianMs": 154.29999995231628,
+        "p95Ms": 161.29999995231628,
+        "matchMeanVisits": 124.86381322957199,
+        "matchMeanMs": 287.7494163452883
+      },
+      "current": {
+        "samples": 36,
+        "medianMs": 66.89999997615814,
+        "p95Ms": 92.89999997615814,
+        "matchMeanVisits": 228.69921875,
+        "matchMeanMs": 278.26367187453434
+      }
+    }
+  },
+  "training": {
+    "trainPositions": 167,
+    "validationPositions": 44,
+    "trainGames": 3,
+    "validationGames": 1,
+    "teacherPositions": 19
+  }
+}
