@@ -4,6 +4,29 @@ import {Game,createTopology} from './dist/engine.js';
 import {aiPosition,AI_BOARDS} from './dist/ai-position.js';
 import {decodeRecord} from './dist/record.js';
 import {createV3Search} from './dist/ai-v3-search.js';
+import {createVisitPacer} from './dist/ai-v3-pacing.js';
+// A rate belongs to the same game and calibrated preset only.
+{
+ const pacer=createVisitPacer(),budget={backend:'wasm',maxSimulations:256,budgetMs:100};
+ const first={kind:'plane',size:7,komi:6.5,moves:Int32Array.of(0)};
+ const next={...first,moves:Int32Array.of(0,1,2)};
+ const result={move:1,batches:5,simulations:40,elapsedMs:100};
+ assert.equal(pacer.plan(first,budget),256);
+ pacer.observe(first,result);
+ assert.equal(pacer.plan(next,budget),40);
+ pacer.observe(next,{...result,move:3,simulations:80});
+ assert.equal(pacer.plan({...first,moves:Int32Array.of(0,1,2,3,4)},budget),56);
+ for(const pos of [first,{...next,komi:0.5},{...next,kind:'torus'},{...next,size:9},{...next,moves:Int32Array.of(0,5,2)}]){
+  pacer.plan(first,budget);pacer.observe(first,result);assert.equal(pacer.plan(pos,budget),256);
+ }
+ for(const change of [{backend:'webgpu'},{budgetMs:300},{maxSimulations:64},{maxSimulations:undefined},{budgetMs:undefined}]){
+  pacer.plan(first,budget);pacer.observe(first,result);
+  const other={...budget,...change};assert.equal(pacer.plan(next,other),other.maxSimulations);
+  assert.equal(pacer.plan(next,budget),256);
+ }
+ pacer.plan(first,budget);pacer.observe(first,{...result,batches:1});
+ assert.equal(pacer.plan(next,budget),256);
+}
 const ai=await createV3Search({load:async()=>readFileSync(process.env.V3_TEST_WASM??new URL('./dist/ai-v3.wasm',import.meta.url))});
 const fixture=(kind,size,moves,komi=6.5)=>{
  const game=new Game(createTopology(kind,size),komi);

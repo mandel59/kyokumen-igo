@@ -1,6 +1,6 @@
 // Calibrated for the combined 100 ms / 256-visit preset on the WASM backend.
 export function createVisitPacer(){
- let previous;
+ let previous,enabled=false;
  function continues(position){
   return previous && position.kind===previous.kind && position.size===previous.size &&
    position.komi===previous.komi && position.moves.length===previous.history.length+1 &&
@@ -8,7 +8,8 @@ export function createVisitPacer(){
  }
  return {
   plan(position,{backend,maxSimulations,budgetMs}){
-   if(backend!=='wasm'||maxSimulations!==256||budgetMs!==100){
+   enabled=backend==='wasm'&&maxSimulations===256&&budgetMs===100;
+   if(!enabled){
     previous=undefined;
     return maxSimulations;
    }
@@ -17,6 +18,7 @@ export function createVisitPacer(){
    return rate===undefined?maxSimulations:Math.min(maxSimulations,Math.max(8,8*Math.round(rate*budgetMs*1.05/8)));
   },
   observe(position,result){
+   if(!enabled)return;
    let rate=previous?.rate;
    if(result.batches>=3){
     const observed=result.simulations/Math.max(1,result.elapsedMs);

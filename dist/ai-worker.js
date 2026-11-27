@@ -32,7 +32,7 @@ self.onmessage=({data})=>{
       if(v3&&!v3Failed){
         try{
           const result=await v3.chooseMove(data.position,{seed:(Math.random()*4294967296)>>>0,maxSimulations:visits||undefined,budgetMs:time||undefined});
-          searchStats={requestedVisits:visits||null,budgetMs:time||null,elapsedMs:result.elapsedMs,stopReason:result.stopReason};
+          searchStats={requestedVisits:visits||null,plannedVisits:result.plannedVisits??null,budgetMs:time||null,elapsedMs:result.elapsedMs,stopReason:result.stopReason};
           move=result.move;simulations=result.simulations;backend=result.backend;modelSha256=result.modelSha256;
         }catch(error){
           if(error?.message==='v3 cancelled'||generation!==v3Generation)return;

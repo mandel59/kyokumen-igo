@@ -35,7 +35,7 @@ export async function createV3AI(options={}){
   search.submit(leaves,await inference.evaluate(leaves,adjacencyForPosition(warm)));
   search.cancel();
  }catch(error){search.dispose();await inference?.dispose();throw error;}
- const pacer=options.adaptiveBudget?createVisitPacer():null;
+ const pacer=options.adaptiveBudget===false?null:createVisitPacer();
  let cancelled=0,busy=false;
  return {
   get backend(){return 'v3-'+inference.backend;},
@@ -49,8 +49,8 @@ export async function createV3AI(options={}){
      maxSimulations:visitLimit,budgetMs,start,yieldToWorker:true,stopOnForcedMove:true,
      checkCancelled(){if(generation!==cancelled)throw Error('v3 cancelled');}
     });
-    if(pacer&&inference.backend==='wasm'&&maxSimulations===256&&budgetMs===100)pacer.observe(position,result);
-    return {...result,backend:this.backend};
+    pacer?.observe(position,result);
+    return {...result,plannedVisits:visitLimit,backend:this.backend};
    }finally{search.cancel();busy=false;}
   },
   cancel(){cancelled++;search.cancel();},

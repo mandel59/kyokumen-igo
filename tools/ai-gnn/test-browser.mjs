@@ -230,7 +230,30 @@ try{
     productionTurns.push({kind,size,...production});
    }
   }finally{worker.terminate();}
-  return {cpu,gpu,production:productionTurns[0],productionTurns};
+  const pacedWorker=new Worker(base+'/dist/ai-worker.js?ai=v3&backend=wasm',{type:'module'});
+  const {Game,createTopology}=await import(base+'/dist/engine.js');
+  const {aiPosition}=await import(base+'/dist/ai-position.js');
+  const game=new Game(createTopology('plane',7),6.5),initial=aiPosition(game);
+  const ask=(id,position)=>new Promise((resolve,reject)=>{
+   pacedWorker.onmessage=({data})=>{if(data.id===id)data.error?reject(Error(data.error)):resolve(data);};
+   pacedWorker.onerror=e=>reject(Error(e.message));
+   pacedWorker.postMessage({id,position,searchPrefs:{visits:256,time:100}});
+  });
+  let pacedTurns;
+  try{
+   const first=await ask(1,initial);
+   if(!(first.move===null?game.pass():game.play(first.move)).ok)throw Error('Illegal first move');
+   game.play(Array.from(game.board.keys()).find(p=>game.analyze(p).ok));
+   const second=await ask(2,aiPosition(game)),restart=await ask(3,initial);
+   pacedTurns=[first,second,restart];
+   if(pacedTurns.some(t=>t.backend!=='v3-wasm'||t.searchStats.requestedVisits!==256||t.simulations>t.searchStats.plannedVisits)||
+    first.searchStats.plannedVisits!==256||restart.searchStats.plannedVisits!==256)throw Error('Worker pacing reset or cap regression');
+   if(first.simulations>=18){
+    const expected=Math.max(8,Math.min(256,8*Math.round(first.simulations/Math.max(1,first.searchStats.elapsedMs)*105/8)));
+    if(second.searchStats.plannedVisits!==expected)throw Error('Worker pacing did not use its preceding turn');
+   }
+  }finally{pacedWorker.terminate();}
+  return {cpu,gpu,production:productionTurns[0],productionTurns,pacedTurns};
  },base);
  for(const backend of ['cpu','gpu'])for(const [key,difference]of Object.entries(result[backend].differences))assert.ok(difference<1e-3,backend+' '+key+': '+difference);
  assert.equal(result.cpu.selected,'wasm');assert.equal(result.gpu.selected,'webgpu');
