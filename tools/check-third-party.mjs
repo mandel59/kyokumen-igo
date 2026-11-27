@@ -33,8 +33,11 @@ if(process.argv.includes('--prepared')){
  const vendor='dist/vendor/onnxruntime/',npm='tools/ai-gnn/node_modules/onnxruntime-web/';
  for(const [copy,original]of [['LICENSE','onnxruntime-LICENSE.txt'],['ThirdPartyNotices.txt','onnxruntime-ThirdPartyNotices.txt']])
   assert.deepEqual(read(vendor+copy),read('dist/licenses/'+original));
- for(const file of ['ort.webgpu.min.mjs','ort.wasm.min.mjs','ort-wasm-simd-threaded.mjs','ort-wasm-simd-threaded.asyncify.mjs'])
-  assert.deepEqual(read(vendor+file),read(npm+'dist/'+file));
+ for(const file of ['ort.webgpu.min.mjs','ort.wasm.min.mjs','ort-wasm-simd-threaded.mjs','ort-wasm-simd-threaded.asyncify.mjs']){
+  const upstream=read(npm+'dist/'+file);
+  assert.deepEqual(read(vendor+file),upstream);
+  assert.deepEqual(read(vendor+file.replace(/\.mjs$/,'.js')),upstream);
+ }
  for(const variant of ['', '.asyncify']){
   const file='ort-wasm-simd-threaded'+variant+'.wasm';assert.deepEqual(gunzipSync(read(vendor+file+'.gz')),read(npm+'dist/'+file));
  }

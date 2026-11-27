@@ -64,7 +64,7 @@ async function loadRuntimeBinary(variant){
 }
 export async function createV3Inference({
  manifestURL=new URL('./models/v3/manifest.json',import.meta.url),manifest:prefetchedManifest,expectedModelSha256,backend='auto',batchSize=8,accelerator=true,probeReadback=true,
- importRuntime=variant=>variant==='wasm'?import('./vendor/onnxruntime/ort.wasm.min.mjs'):import('./vendor/onnxruntime/ort.webgpu.min.mjs'),
+ importRuntime=variant=>variant==='wasm'?import('./vendor/onnxruntime/ort.wasm.min.js'):import('./vendor/onnxruntime/ort.webgpu.min.js'),
 }={}) {
  if(!['auto','webgpu','wasm'].includes(backend)||![1,4,8].includes(batchSize))throw new Error('Invalid v3 inference options');
  manifestURL=new URL(manifestURL,import.meta.url);
@@ -123,7 +123,9 @@ export async function createV3Inference({
  bytes??=await modelBytes(manifest);
  const boardCache={};
  const variant=selected==='wasm'?'wasm':'asyncify',ort=await importRuntime(variant);
- ort.env.wasm.wasmPaths=new URL('./vendor/onnxruntime/',import.meta.url).href;
+ // Some static servers send .mjs as text/plain. Both ES module imports must use a JS MIME type.
+ const glue=variant==='wasm'?'ort-wasm-simd-threaded.js':'ort-wasm-simd-threaded.asyncify.js';
+ ort.env.wasm.wasmPaths={mjs:new URL('./vendor/onnxruntime/'+glue,import.meta.url).href};
  ort.env.wasm.wasmBinary=await loadRuntimeBinary(variant);
  ort.env.wasm.numThreads=1; // No cross-origin isolation requirement.
  let session,disposed=false,evaluating=false,gpuInputs=null,lastAdjacency=null;

@@ -16,7 +16,9 @@ mkdirSync(target,{recursive:true});mkdirSync(vendor,{recursive:true});
 writeFileSync(new URL('topologies.json',target),JSON.stringify(AI_BOARDS.map(([kind,size])=>({kind,size,neighbors:createTopology(kind,size).neighbors}))));
 for(const file of ['ort.webgpu.min.mjs','ort.wasm.min.mjs',
  'ort-wasm-simd-threaded.asyncify.mjs','ort-wasm-simd-threaded.mjs']) {
- copyFileSync(new URL('node_modules/onnxruntime-web/dist/'+file,import.meta.url),new URL(file,vendor));
+ const upstream=new URL('node_modules/onnxruntime-web/dist/'+file,import.meta.url);
+ copyFileSync(upstream,new URL(file,vendor)); // Older app versions and archived benchmarks use .mjs URLs.
+ copyFileSync(upstream,new URL(file.replace(/\.mjs$/,'.js'),vendor));
 }
 for(const variant of ['', '.asyncify']){
  const file='ort-wasm-simd-threaded'+variant+'.wasm';

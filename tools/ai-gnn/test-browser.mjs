@@ -15,7 +15,8 @@ const wasmArgument=process.argv.indexOf('--wasm');
 if(wasmArgument>=0&&!process.argv[wasmArgument+1])throw new Error('--wasm requires a search binary');
 const wasmBytes=wasmArgument>=0?readFileSync(resolve(process.argv[wasmArgument+1])):null;
 const golden=readFileSync(modelArgument>=0?resolve(modelDirectory,'golden.json'):resolve(root,'tests/fixtures/ai/v3-golden.json'));
-const mime={'.js':'text/javascript','.mjs':'text/javascript','.wasm':'application/wasm','.json':'application/json','.html':'text/html','.css':'text/css','.onnx':'application/octet-stream'};
+// Match the Windows Python static server: ES modules served as .mjs cannot execute as text/plain.
+const mime={'.js':'text/javascript','.mjs':'text/plain','.wasm':'application/wasm','.json':'application/json','.html':'text/html','.css':'text/css','.onnx':'application/octet-stream'};
 const server=createServer((req,res)=>{
  try{
   const name=new URL(req.url,'http://localhost').pathname;
