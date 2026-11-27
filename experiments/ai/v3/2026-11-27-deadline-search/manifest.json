@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-11-27-deadline-search",
+  "architecture": "v3",
+  "title": "時間制限付きの探索配分と確定手の早期終了",
+  "source": {
+    "baseCommit": "4dd59c34bff30900c9c9e2078096648473385229",
+    "trialCommit": "00bea3ade821b2637baaa06dc56c975e922702dc",
+    "implementationCommit": "fe3c5f185c088006d4827bf4bc38cd5f464cc842"
+  },
+  "variants": [
+    "baseline",
+    "paced",
+    "puct",
+    "visited",
+    "application pacing",
+    "forced action"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "9273aedda324137c437a79b532682cfd27ac2587314325d38e55dd1255956605"
+  },
+  "result": {
+    "path": "data/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/application-application.json",
+      "sha256": "b569c7872c7a0e64766e38fe76172de164027a6f8239d5ed4e75de5e8bf191a9"
+    },
+    {
+      "path": "data/application-build.json",
+      "sha256": "735395a415c71772e0eb0bccaa56a28720d9071f984d1d2585a4911bcbf9e5d3"
+    },
+    {
+      "path": "data/application-plan.json",
+      "sha256": "0ad19ced975c8a6e8d5fa3d2e1195ddd12b1024f1df2fca70091171774de692c"
+    },
+    {
+      "path": "data/audit.mjs",
+      "sha256": "67981b8703ca60513bc54bb16ed69ba04d408442db4b41462786b9e578d53e63"
+    },
+    {
+      "path": "data/browser-baseline.json",
+      "sha256": "ab8a1ee0957cc7a9f503bfd5ec61b8b7d9404f94e5bb06cbff60b929e10ff079"
+    },
+    {
+      "path": "data/browser-regression.json",
+      "sha256": "fa8ca1c23b2a432e446f13e8b4168503d141519a41cf18234b9450e949576019"
+    },
+    {
+      "path": "data/forced-profile.mjs",
+      "sha256": "743306bfa916c60835bde6ca0a7ee4ddb1b0d852e004c4e110daee67dfd5444a"
+    },
+    {
+      "path": "data/forced.json",
+      "sha256": "3d068d789d4a43e36c13d625fc702f15ae24eb8014eb00223ef01b21515eb8e9"
+    },
+    {
+      "path": "data/holdout-paced.json",
+      "sha256": "3735f69474d7998b4739f4c79cc85934d837010de392cf1a4bc222ae282d3d21"
+    },
+    {
+      "path": "data/mobile-smoke.json",
+      "sha256": "bce280a0a538b9479077f58363f35961e2a5537e1910c6ca7ff52912eca46bfb"
+    },
+    {
+      "path": "data/screen-paced.json",
+      "sha256": "57710bd7ab559b2b143dbe08b1cd9c4cf1cae163086462ceda4c41862450e2fa"
+    },
+    {
+      "path": "data/screen-puct.json",
+      "sha256": "d5c9c15e1a4a1027d8c39efda8987d6ea64f9c0218a1db35283e89378a24b17c"
+    },
+    {
+      "path": "data/screen-visited.json",
+      "sha256": "4160f53153afc7b7468be73ed882377ebb179b1377f1e2e91d5d18443c891cc0"
+    },
+    {
+      "path": "data/study.mjs",
+      "sha256": "871d4cd1e9546ef4b9897de29005cf47c5ed219a1cbf365d61960dbd6ceac59d"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "1092f84c4179fb4d1f63570e59640fa22355d852e28520be84cc1bf4fb22179d"
+    }
+  ]
+}

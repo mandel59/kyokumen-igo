@@ -1,0 +1,37 @@
+{
+  "browser": "158.0.4370.45",
+  "profile": "Pixel 7 emulation, 360x640, desktop Edge",
+  "moves": "4 手",
+  "result": "終局 · 面積方式｜黒 1 / 白 7.5（コミ込み）。死に石の判定なし。",
+  "turns": [
+    {
+      "id": 1,
+      "move": 93,
+      "backend": "v3-wasm",
+      "simulations": 57,
+      "searchStats": {
+        "requestedVisits": null,
+        "plannedVisits": null,
+        "budgetMs": 100,
+        "elapsedMs": 92,
+        "stopReason": "time"
+      },
+      "modelSha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af"
+    },
+    {
+      "id": 2,
+      "move": null,
+      "backend": "v3-wasm",
+      "simulations": 1,
+      "searchStats": {
+        "requestedVisits": null,
+        "plannedVisits": null,
+        "budgetMs": 100,
+        "elapsedMs": 2.8000000715255737,
+        "stopReason": "forced-move"
+      },
+      "modelSha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af"
+    }
+  ],
+  "errors": []
+}

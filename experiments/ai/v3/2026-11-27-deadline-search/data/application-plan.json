@@ -1,0 +1,10 @@
+{
+  "base": "4dd59c34bff30900c9c9e2078096648473385229",
+  "seed": 27112751,
+  "boards": "all",
+  "pairs": 2,
+  "budgetMs": 100,
+  "maxVisits": 256,
+  "policy": "Use the actual application player with no estimate on the first move, learn an EWMA only on consecutive turns of the same game. Both arms use the forced-move shortcut. No synthetic calibration. Separate player per side, one empty-board 32-visit call per board for both players to load the model, discarded by pacer. New openings and seeds. All other conditions use the existing visit cap.",
+  "adoption": "Apply the same five holdout gates. If any gate fails, retain the forced-action improvement only and archive the candidate source."
+}

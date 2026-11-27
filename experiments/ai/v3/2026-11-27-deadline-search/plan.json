@@ -1,0 +1,28 @@
+{
+  "base": "4dd59c34bff30900c9c9e2078096648473385229",
+  "maxVisits": 256,
+  "screen": {
+    "seed": 27112731,
+    "budgetMs": 65,
+    "pairs": 2,
+    "boards": [
+      "sphere3",
+      "torus7",
+      "plane7"
+    ],
+    "variants": [
+      "paced",
+      "puct",
+      "visited"
+    ]
+  },
+  "holdout": {
+    "seed": 27112732,
+    "budgetMs": 100,
+    "pairs": 2,
+    "boards": "all"
+  },
+  "selection": "Most points in 12 complete development games; ties follow listed order. Evaluate that one candidate on holdout even if the development result is inconclusive. No tuning after selection.",
+  "adoption": "At least 21/36, board-stratified paired bootstrap lower 95% bound above 0.50, at least 1/4 on each board and warm turn p95 <= baseline p95 * 1.10 + 3ms. Incomplete games disqualify. Conditions apply only to combined time + visits.",
+  "forced": "Independent behavior-preserving optimization for timed play if the root has exactly one surviving action. Require parity of action and policy on all 9 geometries; keep fixed visits/training unchanged."
+}

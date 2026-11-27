@@ -1,0 +1,464 @@
+{
+  "screen": {
+    "paced": {
+      "games": 12,
+      "completed": 12,
+      "capped": 0,
+      "wins": 5,
+      "draws": 0,
+      "losses": 7,
+      "score": 5,
+      "boards": [
+        {
+          "board": "sphere3",
+          "games": 4,
+          "score": 2,
+          "pairScores": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "board": "torus7",
+          "games": 4,
+          "score": 2,
+          "pairScores": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "board": "plane7",
+          "games": 4,
+          "score": 1,
+          "pairScores": [
+            0.5,
+            0
+          ]
+        }
+      ],
+      "scoreRate": 0.4166666666666667,
+      "pairedBootstrap": {
+        "seed": 27112732,
+        "iterations": 10000,
+        "unit": "colour-swapped opening pair",
+        "stratifiedByBoard": true,
+        "interval95": [
+          0.3333333333333333,
+          0.5
+        ]
+      },
+      "candidate": {
+        "turns": 316,
+        "p95": 68.20000004768372,
+        "meanVisits": 84.07594936708861
+      },
+      "baseline": {
+        "turns": 314,
+        "p95": 69.29999995231628,
+        "meanVisits": 89.21656050955414
+      }
+    },
+    "puct": {
+      "games": 12,
+      "completed": 12,
+      "capped": 0,
+      "wins": 4,
+      "draws": 0,
+      "losses": 8,
+      "score": 4,
+      "boards": [
+        {
+          "board": "sphere3",
+          "games": 4,
+          "score": 1,
+          "pairScores": [
+            0.5,
+            0
+          ]
+        },
+        {
+          "board": "torus7",
+          "games": 4,
+          "score": 0,
+          "pairScores": [
+            0,
+            0
+          ]
+        },
+        {
+          "board": "plane7",
+          "games": 4,
+          "score": 3,
+          "pairScores": [
+            0.5,
+            1
+          ]
+        }
+      ],
+      "scoreRate": 0.3333333333333333,
+      "pairedBootstrap": {
+        "seed": 27112732,
+        "iterations": 10000,
+        "unit": "colour-swapped opening pair",
+        "stratifiedByBoard": true,
+        "interval95": [
+          0.16666666666666666,
+          0.5
+        ]
+      },
+      "candidate": {
+        "turns": 335,
+        "p95": 69.20000004768372,
+        "meanVisits": 86.04477611940298
+      },
+      "baseline": {
+        "turns": 340,
+        "p95": 69.09999990463257,
+        "meanVisits": 92.48235294117647
+      }
+    },
+    "visited": {
+      "games": 12,
+      "completed": 12,
+      "capped": 0,
+      "wins": 4,
+      "draws": 0,
+      "losses": 8,
+      "score": 4,
+      "boards": [
+        {
+          "board": "sphere3",
+          "games": 4,
+          "score": 2,
+          "pairScores": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "board": "torus7",
+          "games": 4,
+          "score": 2,
+          "pairScores": [
+            1,
+            0
+          ]
+        },
+        {
+          "board": "plane7",
+          "games": 4,
+          "score": 0,
+          "pairScores": [
+            0,
+            0
+          ]
+        }
+      ],
+      "scoreRate": 0.3333333333333333,
+      "pairedBootstrap": {
+        "seed": 27112732,
+        "iterations": 10000,
+        "unit": "colour-swapped opening pair",
+        "stratifiedByBoard": true,
+        "interval95": [
+          0.16666666666666666,
+          0.5
+        ]
+      },
+      "candidate": {
+        "turns": 322,
+        "p95": 69.20000004768372,
+        "meanVisits": 93.30124223602485
+      },
+      "baseline": {
+        "turns": 321,
+        "p95": 68.79999995231628,
+        "meanVisits": 91.07165109034268
+      }
+    }
+  },
+  "selected": "paced",
+  "holdout": {
+    "games": 36,
+    "completed": 36,
+    "capped": 0,
+    "wins": 23,
+    "draws": 0,
+    "losses": 13,
+    "score": 23,
+    "boards": [
+      {
+        "board": "sphere3",
+        "games": 4,
+        "score": 3,
+        "pairScores": [
+          1,
+          0.5
+        ]
+      },
+      {
+        "board": "sphere4",
+        "games": 4,
+        "score": 1,
+        "pairScores": [
+          0.5,
+          0
+        ]
+      },
+      {
+        "board": "sphere5",
+        "games": 4,
+        "score": 1,
+        "pairScores": [
+          0.5,
+          0
+        ]
+      },
+      {
+        "board": "torus7",
+        "games": 4,
+        "score": 2,
+        "pairScores": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "board": "torus9",
+        "games": 4,
+        "score": 3,
+        "pairScores": [
+          0.5,
+          1
+        ]
+      },
+      {
+        "board": "torus11",
+        "games": 4,
+        "score": 3,
+        "pairScores": [
+          1,
+          0.5
+        ]
+      },
+      {
+        "board": "plane7",
+        "games": 4,
+        "score": 4,
+        "pairScores": [
+          1,
+          1
+        ]
+      },
+      {
+        "board": "plane9",
+        "games": 4,
+        "score": 2,
+        "pairScores": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "board": "plane11",
+        "games": 4,
+        "score": 4,
+        "pairScores": [
+          1,
+          1
+        ]
+      }
+    ],
+    "scoreRate": 0.6388888888888888,
+    "pairedBootstrap": {
+      "seed": 27112733,
+      "iterations": 10000,
+      "unit": "colour-swapped opening pair",
+      "stratifiedByBoard": true,
+      "interval95": [
+        0.5555555555555556,
+        0.7222222222222222
+      ]
+    },
+    "candidate": {
+      "turns": 1614,
+      "p95": 102.5,
+      "meanVisits": 71.93494423791822
+    },
+    "baseline": {
+      "turns": 1614,
+      "p95": 104.29999995231628,
+      "meanVisits": 75.67534076827756
+    }
+  },
+  "criteria": {
+    "completed": true,
+    "points": true,
+    "lowerBound": true,
+    "everyBoard": true,
+    "latency": true
+  },
+  "application": {
+    "games": 36,
+    "completed": 36,
+    "capped": 0,
+    "wins": 23,
+    "draws": 0,
+    "losses": 13,
+    "score": 23,
+    "boards": [
+      {
+        "board": "sphere3",
+        "games": 4,
+        "score": 1,
+        "pairScores": [
+          0,
+          0.5
+        ]
+      },
+      {
+        "board": "sphere4",
+        "games": 4,
+        "score": 3,
+        "pairScores": [
+          0.5,
+          1
+        ]
+      },
+      {
+        "board": "sphere5",
+        "games": 4,
+        "score": 3,
+        "pairScores": [
+          1,
+          0.5
+        ]
+      },
+      {
+        "board": "torus7",
+        "games": 4,
+        "score": 4,
+        "pairScores": [
+          1,
+          1
+        ]
+      },
+      {
+        "board": "torus9",
+        "games": 4,
+        "score": 2,
+        "pairScores": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "board": "torus11",
+        "games": 4,
+        "score": 3,
+        "pairScores": [
+          0.5,
+          1
+        ]
+      },
+      {
+        "board": "plane7",
+        "games": 4,
+        "score": 1,
+        "pairScores": [
+          0,
+          0.5
+        ]
+      },
+      {
+        "board": "plane9",
+        "games": 4,
+        "score": 3,
+        "pairScores": [
+          0.5,
+          1
+        ]
+      },
+      {
+        "board": "plane11",
+        "games": 4,
+        "score": 3,
+        "pairScores": [
+          0.5,
+          1
+        ]
+      }
+    ],
+    "scoreRate": 0.6388888888888888,
+    "pairedBootstrap": {
+      "seed": 27112752,
+      "iterations": 10000,
+      "unit": "colour-swapped opening pair",
+      "stratifiedByBoard": true,
+      "interval95": [
+        0.5277777777777778,
+        0.75
+      ]
+    },
+    "candidate": {
+      "turns": 1673,
+      "p95": 102.10000002384186,
+      "meanVisits": 72.38912133891213
+    },
+    "baseline": {
+      "turns": 1671,
+      "p95": 104,
+      "meanVisits": 72.90544584081388
+    }
+  },
+  "applicationCriteria": {
+    "completed": true,
+    "points": true,
+    "lowerBound": true,
+    "everyBoard": true,
+    "latency": true
+  },
+  "reducedCapTurns": 355,
+  "adoptStrategy": true,
+  "forced": {
+    "positions": 876,
+    "eligible": 13,
+    "fixtures": 22,
+    "comparisons": 132,
+    "baseline": {
+      "medianVisits": 256,
+      "medianMs": 28.132499999999936,
+      "p95Ms": 30.016399999999976
+    },
+    "candidate": {
+      "medianVisits": 1,
+      "medianMs": 0.9564000000000306,
+      "p95Ms": 1.3003000000001066
+    },
+    "timeOnly": {
+      "baseline": {
+        "medianVisits": 107521,
+        "medianMs": 30.002300000000105,
+        "p95Ms": 30.020300000000134
+      },
+      "candidate": {
+        "medianVisits": 1,
+        "medianMs": 1.0162000000000262,
+        "p95Ms": 1.390100000000075
+      }
+    },
+    "combined": {
+      "baseline": {
+        "medianVisits": 256,
+        "medianMs": 0.9699999999999704,
+        "p95Ms": 2.1007999999999356
+      },
+      "candidate": {
+        "medianVisits": 1,
+        "medianMs": 0.8573999999999842,
+        "p95Ms": 1.134200000000078
+      }
+    }
+  }
+}

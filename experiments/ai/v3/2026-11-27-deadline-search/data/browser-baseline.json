@@ -1,0 +1,578 @@
+{
+  "cpu": {
+    "selected": "wasm",
+    "runtime": "wasm",
+    "adapterInfo": null,
+    "differences": {
+      "policy": 0.00000286102294921875,
+      "wdl": 9.5367431640625e-7,
+      "score": 6.332993507385254e-8,
+      "ownership": 4.76837158203125e-7
+    },
+    "coldMs": 493.6999999284744,
+    "warmBatchMs": [
+      2.200000047683716,
+      2.200000047683716,
+      2.5999999046325684,
+      2.200000047683716,
+      2
+    ],
+    "batchParity": [
+      {
+        "count": 8,
+        "maxError": 0.00000286102294921875
+      },
+      {
+        "count": 1,
+        "maxError": 0.0000019073486328125
+      },
+      {
+        "count": 4,
+        "maxError": 0.00000286102294921875
+      },
+      {
+        "count": 8,
+        "maxError": 0.00000286102294921875
+      }
+    ],
+    "planeParity": [],
+    "capacityParity": [],
+    "permutationError": 0.00000286102294921875,
+    "concurrentRejected": true,
+    "gpuChecksumFallback": false,
+    "gpuExecutionFallback": false,
+    "turns": [
+      {
+        "kind": "sphere",
+        "size": 3,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 1,
+        "simulations": 64,
+        "elapsedMs": 48.5,
+        "batches": 9
+      },
+      {
+        "kind": "sphere",
+        "size": 4,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 1.399999976158142,
+        "simulations": 64,
+        "elapsedMs": 78.19999992847443,
+        "batches": 9
+      },
+      {
+        "kind": "sphere",
+        "size": 5,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 2.100000023841858,
+        "simulations": 64,
+        "elapsedMs": 144.60000002384186,
+        "batches": 9
+      },
+      {
+        "kind": "torus",
+        "size": 7,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 0.7000000476837158,
+        "simulations": 64,
+        "elapsedMs": 37.39999997615814,
+        "batches": 9
+      },
+      {
+        "kind": "torus",
+        "size": 9,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 1,
+        "simulations": 64,
+        "elapsedMs": 62.799999952316284,
+        "batches": 9
+      },
+      {
+        "kind": "torus",
+        "size": 11,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 1.5,
+        "simulations": 64,
+        "elapsedMs": 114.90000009536743,
+        "batches": 9
+      },
+      {
+        "kind": "plane",
+        "size": 7,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 1.1999999284744263,
+        "simulations": 64,
+        "elapsedMs": 34.200000047683716,
+        "batches": 9
+      },
+      {
+        "kind": "plane",
+        "size": 9,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 1.1999999284744263,
+        "simulations": 64,
+        "elapsedMs": 51.299999952316284,
+        "batches": 9
+      },
+      {
+        "kind": "plane",
+        "size": 11,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 1.899999976158142,
+        "simulations": 64,
+        "elapsedMs": 111.90000009536743,
+        "batches": 9
+      }
+    ],
+    "cancelled": true,
+    "tactics": {
+      "pocketAvoided": 3,
+      "eyePointsAvoided": 6
+    },
+    "endgame": [
+      {
+        "ply": 164,
+        "move": 82,
+        "provenLoss": false,
+        "lossMarginLowerBound": 0,
+        "batches": 9,
+        "elapsedMs": 103.70000004768372
+      },
+      {
+        "ply": 166,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 1.5,
+        "batches": 1,
+        "elapsedMs": 2.1999999284744263
+      },
+      {
+        "ply": 168,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 1.5,
+        "batches": 1,
+        "elapsedMs": 5.399999976158142
+      },
+      {
+        "ply": 184,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 19.5,
+        "batches": 1,
+        "elapsedMs": 3
+      },
+      {
+        "ply": 210,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 45.5,
+        "batches": 1,
+        "elapsedMs": 2.5999999046325684
+      },
+      {
+        "ply": 228,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 63.5,
+        "batches": 1,
+        "elapsedMs": 2.1999999284744263
+      }
+    ],
+    "planeEndgame": [
+      {
+        "after": 149,
+        "move": null,
+        "reason": "settled-position",
+        "margin": 0.5
+      },
+      {
+        "after": 153,
+        "move": null,
+        "reason": "settled-position",
+        "margin": 0.5
+      },
+      {
+        "after": 155,
+        "move": null,
+        "reason": "settled-position",
+        "margin": 0.5
+      },
+      {
+        "after": 157,
+        "move": null,
+        "reason": "settled-position",
+        "margin": 0.5
+      }
+    ]
+  },
+  "gpu": {
+    "selected": "webgpu",
+    "runtime": "wgsl",
+    "adapterInfo": {
+      "vendor": "nvidia",
+      "architecture": "blackwell",
+      "device": "",
+      "description": ""
+    },
+    "differences": {
+      "policy": 0.000002384185791015625,
+      "wdl": 9.5367431640625e-7,
+      "score": 9.685754776000977e-8,
+      "ownership": 5.662441253662109e-7
+    },
+    "coldMs": 189,
+    "warmBatchMs": [
+      3.1999999284744263,
+      2.9000000953674316,
+      3.5,
+      3,
+      3
+    ],
+    "batchParity": [
+      {
+        "count": 8,
+        "maxError": 0.000002384185791015625
+      },
+      {
+        "count": 1,
+        "maxError": 0.0000019073486328125
+      },
+      {
+        "count": 4,
+        "maxError": 0.000002384185791015625
+      },
+      {
+        "count": 8,
+        "maxError": 0.000002384185791015625
+      }
+    ],
+    "planeParity": [
+      {
+        "size": 7,
+        "maxError": 0.000003814697265625
+      },
+      {
+        "size": 9,
+        "maxError": 0.0000019073486328125
+      },
+      {
+        "size": 11,
+        "maxError": 0.000001430511474609375
+      }
+    ],
+    "capacityParity": [
+      {
+        "batchSize": 1,
+        "maxError": 0.0000019073486328125
+      },
+      {
+        "batchSize": 4,
+        "maxError": 0.000002384185791015625
+      }
+    ],
+    "permutationError": 0.0000019073486328125,
+    "concurrentRejected": true,
+    "gpuChecksumFallback": true,
+    "gpuExecutionFallback": true,
+    "turns": [
+      {
+        "kind": "sphere",
+        "size": 3,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 4.399999976158142,
+        "simulations": 64,
+        "elapsedMs": 37.10000002384186,
+        "batches": 9
+      },
+      {
+        "kind": "sphere",
+        "size": 4,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 6.900000095367432,
+        "simulations": 64,
+        "elapsedMs": 40.5,
+        "batches": 9
+      },
+      {
+        "kind": "sphere",
+        "size": 5,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 2.600000023841858,
+        "simulations": 64,
+        "elapsedMs": 33.199999928474426,
+        "batches": 9
+      },
+      {
+        "kind": "torus",
+        "size": 7,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 3.9000000953674316,
+        "simulations": 64,
+        "elapsedMs": 30.600000023841858,
+        "batches": 9
+      },
+      {
+        "kind": "torus",
+        "size": 9,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 2.799999952316284,
+        "simulations": 64,
+        "elapsedMs": 33.5,
+        "batches": 9
+      },
+      {
+        "kind": "torus",
+        "size": 11,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 3.5999999046325684,
+        "simulations": 64,
+        "elapsedMs": 33.60000002384186,
+        "batches": 9
+      },
+      {
+        "kind": "plane",
+        "size": 7,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 4.299999952316284,
+        "simulations": 64,
+        "elapsedMs": 29.700000047683716,
+        "batches": 9
+      },
+      {
+        "kind": "plane",
+        "size": 9,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 3.100000023841858,
+        "simulations": 64,
+        "elapsedMs": 30.399999976158142,
+        "batches": 9
+      },
+      {
+        "kind": "plane",
+        "size": 11,
+        "forcedVisits": 256,
+        "forcedElapsedMs": 2.899999976158142,
+        "simulations": 64,
+        "elapsedMs": 30.59999990463257,
+        "batches": 9
+      }
+    ],
+    "cancelled": true,
+    "tactics": {
+      "pocketAvoided": 3,
+      "eyePointsAvoided": 6
+    },
+    "endgame": [
+      {
+        "ply": 164,
+        "move": 82,
+        "provenLoss": false,
+        "lossMarginLowerBound": 0,
+        "batches": 10,
+        "elapsedMs": 43.700000047683716
+      },
+      {
+        "ply": 166,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 1.5,
+        "batches": 1,
+        "elapsedMs": 3.3000000715255737
+      },
+      {
+        "ply": 168,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 1.5,
+        "batches": 1,
+        "elapsedMs": 4.899999976158142
+      },
+      {
+        "ply": 184,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 19.5,
+        "batches": 1,
+        "elapsedMs": 6.200000047683716
+      },
+      {
+        "ply": 210,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 45.5,
+        "batches": 1,
+        "elapsedMs": 3.399999976158142
+      },
+      {
+        "ply": 228,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 63.5,
+        "batches": 1,
+        "elapsedMs": 3
+      }
+    ],
+    "planeEndgame": [
+      {
+        "after": 149,
+        "move": null,
+        "reason": "settled-position",
+        "margin": 0.5
+      },
+      {
+        "after": 153,
+        "move": null,
+        "reason": "settled-position",
+        "margin": 0.5
+      },
+      {
+        "after": 155,
+        "move": null,
+        "reason": "settled-position",
+        "margin": 0.5
+      },
+      {
+        "after": 157,
+        "move": null,
+        "reason": "settled-position",
+        "margin": 0.5
+      }
+    ]
+  },
+  "production": {
+    "kind": "plane",
+    "size": 7,
+    "id": 1,
+    "move": 24,
+    "backend": "v3-webgpu",
+    "simulations": 64,
+    "searchStats": {
+      "requestedVisits": 64,
+      "plannedVisits": 64,
+      "budgetMs": null,
+      "elapsedMs": 38.60000002384186,
+      "stopReason": "visits"
+    },
+    "modelSha256": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff"
+  },
+  "productionTurns": [
+    {
+      "kind": "plane",
+      "size": 7,
+      "id": 1,
+      "move": 24,
+      "backend": "v3-webgpu",
+      "simulations": 64,
+      "searchStats": {
+        "requestedVisits": 64,
+        "plannedVisits": 64,
+        "budgetMs": null,
+        "elapsedMs": 38.60000002384186,
+        "stopReason": "visits"
+      },
+      "modelSha256": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff"
+    },
+    {
+      "kind": "plane",
+      "size": 9,
+      "id": 2,
+      "move": 39,
+      "backend": "v3-webgpu",
+      "simulations": 64,
+      "searchStats": {
+        "requestedVisits": 64,
+        "plannedVisits": 64,
+        "budgetMs": null,
+        "elapsedMs": 31.5,
+        "stopReason": "visits"
+      },
+      "modelSha256": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff"
+    },
+    {
+      "kind": "plane",
+      "size": 11,
+      "id": 3,
+      "move": 72,
+      "backend": "v3-webgpu",
+      "simulations": 64,
+      "searchStats": {
+        "requestedVisits": 64,
+        "plannedVisits": 64,
+        "budgetMs": null,
+        "elapsedMs": 30.100000023841858,
+        "stopReason": "visits"
+      },
+      "modelSha256": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff"
+    },
+    {
+      "kind": "torus",
+      "size": 7,
+      "id": 4,
+      "move": 41,
+      "backend": "v3-webgpu",
+      "simulations": 64,
+      "searchStats": {
+        "requestedVisits": 64,
+        "plannedVisits": 64,
+        "budgetMs": null,
+        "elapsedMs": 31.899999976158142,
+        "stopReason": "visits"
+      },
+      "modelSha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af"
+    }
+  ],
+  "pacedTurns": [
+    {
+      "id": 1,
+      "move": 24,
+      "backend": "v3-wasm",
+      "simulations": 121,
+      "searchStats": {
+        "requestedVisits": 256,
+        "plannedVisits": 256,
+        "budgetMs": 100,
+        "elapsedMs": 101.29999995231628,
+        "stopReason": "time"
+      },
+      "modelSha256": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff"
+    },
+    {
+      "id": 2,
+      "move": 16,
+      "backend": "v3-wasm",
+      "simulations": 128,
+      "searchStats": {
+        "requestedVisits": 256,
+        "plannedVisits": 128,
+        "budgetMs": 100,
+        "elapsedMs": 67.10000002384186,
+        "stopReason": "visits"
+      },
+      "modelSha256": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff"
+    },
+    {
+      "id": 3,
+      "move": 24,
+      "backend": "v3-wasm",
+      "simulations": 169,
+      "searchStats": {
+        "requestedVisits": 256,
+        "plannedVisits": 256,
+        "budgetMs": 100,
+        "elapsedMs": 100.20000004768372,
+        "stopReason": "time"
+      },
+      "modelSha256": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff"
+    }
+  ],
+  "environment": {
+    "node": "v26.13.0",
+    "browser": "158.0.4370.45",
+    "platform": "win32",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor             ",
+    "modelSha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+    "searchSha256": "6df38760cc7b2ff74a7688d22a71e0d0ac416fb4b15618c5a0f691f1552205ca"
+  }
+}
