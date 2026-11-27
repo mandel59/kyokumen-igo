@@ -38,6 +38,10 @@ try{
   }
   game.play(0);game.pass();
   game.komi=game.score().black-game.score().white-.5;
+  // A time cap on a training position with one root action still permits full supervision.
+  search.start(aiPosition(game));
+  const forcedTimed=await runTrainingSearch(search,measured,null,{visits:65,budgetMs:100});
+  assert.equal(forcedTimed.stopReason,'visits');assert.equal(forcedTimed.simulations,65);assert.equal(forcedTimed.policy[160],1);
   for(const visits of [17,65,129]){
    search.start(aiPosition(game));const r=await runTrainingSearch(search,measured,null,{visits,mode:'puct'});
    assert.equal(r.simulations,visits);assert.equal(r.move,null);

@@ -114,6 +114,9 @@ fn collect(batch:usize,remaining:Option<u32>)->i32 {
         e.policy=e.search.policy();e.search.best()
     })
 }
+#[no_mangle] pub extern "C" fn v3_single_root_action()->u32 {
+    ENGINE.with(|slot|u32::from(slot.borrow().as_ref().is_some_and(|e|e.search.has_single_root_action())))
+}
 #[no_mangle] pub extern "C" fn v3_completed()->u32 {
     ENGINE.with(|slot|slot.borrow().as_ref().map_or(0,|e|e.search.completed))
 }

@@ -156,6 +156,8 @@ try{
     await native.dispose();await reference.dispose();if(!gpuExecutionFallback)throw new Error('Unsupported graph did not switch from dedicated GPU to ONNX');
    }
    const player=await createV3AI({manifestURL:base+'/dist/models/v3/manifest.json',backend});
+   const binary=await (await fetch(base+'/dist/ai-v3.wasm')).arrayBuffer();
+   const supportsForcedStop=WebAssembly.Module.exports(await WebAssembly.compile(binary)).some(entry=>entry.name==='v3_single_root_action');
    const turns=[];
    for(const [kind,size] of AI_BOARDS){
     const position={kind,size,komi:6.5,moves:new Int32Array()};
@@ -163,7 +165,13 @@ try{
     if(chosen.simulations!==V3_DEFAULT_SIMULATIONS)throw new Error('Default visit budget changed on '+backend+' '+kind+size+': '+chosen.simulations);
     const game=new Game(createTopology(kind,size));
     if(chosen.move!==null&&!game.analyze(chosen.move).ok)throw new Error('Illegal neural move');
-    turns.push({kind,size,simulations:chosen.simulations,elapsedMs:chosen.elapsedMs,batches:chosen.batches});
+    // A winning second pass has exactly one root edge, even with misleading priors.
+    const forced={kind,size,komi:6.5,moves:Int32Array.of(0,-1)};
+    const timed=await player.chooseMove(forced,{budgetMs:100,maxSimulations:256,seed:3});
+    const fixed=await player.chooseMove(forced,{maxSimulations:64,seed:3});
+    if(timed.move!==null||timed.policy[160]!==1||(supportsForcedStop&&(timed.simulations!==1||timed.stopReason!=='forced-move'))||
+     fixed.simulations!==64||fixed.policy.some((v,i)=>v!==timed.policy[i]))throw Error('Forced root budget regression');
+    turns.push({kind,size,forcedVisits:timed.simulations,forcedElapsedMs:timed.elapsedMs,simulations:chosen.simulations,elapsedMs:chosen.elapsedMs,batches:chosen.batches});
    }
    const odd=await player.chooseMove({kind:'torus',size:7,komi:6.5,moves:new Int32Array()},{maxSimulations:17,seed:3});
    if(odd.simulations!==17)throw new Error('Batch overshot odd visit budget: '+odd.simulations);

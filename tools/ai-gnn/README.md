@@ -20,7 +20,7 @@ uv run --project tools/ai-gnn python -m http.server --directory dist 8000
 
 `http://localhost:8000/?ai=v3` を開きます。CPU 推論は `?ai=v3&backend=wasm`。v3指定時は初期化を待ってから着手し、初期化・実行に失敗した場合はv2へフォールバックします。通常の URL は v2 のままです。
 
-ブラウザー版v3は標準で1手64訪問まで探索し、端末の速度による時間打ち切りは行いません。Pixel 8aの[実測結果](../../experiments/ai/v3/2026-10-22-pixel8a-visits/README.md)から、PC・スマートフォン共通で64訪問に設定しています。敗北確定時は早期パスします。`createV3AI().chooseMove(position,{maxSimulations})` で訪問数を指定でき、比較ツール向けに `budgetMs` を明示した場合だけ時間制限も併用できます。
+ブラウザー版v3は標準で1手64訪問まで探索し、端末の速度による時間打ち切りは行いません。Pixel 8aの[実測結果](../../experiments/ai/v3/2026-10-22-pixel8a-visits/README.md)から、PC・スマートフォン共通で64訪問に設定しています。敗北確定時は早期パスします。`createV3AI().chooseMove(position,{maxSimulations})` で訪問数を指定でき、`budgetMs` で時間だけの探索、または訪問数との併用を選べます。時間を指定した対局では、終局判定などで根の候補手が一つに決まった時点で探索を終えます。
 
 端末間で訪問数を揃えたまま待ち時間を調整するには、基準端末で [計測ページ](../../dist/ai-benchmark.html) を開きます。全6盤の序盤・中盤・終盤18局面をWorkerで測り、最も遅い盤のP95が300ms以内になる訪問数を候補として表示します。300ms目標に400msまでの余裕を含めるため、追加の余裕は差し引きません。計測ページは設定を変更せず、結果を自動送信しません。実機の結果を確認してから、全端末共通の `V3_DEFAULT_SIMULATIONS` を変更します。WebGPUの実機計測はHTTPSまたは端末自身のlocalhostで行います。
 

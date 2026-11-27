@@ -2,7 +2,7 @@
 import {validateAIPosition} from './ai-position.js';
 export const V3={points:160,channels:32,globals:8,actions:161,batch:8};
 export async function createV3Search({load=async()=>{
- const r=await fetch(new URL('./ai-v3.wasm?abi=3&build=6df38760cc7b',import.meta.url));
+ const r=await fetch(new URL('./ai-v3.wasm?abi=3&build=3ed0381555c9',import.meta.url));
  if(!r.ok)throw new Error('v3 WASM HTTP '+r.status);return r.arrayBuffer();
 }}={}) {
  const {instance}=await WebAssembly.instantiate(await load(),{}),api=instance.exports;
@@ -57,6 +57,7 @@ export async function createV3Search({load=async()=>{
    pending=null;
   },
   completed(){check();return api.v3_completed();},
+  singleRootAction(){check();return api.v3_single_root_action?.()===1;},
   provenLoss(){check();return api.v3_loss_margin()>0;},
   result({diagnostics=false}={}){check();if(!position)throw new Error('Start v3 search first');const move=api.v3_best();
    if(move< -1)throw new Error('v3 has no position');const lossMarginLowerBound=api.v3_loss_margin();
@@ -80,7 +81,7 @@ export async function createV3Search({load=async()=>{
 // A known visit budget enables sequential halving. Time alone uses anytime PUCT.
 export async function runV3Search(search,inference,adjacency,{
  maxSimulations,budgetMs,mode=maxSimulations===undefined?'puct':'halving',
- onFirstEvaluation,checkCancelled,yieldToWorker=false,diagnostics=false,start=performance.now()
+ onFirstEvaluation,checkCancelled,yieldToWorker=false,stopOnForcedMove=false,diagnostics=false,start=performance.now()
 }={}){
  if((maxSimulations===undefined&&budgetMs===undefined)||
     (maxSimulations!==undefined&&(!Number.isInteger(maxSimulations)||maxSimulations<1||maxSimulations>0xffffffff))||
@@ -103,6 +104,8 @@ export async function runV3Search(search,inference,adjacency,{
   const next=search.completed();
   if(search.provenLoss()){stopReason='certified-loss';break;}
   if(maxSimulations!==undefined&&next>=maxSimulations){stopReason='visits';break;}
+  // An expanded root's edge list is final. With one edge its policy stays one-hot.
+  if(stopOnForcedMove&&budgetMs!==undefined&&batches===1&&search.singleRootAction()){stopReason='forced-move';break;}
   if(!next&&!leaves.count){stopReason='terminal';break;}
   stalled=next===completed?stalled+1:0;
   if(stalled>=16)throw Error('v3 search stalled');

@@ -1,3 +1,4 @@
+import {createVisitPacer} from './ai-v3-pacing.js';
 import {createTopology} from './engine.js';
 import {createV3Search,runV3Search} from './ai-v3-search.js';
 import {createV3Inference,adjacencyFor} from './ai-v3-inference.js';
@@ -34,6 +35,7 @@ export async function createV3AI(options={}){
   search.submit(leaves,await inference.evaluate(leaves,adjacencyForPosition(warm)));
   search.cancel();
  }catch(error){search.dispose();await inference?.dispose();throw error;}
+ const pacer=options.adaptiveBudget?createVisitPacer():null;
  let cancelled=0,busy=false;
  return {
   get backend(){return 'v3-'+inference.backend;},
@@ -41,11 +43,13 @@ export async function createV3AI(options={}){
    if(busy)throw new Error('v3 search already running');
    busy=true;const generation=cancelled,start=performance.now();
    try{
+    const visitLimit=pacer?pacer.plan(position,{backend:inference.backend,maxSimulations,budgetMs}):maxSimulations;
     search.start(position,{seed,fpu:configuredFpu});
     const result=await runV3Search(search,inference,adjacencyForPosition(position),{
-     maxSimulations,budgetMs,start,yieldToWorker:true,
+     maxSimulations:visitLimit,budgetMs,start,yieldToWorker:true,stopOnForcedMove:true,
      checkCancelled(){if(generation!==cancelled)throw Error('v3 cancelled');}
     });
+    if(pacer&&inference.backend==='wasm'&&maxSimulations===256&&budgetMs===100)pacer.observe(position,result);
     return {...result,backend:this.backend};
    }finally{search.cancel();busy=false;}
   },

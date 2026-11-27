@@ -287,6 +287,11 @@ impl Search {
         Some(result)
     }
 
+    pub fn has_single_root_action(&self) -> bool {
+        let root = &self.nodes[0];
+        root.expanded && root.edges.len() == 1
+    }
+
     pub fn cancel(&mut self) {
         for pending in std::mem::take(&mut self.pending) {
             for p in pending.path { self.nodes[p].reserved -= 1; self.nodes[p].pending = false; }
