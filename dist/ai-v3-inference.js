@@ -15,6 +15,40 @@ function validateFeatures(request,adjacency,batchSize){
  if(!Number.isInteger(count)||count<1||count>batchSize||adjacency.length!==160*160||request.x.length!==count*160*32||
   request.mask.length!==count*160||request.global_features.length!==count*8)throw new Error('Invalid v3 features');
 }
+// MCTS waits for a readback after every neural batch. A four-byte copy isolates
+// that fixed cost from model size, shader compilation and search speed.
+async function slowGPUReadback(gpu){
+ const adapter=await gpu.requestAdapter();
+ if(!adapter)return false;
+ const device=await adapter.requestDevice();
+ try{
+  const source=device.createBuffer({size:4,usage:GPUBufferUsage.COPY_SRC});
+  const target=device.createBuffer({size:4,usage:GPUBufferUsage.COPY_DST|GPUBufferUsage.MAP_READ});
+  let slow=0,fast=0;
+  for(let sample=0;slow<2&&fast<2;sample++){
+   const encoder=device.createCommandEncoder();
+   encoder.copyBufferToBuffer(source,0,target,0,4);
+   const commands=encoder.finish(),start=performance.now();
+   device.queue.submit([commands]);
+   await target.mapAsync(GPUMapMode.READ);
+   const elapsed=performance.now()-start;
+   target.unmap();
+   if(sample===0)continue; // Exclude the first submission on the new device.
+   if(elapsed>=60)slow++;
+   else fast++;
+  }
+  return slow===2;
+ }finally{device.destroy();}
+}
+// Each Worker shares one measurement across routed models and concurrent initializations.
+let readbackCheck;
+function prefersWasm(gpu){
+ readbackCheck??=slowGPUReadback(gpu).catch(()=>{
+  readbackCheck=undefined;
+  return false; // Let normal backend initialization handle an inconclusive probe.
+ });
+ return readbackCheck;
+}
 const runtimeBinaries=new Map();
 async function loadRuntimeBinary(variant){
  if(!runtimeBinaries.has(variant))runtimeBinaries.set(variant,(async()=>{
@@ -29,7 +63,7 @@ async function loadRuntimeBinary(variant){
  return runtimeBinaries.get(variant);
 }
 export async function createV3Inference({
- manifestURL=new URL('./models/v3/manifest.json',import.meta.url),manifest:prefetchedManifest,expectedModelSha256,backend='auto',batchSize=8,accelerator=true,
+ manifestURL=new URL('./models/v3/manifest.json',import.meta.url),manifest:prefetchedManifest,expectedModelSha256,backend='auto',batchSize=8,accelerator=true,probeReadback=true,
  importRuntime=variant=>variant==='wasm'?import('./vendor/onnxruntime/ort.wasm.min.mjs'):import('./vendor/onnxruntime/ort.webgpu.min.mjs'),
 }={}) {
  if(!['auto','webgpu','wasm'].includes(backend)||![1,4,8].includes(batchSize))throw new Error('Invalid v3 inference options');
@@ -39,6 +73,13 @@ export async function createV3Inference({
  validateManifest(manifest);
  if(expectedModelSha256&&manifest.sha256!==expectedModelSha256)throw new Error('v3 routed model checksum mismatch');
  let selected=backend==='auto'?(globalThis.navigator?.gpu?'webgpu':'wasm'):backend;
+ if(backend==='auto'&&probeReadback&&selected==='webgpu'&&await prefersWasm(navigator.gpu)){
+  try{
+   return await createV3Inference({manifestURL,manifest,expectedModelSha256,backend:'wasm',batchSize,importRuntime});
+  }catch(error){
+   console.warn('v3 WASM unavailable after slow GPU readback; trying GPU:',error.message);
+  }
+ }
  if(accelerator&&selected==='webgpu'&&manifest.webgpu){
   let gpu;
   try{const {createV3WebGPU}=await import('./ai-v3-webgpu.js');gpu=await createV3WebGPU(manifest,manifestURL,batchSize);}
@@ -56,7 +97,7 @@ export async function createV3Inference({
        if(Object.values(result).some(values=>!values.every(Number.isFinite)))throw new Error('Nonfinite v3 inference');return result;
       }catch(error){
        if(disposed)throw error;await gpu.dispose();
-       fallback=await createV3Inference({manifestURL,expectedModelSha256,backend,batchSize,accelerator:false,importRuntime});
+       fallback=await createV3Inference({manifestURL,expectedModelSha256,backend,batchSize,accelerator:false,probeReadback,importRuntime});
        return fallback.evaluate(request,adjacency,options);
       }
      })();

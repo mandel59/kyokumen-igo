@@ -7,7 +7,7 @@ const ready=createV2AI().then(ai=>({ai}),error=>({error}));
 const v3Options=globalThis.location?.search?new URLSearchParams(globalThis.location.search):null;
 let v3=null,v3Failed=false,v3Generation=0;
 const v3Ready=v3Options?.get('ai')==='v3'
-  ?import('./ai-v3.js').then(({createV3AI})=>createV3AI({discoverModels:true,backend:v3Options.get('backend')==='wasm'?'wasm':'auto'}))
+  ?import('./ai-v3.js').then(({createV3AI})=>createV3AI({discoverModels:true,backend:v3Options.get('backend')==='wasm'?'wasm':'auto',probeReadback:v3Options.get('backend')!=='webgpu'}))
     .then(ai=>{v3=ai;}).catch(error=>{v3Failed=true;console.warn('v3 initialization failed:',error.message);})
   :null;
 // Report the backend once loading settles, so the page can show which AI this device runs.

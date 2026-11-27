@@ -202,7 +202,11 @@ function ensureWorker(){
   if(worker&&workerChoice!==aiChoice){worker.terminate();worker=null;}
   if(worker)return worker;
   const url=new URL('./ai-worker.js',import.meta.url);
-  if(aiChoice==='v3')url.search='ai=v3'+(v3UsesWasm()?'&backend=wasm':'');
+  if(aiChoice==='v3'){
+    url.searchParams.set('ai','v3');
+    if(v3UsesWasm())url.searchParams.set('backend','wasm');
+    else if(aiQuery?.get('backend')==='webgpu')url.searchParams.set('backend','webgpu');
+  }
   const started=new Worker(url,{type:'module'});
   started.onmessage=e=>{if(e.data.type==='info')workerInfo(started,e.data);};
   started.onerror=()=>{if(worker!==started||thinking)return;started.terminate();worker=null;mainThreadAI().catch(()=>{});};

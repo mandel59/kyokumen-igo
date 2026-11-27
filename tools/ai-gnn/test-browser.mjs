@@ -219,6 +219,32 @@ try{
    worker.onerror=e=>{worker.terminate();reject(new Error(e.message));};worker.postMessage({base,backend});
   });
   const cpu=await runWorker('wasm'),gpu=await runWorker('webgpu');
+  // Simulate recurrent readback latency on the tiny probe, independent of the test GPU.
+  const {createV3Inference}=await import(base+'/dist/ai-v3-inference.js');
+  const originalMap=GPUBuffer.prototype.mapAsync;
+  let probeReads=0;
+  GPUBuffer.prototype.mapAsync=async function(...args){
+   await originalMap.apply(this,args);
+   if(this.size===4){probeReads++;await new Promise(resolve=>setTimeout(resolve,80));}
+  };
+  try{
+   const options={manifestURL:base+'/dist/models/v3/manifest.json'};
+   const check=async(extra,expected)=>{
+    const inference=await createV3Inference({...options,...extra});
+    try{if(inference.backend!==expected)throw Error('Readback probe selected '+inference.backend+' instead of '+expected);}
+    finally{await inference.dispose();}
+   };
+   await check({backend:'webgpu'},'webgpu');
+   await check({backend:'wasm'},'wasm');
+   await check({backend:'auto',probeReadback:false},'webgpu');
+   if(probeReads)throw Error('Explicit backend performed an automatic probe');
+   await check({},'wasm');
+   if(probeReads!==3)throw Error('Expected a warm-up and two slow readbacks');
+   await check({},'wasm');
+   await check({importRuntime:()=>{throw Error('Simulated unavailable WASM runtime');}},'webgpu');
+   if(probeReads!==3)throw Error('Readback probe repeated in the same execution context');
+  }finally{GPUBuffer.prototype.mapAsync=originalMap;}
+
   // The actual production Worker must wait for v3 even on its first turn.
   const worker=new Worker(base+'/dist/ai-worker.js?ai=v3',{type:'module'});
   let production;const productionTurns=[];
