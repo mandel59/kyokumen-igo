@@ -364,6 +364,11 @@ console.log(viewport.width+'x'+viewport.height+' canvas simulation: UI integrati
   assert.equal(String(el('aiName').textContent),'Kyokugo AI v2');assert.equal(el('aiNote').hidden,false,'v3 failed to load, so v2 is named as the one playing');
   instances.at(-1).onmessage({data:{type:'info',backend:'v3-wasm'}});
   assert.equal(String(el('aiName').textContent),'Kyokugo AI v3（実験版）');assert.equal(el('aiNote').hidden,true);
+  assert.equal(el('v3Limits').hidden,false);
+  el('aiVisits').value='0';el('aiVisits').onchange();
+  assert.equal(el('aiTime').value,'300','time-only has a finite deadline');
+  el('aiTime').value='0';el('aiTime').onchange();
+  assert.equal(el('aiVisits').value,'64','removing the only limit restores fixed visits');
   const v3Worker=instances.at(-1);
   el('aiChoice_v2').checked=true;el('aiChoice_v2').onchange();
   assert.equal(v3Worker.terminated,true);assert.doesNotMatch(instances.at(-1).url,/ai=v3/);

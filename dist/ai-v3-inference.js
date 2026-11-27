@@ -1,3 +1,4 @@
+import {compactBoardInputs,expandBoardOutput,hasCompactModel} from './ai-v3-compact.js';
 export function adjacencyFor(topology){
  const a=new Float32Array(160*160);
  if(topology.neighbors.length>160)throw new Error('v3 board too large');
@@ -65,11 +66,21 @@ export async function createV3Inference({
    };
   }
  }
- const modelURL=new URL(manifest.model,manifestURL);modelURL.searchParams.set('sha256',manifest.sha256);
- const modelResponse=await fetch(modelURL);if(!modelResponse.ok)throw new Error('v3 model HTTP '+modelResponse.status);
- const bytes=new Uint8Array(await modelResponse.arrayBuffer());
- const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),v=>v.toString(16).padStart(2,'0')).join('');
- if(hash!==manifest.sha256)throw new Error('v3 model checksum mismatch');
+ let compact=selected==='wasm'&&hasCompactModel(manifest);
+ async function modelBytes(descriptor){
+  const url=new URL(descriptor.model,manifestURL);url.searchParams.set('sha256',descriptor.sha256);
+  const response=await fetch(url);if(!response.ok)throw Error('v3 model HTTP '+response.status);
+  const data=new Uint8Array(await response.arrayBuffer());
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),v=>v.toString(16).padStart(2,'0')).join('');
+  if(hash!==descriptor.sha256)throw Error('v3 model checksum mismatch');
+  return data;
+ }
+ let bytes;
+ if(compact){
+  try{bytes=await modelBytes(manifest.compact);}catch{compact=false;}
+ }
+ bytes??=await modelBytes(manifest);
+ const boardCache={};
  const variant=selected==='wasm'?'wasm':'asyncify',ort=await importRuntime(variant);
  ort.env.wasm.wasmPaths=new URL('./vendor/onnxruntime/',import.meta.url).href;
  ort.env.wasm.wasmBinary=await loadRuntimeBinary(variant);
@@ -97,9 +108,14 @@ export async function createV3Inference({
  }
  async function open(provider){return ort.InferenceSession.create(bytes,{executionProviders:[provider],
   ...(provider==='webgpu'?{freeDimensionOverrides:{batch:batchSize}}:{})});}
- try{session=await open(selected);}catch(error){if(backend!=='auto'||selected==='wasm')throw error;selected='wasm';session=await open(selected);}
+ try{session=await open(selected);}catch(error){
+  if(compact){compact=false;bytes=await modelBytes(manifest);}
+  else if(backend==='auto'&&selected==='webgpu')selected='wasm';
+  else throw error;
+  session=await open(selected);
+ }
  return {
-  get backend(){return selected;},runtime:variant,manifest,batchSize,
+  get backend(){return selected;},runtime:variant,get compact(){return Boolean(compact);},manifest,batchSize,
   async evaluate(request,adjacency,{auxiliary=false}={}){
    if(disposed)throw new Error('v3 inference disposed');
    if(evaluating)throw new Error('v3 inference already running');
@@ -107,20 +123,27 @@ export async function createV3Inference({
    evaluating=true;
    let gpu=selected==='webgpu',feeds,outputs;
    try{
-   for(const [key,values]of Object.entries(storage)){values.set(request[key]);values.fill(0,request[key].length);}
-   const cpuFeeds=()=>({x:new ort.Tensor('float32',storage.x.subarray(0,count*160*32),[count,160,32]),
-    adjacency:new ort.Tensor('float32',adjacency,[1,160,160]),mask:new ort.Tensor('float32',storage.mask.subarray(0,count*160),[count,160,1]),
-    global_features:new ort.Tensor('float32',storage.global_features.subarray(0,count*8),[count,8])});
+   if(gpu)for(const [key,values]of Object.entries(storage)){values.set(request[key]);values.fill(0,request[key].length);}
+   let points=160;
+   const cpuFeeds=()=>{
+    const input=compact?compactBoardInputs(request,adjacency,boardCache):{...request,adjacency,points:160};
+    points=input.points;
+    return {x:new ort.Tensor('float32',input.x,[count,points,32]),adjacency:new ort.Tensor('float32',input.adjacency,[1,points,points]),
+     mask:new ort.Tensor('float32',input.mask,[count,points,1]),global_features:new ort.Tensor('float32',input.global_features,[count,8])};
+   };
    try{feeds=gpu?gpuFeeds(adjacency):cpuFeeds();outputs=await session.run(feeds,auxiliary?['policy','wdl','score','ownership']:['policy','wdl']);}
    catch(error){
-    if(backend!=='auto'||selected==='wasm')throw error;
+    if(compact){
+     compact=false;for(const t of Object.values(feeds??{}))t.dispose();feeds=null;
+     bytes=await modelBytes(manifest);
+    }else if(backend!=='auto'||selected==='wasm')throw error;
     releaseGPU();await session.release();selected='wasm';session=await open(selected);gpu=false;feeds=cpuFeeds();
     outputs=await session.run(feeds,auxiliary?['policy','wdl','score','ownership']:['policy','wdl']);
    }
    const result={};
    for(const [key,tensor] of Object.entries(outputs)){
     const width=key==='policy'?161:key==='wdl'?3:key==='ownership'?160*3:1;
-    result[key]=Float32Array.from(tensor.data.subarray(0,count*width));
+    result[key]=compact?expandBoardOutput(key,tensor.data,count,points):Float32Array.from(tensor.data.subarray(0,count*width));
     if(!result[key].every(Number.isFinite))throw new Error('Nonfinite v3 inference');
    }
    return result;

@@ -58,6 +58,17 @@ try{
    const input=Object.fromEntries(Object.entries(golden.inputs).map(([k,v])=>[k,Float32Array.from(v.data)]));
    const begin=performance.now();
    const ai=await createV3Inference({manifestURL:base+'/dist/models/v3/manifest.json',backend});
+   if(backend==='wasm'&&ai.manifest.compact){
+    if(!ai.compact)throw Error('Compact WASM graph did not load');
+    const invalid={...ai.manifest,compact:{...ai.manifest.compact,sha256:'0'.repeat(64)}};
+    const fallback=await createV3Inference({manifestURL:base+'/dist/models/v3/manifest.json',manifest:invalid,backend});
+    try{
+     if(fallback.compact)throw Error('Damaged compact asset accepted');
+     const req={count:golden.inputs.x.shape[0],...input};
+     const a=await ai.evaluate(req,input.adjacency,{auxiliary:true}),b=await fallback.evaluate(req,input.adjacency,{auxiliary:true});
+     for(const key of Object.keys(a))if(a[key].length!==b[key].length||a[key].some((v,i)=>Math.abs(v-b[key][i])>1e-4))throw Error('Compact fallback output mismatch: '+key);
+    }finally{await fallback.dispose();}
+   }
    const output=await ai.evaluate({count:golden.inputs.x.shape[0],...input},input.adjacency,{auxiliary:true});
    const differences={};
    for(const [key,target]of Object.entries(golden.outputs)){

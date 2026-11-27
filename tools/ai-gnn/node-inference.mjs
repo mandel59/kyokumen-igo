@@ -1,5 +1,6 @@
 import * as ort from 'onnxruntime-node';
-import {readFileSync} from 'node:fs';
+import {compactBoardInputs,expandBoardOutput,hasCompactModel} from '../../dist/ai-v3-compact.js';
+import {readFileSync,existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {resolve,join,dirname} from 'node:path';
 import {pathToFileURL,fileURLToPath} from 'node:url';
@@ -17,13 +18,23 @@ export async function createNodeInference(directory,{kind,ignoreRouting=false}={
  }
  const bytes=readFileSync(join(directory,manifest.model));
  if(createHash('sha256').update(bytes).digest('hex')!==manifest.sha256)throw new Error('v3 model checksum mismatch');
- const session=await ort.InferenceSession.create(bytes,{executionProviders:['cpu'],intraOpNumThreads:4});
- return {manifest,async evaluate(request,adjacency,{auxiliary=false}={}){
-  const n=request.count;
-  const outputs=await session.run({x:new ort.Tensor('float32',request.x,[n,160,32]),
-   adjacency:new ort.Tensor('float32',adjacency,[1,160,160]),mask:new ort.Tensor('float32',request.mask,[n,160,1]),
-   global_features:new ort.Tensor('float32',request.global_features,[n,8])},auxiliary?['policy','wdl','score','ownership']:['policy','wdl']);
-  const result=Object.fromEntries(Object.entries(outputs).map(([key,t])=>[key,Float32Array.from(t.data)]));
-  for(const t of Object.values(outputs))t.dispose();return result;
+ const compact=hasCompactModel(manifest)&&existsSync(join(directory,manifest.compact.model));
+ let sessionBytes=bytes;
+ if(compact){
+  sessionBytes=readFileSync(join(directory,manifest.compact.model));
+  if(createHash('sha256').update(sessionBytes).digest('hex')!==manifest.compact.sha256)throw Error('Compact model checksum mismatch');
+ }
+ const session=await ort.InferenceSession.create(sessionBytes,{executionProviders:['cpu'],intraOpNumThreads:4});
+ const cache={};
+ return {manifest,compact,async evaluate(request,adjacency,{auxiliary=false}={}){
+  const n=request.count,input=compact?compactBoardInputs(request,adjacency,cache):{...request,adjacency,points:160};
+  const p=input.points;
+  const feeds={x:new ort.Tensor('float32',input.x,[n,p,32]),adjacency:new ort.Tensor('float32',input.adjacency,[1,p,p]),
+   mask:new ort.Tensor('float32',input.mask,[n,p,1]),global_features:new ort.Tensor('float32',input.global_features,[n,8])};
+  let outputs;
+  try{
+   outputs=await session.run(feeds,auxiliary?['policy','wdl','score','ownership']:['policy','wdl']);
+   return Object.fromEntries(Object.entries(outputs).map(([key,t])=>[key,expandBoardOutput(key,t.data,n,p)]));
+  }finally{for(const t of Object.values(outputs??{}))t.dispose();for(const t of Object.values(feeds))t.dispose();}
  },async dispose(){await session.release();}};
 }

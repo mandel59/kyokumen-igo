@@ -1,11 +1,12 @@
 //! Separate v3 module; the deployed v2 ABI and binary remain independent.
 mod ai; mod board; mod rng; mod gnn; mod mcts; mod tactics; mod endgame;
 use std::cell::RefCell;
+use std::sync::OnceLock;
 use board::{Game,Kind,Scratch,Topology};
 use gnn::{ACTIONS,GLOBALS,CHANNELS,POINTS};
 
 struct Engine {
-    topology: Topology, kind: Kind, komi: f64, moves: Vec<i32>, search: mcts::Search,
+    root: Game<'static>, past: Vec<Vec<i8>>, kind: Kind, search: mcts::Search,
     ids: Vec<u32>, x: Vec<f32>, globals: Vec<f32>, masks: Vec<f32>, legal: Vec<f32>, policy: Vec<f32>, statistics: Vec<f32>,
 }
 thread_local! {static ENGINE: RefCell<Option<Engine>>=const {RefCell::new(None)};}
@@ -58,11 +59,15 @@ fn restore<'a>(t:&'a Topology,komi:f64,moves:&[i32])->Option<(Game<'a>,Vec<Vec<i
     ENGINE.with(|slot| {
         *slot.borrow_mut()=None;
         if ptr.is_null()||len>10000||!komi.is_finite()||!matches!((kind,size),(0,3..=5)|(1|2,7|9|11)) {return -2;}
-        let moves=std::slice::from_raw_parts(ptr,len).to_vec();
+        let moves=std::slice::from_raw_parts(ptr,len);
+        // Only nine graphs are supported. Reuse their immutable geometry across turns,
+        // and replay the complete superko history just once per root position.
+        static TOPOLOGIES: [OnceLock<Topology>; 9] = [const { OnceLock::new() }; 9];
+        let index = match kind { 0 => size-3, 1 => 3+(size-7)/2, _ => 6+(size-7)/2 };
         let kind=match kind {0=>Kind::Sphere,1=>Kind::Torus,_=>Kind::Plane};
-        let topology=Topology::new(kind,size);
-        if restore(&topology,komi,&moves).is_none() {return -3;}
-        *slot.borrow_mut()=Some(Engine {topology,kind,komi,moves,search:mcts::Search::new(seed as u64),
+        let topology=TOPOLOGIES[index].get_or_init(||Topology::new(kind,size));
+        let Some((root,past))=restore(topology,komi,moves) else {return -3;};
+        *slot.borrow_mut()=Some(Engine {root,past,kind,search:mcts::Search::new(seed as u64),
             ids:vec![],x:vec![],globals:vec![],masks:vec![],legal:vec![],policy:vec![0.;ACTIONS],statistics:vec![]});
         0
     })
@@ -77,10 +82,9 @@ fn collect(batch:usize,remaining:Option<u32>)->i32 {
     ENGINE.with(|slot| {
         let mut slot=slot.borrow_mut(); let Some(e)=slot.as_mut() else{return -2;};
         if !(1..=8).contains(&batch)||!e.ids.is_empty() {return -2;}
-        let (game,past)=restore(&e.topology,e.komi,&e.moves).unwrap();
         let leaves=match remaining {
-            Some(limit)=>e.search.collect_limited(&game,&past,e.kind,batch,limit),
-            None=>e.search.collect(&game,&past,e.kind,batch),
+            Some(limit)=>e.search.collect_limited(&e.root,&e.past,e.kind,batch,limit),
+            None=>e.search.collect(&e.root,&e.past,e.kind,batch),
         };
         e.x.clear();e.globals.clear();e.masks.clear();e.legal.clear();
         for leaf in leaves {

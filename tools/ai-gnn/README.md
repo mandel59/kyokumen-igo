@@ -267,3 +267,7 @@ NodeのcreateNodeInference(directory,{kind:'plane'})も同じ経路とハッシ�
 2026年10月29日の[盤面別切替実験](../../experiments/ai/v3/2026-10-29-topology-routing/README.md)は独立432局238勝194敗と全速度条件を通過し、ローカルv3へ反映した。平面はNewData、球・トーラスはCompletedQを使う。保存容量は2モデル分、1手の推論規模は従来のままである。
 
 学習・再解析・対局CLIではnode-topology-inference.mjsのcreateTopologyNodeInferenceを使い、各盤面の評価前にsetKind(kind)を呼ぶ。manifestは現在の子モデル、bundleManifestは固定した構成全体を示す。実際に使った子モデルSHAを棋譜や教師の由来に記録する。これは逐次処理用で、推論中の切替・破棄を拒否する。
+
+## 探索予算の指定
+
+自己対局の `--simulations N` は訪問上限、`--budget-ms N` は各手の考慮時間（ミリ秒）です。両方を指定できます。指定なしは64訪問、時間だけの場合はPUCTで探索します。固定訪問数は比較実験を再現したいときに使います。時間を指定した棋譜には実訪問数・経過時間・終了理由を記録します。再解析では `--low-visits N` と `--high-visits N` で教師の訪問上限（既定128・512）を個別に設定でき、`--budget-ms N` を併用できます。

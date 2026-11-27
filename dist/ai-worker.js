@@ -1,3 +1,4 @@
+import {searchSettings} from './ai-choice.js';
 import {createV2AI} from './ai-v2.js';
 
 // One module and input buffer per Worker, reused for subsequent turns.
@@ -26,10 +27,12 @@ self.onmessage=({data})=>{
     try{
       if(v3Ready)await v3Ready;
       if(generation!==v3Generation)return;
-      let move,simulations,backend,modelSha256;
+      const {visits,time,depth}=searchSettings(data.searchPrefs);
+      let move,simulations,backend,modelSha256,searchStats;
       if(v3&&!v3Failed){
         try{
-          const result=await v3.chooseMove(data.position,{seed:(Math.random()*4294967296)>>>0});
+          const result=await v3.chooseMove(data.position,{seed:(Math.random()*4294967296)>>>0,maxSimulations:visits||undefined,budgetMs:time||undefined});
+          searchStats={requestedVisits:visits||null,budgetMs:time||null,elapsedMs:result.elapsedMs,stopReason:result.stopReason};
           move=result.move;simulations=result.simulations;backend=result.backend;modelSha256=result.modelSha256;
         }catch(error){
           if(error?.message==='v3 cancelled'||generation!==v3Generation)return;
@@ -38,10 +41,10 @@ self.onmessage=({data})=>{
       }
       if(!backend){
         const {ai,error}=await ready;if(error)throw error;
-        move=await ai.chooseMove(data.position,{depth:4});backend=ai.backend;
+        move=await ai.chooseMove(data.position,{depth});backend=ai.backend;
       }
       if(generation!==v3Generation)return;
-      self.postMessage({id:data.id,move,backend,...(simulations===undefined?{}:{simulations}),...(modelSha256?{modelSha256}:{})});
+      self.postMessage({id:data.id,move,backend,...(simulations===undefined?{}:{simulations,searchStats}),...(modelSha256?{modelSha256}:{})});
     }catch(error){
       if(generation===v3Generation)self.postMessage({id:data.id,error:error?.message??String(error)});
     }

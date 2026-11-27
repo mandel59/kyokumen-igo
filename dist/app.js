@@ -6,7 +6,7 @@ import {renderSurface,highlightSurface,starPoints,MARKER,MARKS,markerColor} from
 import {analyzeBoard} from './board-analysis.js';
 import {COUNTERS,MARK_KEYS,counterValues,loadDisplay,marksShown,saveDisplay} from './display.js';
 import {sphereProjection} from './sphere-projection.js';
-import {AI_CHOICES,loadAIChoice,saveAIChoice} from './ai-choice.js';
+import {AI_CHOICES,loadAIChoice,saveAIChoice,loadSearchSettings,saveSearchSettings,searchSettings} from './ai-choice.js';
 import {v3Supported} from './ai-support.js';
 import {loadBuildInfo} from './build-info.js';
 import {loadSavedGame,saveGame} from './persistence.js';
@@ -35,9 +35,15 @@ const aiAvailable=choice=>choice!=='v3'||v3Supported();
 let aiChoice=AI_CHOICES.includes(aiQuery?.get('ai'))?aiQuery.get('ai'):loadAIChoice(),workerChoice=null;
 // A device that cannot run v3 plays v2 whatever was asked for or saved earlier.
 if(!aiAvailable(aiChoice))aiChoice='v2';
+let searchPrefs=loadSearchSettings();
 let aiInfo={ai:aiChoice,backend:null,mainThread:false,failed:false};
 function renderAIInfo(){
   const {ai,backend,mainThread,failed}=aiInfo;
+  $('v3Limits').hidden=aiChoice!=='v3'||(backend&&ai==='v2');
+  $('v2Limits').hidden=!$('v3Limits').hidden;
+  $('aiVisits').value=String(searchPrefs.visits);
+  $('aiTime').value=String(searchPrefs.time);
+  $('aiDepth').value=String(searchPrefs.depth);
   for(const choice of AI_CHOICES){$('aiChoice_'+choice).checked=aiChoice===choice;$('aiChoice_'+choice).disabled=!aiAvailable(choice);}
   $('aiV3Note').textContent=aiAvailable('v3')?'初回に数 MB を取得':'この端末では使えません';
   $('aiNote').hidden=!(backend&&ai!==aiChoice);
@@ -213,6 +219,12 @@ function chooseAI(choice){
   if(searching)scheduleAI();
 }
 for(const choice of AI_CHOICES)$('aiChoice_'+choice).onchange=()=>chooseAI(choice);
+for(const id of ['aiVisits','aiTime','aiDepth'])$(id).onchange=()=>{
+  const visits=Number($('aiVisits').value),time=Number($('aiTime').value);
+  searchPrefs=searchSettings({visits:!time&&!visits&&id==='aiTime'?64:visits,time,depth:Number($('aiDepth').value)});
+  saveSearchSettings(searchPrefs);renderAIInfo();
+  if(thinking){cancelAI();scheduleAI();}
+};
 function startAIWorker(){try{ensureWorker();}catch{mainThreadAI().catch(()=>{});}}
 function canPlay(){return!replay&&!game.ended&&!thinking&&(settings.opponent==='human'||game.turn===settings.human);}
 const resultText=s=>s.winner?(s.winner===1?'黒':'白')+'の '+s.margin+' 目勝ち':'引き分け';
@@ -242,7 +254,7 @@ function scheduleAI(){
     update();
    };
    // Compute immediately; only hold back replies that would make the turn too brief.
-   const remaining=400-(Date.now()-started);
+   const remaining=(aiChoice==='v3'&&searchPrefs.time?0:400)-(Date.now()-started);
    if(remaining>0)timer=setTimeout(finish,remaining);
    else finish();
   };
@@ -250,7 +262,7 @@ function scheduleAI(){
    try{
     const ai=await mainThreadAI();
     if(id!==requestId||!thinking||answered)return;
-    handle(ai.chooseMove(aiPosition(game),{depth:4}));
+    handle(ai.chooseMove(aiPosition(game),{depth:searchPrefs.depth}));
    }catch{
     if(id!==requestId||!thinking||answered)return;
     answered=true;thinking=false;update('AIを実行できませんでした。待った、または新しい対局を選んでください。');
@@ -274,7 +286,7 @@ function scheduleAI(){
    activeWorker.onerror=workerFallback;
    activeWorker.onmessageerror=workerFallback;
    const position=aiPosition(game);
-   activeWorker.postMessage({id,position},[position.moves.buffer]);
+   activeWorker.postMessage({id,position,searchPrefs},[position.moves.buffer]);
   }catch{
    if(worker){worker.terminate();worker=null;}
    void fallback();

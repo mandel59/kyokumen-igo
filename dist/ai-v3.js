@@ -1,5 +1,5 @@
 import {createTopology} from './engine.js';
-import {createV3Search} from './ai-v3-search.js';
+import {createV3Search,runV3Search} from './ai-v3-search.js';
 import {createV3Inference,adjacencyFor} from './ai-v3-inference.js';
 
 // Shared across devices; calibrated on Pixel 8a against the 300ms target.
@@ -37,32 +37,16 @@ export async function createV3AI(options={}){
  let cancelled=0,busy=false;
  return {
   get backend(){return 'v3-'+inference.backend;},
-  async chooseMove(position,{seed=0,budgetMs,maxSimulations=V3_DEFAULT_SIMULATIONS}={}){
+  async chooseMove(position,{seed=0,budgetMs,maxSimulations=budgetMs===undefined?V3_DEFAULT_SIMULATIONS:undefined}={}){
    if(busy)throw new Error('v3 search already running');
-   if((budgetMs!==undefined&&(!Number.isFinite(budgetMs)||budgetMs<=0))||!Number.isInteger(maxSimulations)||maxSimulations<1||maxSimulations>0xffffffff)throw new Error('Invalid v3 search budget');
-   busy=true;const generation=cancelled;
+   busy=true;const generation=cancelled,start=performance.now();
    try{
-    search.start(position,{seed,fpu:configuredFpu});const adjacency=adjacencyForPosition(position);
-    const start=performance.now();let batches=0,lastBatchMs=0,stalled=0;
-    while(search.result().simulations<maxSimulations){
-     if(budgetMs!==undefined&&batches&&budgetMs-(performance.now()-start)<Math.max(1,lastBatchMs))break;
-     if(generation!==cancelled)throw new Error('v3 cancelled');
-     const completed=search.result().simulations,remaining=maxSimulations-completed;
-     const leaves=search.collect(Math.min(inference.batchSize,remaining),remaining);
-     if(!leaves.count){
-      const next=search.result().simulations;if(!next)break;
-      if(next===completed){if(++stalled>=16)throw new Error('v3 search stalled');}else stalled=0;
-      await new Promise(r=>setTimeout(r,0));continue;
-     }
-     stalled=0;
-     const batchStart=performance.now();const evaluation=await inference.evaluate(leaves,adjacency);
-     if(generation!==cancelled)throw new Error('v3 cancelled');
-     search.submit(leaves,evaluation);batches++;lastBatchMs=performance.now()-batchStart;
-     if(search.result().provenLoss)break;
-     // Let cancellation messages run between batches.
-     await new Promise(r=>setTimeout(r,0));
-    }
-    return {...search.result(),backend:this.backend,elapsedMs:performance.now()-start,batches};
+    search.start(position,{seed,fpu:configuredFpu});
+    const result=await runV3Search(search,inference,adjacencyForPosition(position),{
+     maxSimulations,budgetMs,start,yieldToWorker:true,
+     checkCancelled(){if(generation!==cancelled)throw Error('v3 cancelled');}
+    });
+    return {...result,backend:this.backend};
    }finally{search.cancel();busy=false;}
   },
   cancel(){cancelled++;search.cancel();},

@@ -20,6 +20,29 @@ try{
  }
  const game=new Game(createTopology('torus',7),6.5);search.start(aiPosition(game),{fpu:0});
  const legacy=await runTrainingSearch(search,inference,null,{visits:65,mode:'puct'});assert.equal(legacy.simulations,65);
+ // Advance a test clock at inference boundaries. Cover time alone beyond 64,
+ // an expired first batch, and both possible stops with a combined budget.
+ const descriptor=Object.getOwnPropertyDescriptor(globalThis,'performance');
+ try{
+  let now=0;
+  Object.defineProperty(globalThis,'performance',{configurable:true,value:{now:()=>now}});
+  const measured={async evaluate(batch){now+=1;return inference.evaluate(batch);}};
+  for(const [limits,reason,min,max] of [
+   [{budgetMs:1},'time',1,1],[{budgetMs:24},'time',65,10000],
+   [{visits:17,budgetMs:100},'visits',17,17],[{visits:65,budgetMs:1},'time',1,1]
+  ]){
+   search.start(aiPosition(game),{fpu:1});now=0;
+   const r=await runTrainingSearch(search,measured,null,limits);
+   assert.equal(r.stopReason,reason);assert.ok(r.simulations>=min&&r.simulations<=max);
+   assert.ok(r.move===null||game.analyze(r.move).ok);
+  }
+  game.play(0);game.pass();
+  game.komi=game.score().black-game.score().white-.5;
+  for(const visits of [17,65,129]){
+   search.start(aiPosition(game));const r=await runTrainingSearch(search,measured,null,{visits,mode:'puct'});
+   assert.equal(r.simulations,visits);assert.equal(r.move,null);
+  }
+ }finally{Object.defineProperty(globalThis,'performance',descriptor);}
  assert.deepEqual(legalPrior(Float32Array.of(1000,0,1000),[1,0,1]),[.5,0,.5]);
  assert.equal(trainingTarget([.5,.5],[.5,.5]).policySurprise,0);
  assert.throws(()=>trainingTarget([1,0],[.5,.5],NaN));
