@@ -370,6 +370,13 @@ console.log(viewport.width+'x'+viewport.height+' canvas simulation: UI integrati
   el('aiTime').value='0';el('aiTime').onchange();
   assert.equal(el('aiVisits').value,'64','removing the only limit restores fixed visits');
   const v3Worker=instances.at(-1);
+  el('pass').onclick();await tick();
+  const v3Request=v3Worker.requests.at(-1);
+  assert.deepEqual(v3Request.searchPrefs,{visits:64,time:0,depth:4});
+  const position=restoreAIPosition(v3Request.position);
+  v3Worker.onmessage({data:{id:v3Request.id,move:legacyChooseMove(position,{random:()=>0}),backend:'v3-wasm'}});
+  assert.equal(el('moveCount').textContent,'4 手','v3 displays the completed move immediately');
+  el('undo').onclick();
   el('aiChoice_v2').checked=true;el('aiChoice_v2').onchange();
   assert.equal(v3Worker.terminated,true);assert.doesNotMatch(instances.at(-1).url,/ai=v3/);
   instances.at(-1).onmessage({data:{type:'info',backend:'wasm'}});
@@ -397,7 +404,7 @@ console.log(viewport.width+'x'+viewport.height+' canvas simulation: UI integrati
  assert.equal(invalid.terminated,true);assert.equal(el('moveCount').textContent,'2 手','JS rejects invalid Worker moves and falls back');
  reset();delete globalThis.Worker;
  globalThis.setTimeout=realTimeout;globalThis.clearTimeout=realClearTimeout;Date.now=realNow;
- console.log('Persistent AI Worker UI tests passed: minimum 400 ms turn, immediate slow replies, compact transfer, reuse, cancellation during delay, stale responses and error/illegal-move fallback.');
+ console.log('Persistent AI Worker UI tests passed: v2 minimum 400 ms, immediate v3 and slow replies, compact transfer, reuse, cancellation during delay, stale responses and error/illegal-move fallback.');
 }
 
 // Zero/integer komi can draw; draws survive sharing and are neutral in both live/replay headers.

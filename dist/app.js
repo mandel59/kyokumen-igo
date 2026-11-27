@@ -254,7 +254,7 @@ function scheduleAI(){
     update();
    };
    // Compute immediately; only hold back replies that would make the turn too brief.
-   const remaining=(aiChoice==='v3'&&searchPrefs.time?0:400)-(Date.now()-started);
+   const remaining=(aiInfo.ai==='v3'?0:400)-(Date.now()-started);
    if(remaining>0)timer=setTimeout(finish,remaining);
    else finish();
   };
