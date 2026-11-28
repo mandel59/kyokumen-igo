@@ -14,6 +14,8 @@ import {matchStatistics} from './match-statistics.mjs';
 const args=process.argv.slice(2),arg=(key,fallback)=>args.includes(key)?args[args.indexOf(key)+1]:fallback;
 const pairs=Number(arg('--pairs','1')),simulations=Number(arg('--simulations','128')),seed=Number(arg('--seed','20261101'));
 if(!Number.isInteger(pairs)||pairs<1||!Number.isInteger(simulations)||simulations<2||!Number.isInteger(seed))throw new Error('Invalid match options');
+const threads=Number(arg('--onnx-threads','4'));
+if(!Number.isInteger(threads)||threads<1)throw Error('Invalid ONNX thread count');
 const playerMode=arg('--player','puct');
 if(!['puct','offline'].includes(playerMode))throw new Error('Invalid native player mode');
 const bytes=readFileSync(new URL('../../dist/ai-v3.wasm',import.meta.url));
@@ -33,13 +35,13 @@ async function player(model,tactics,side){
   if(tactics!=='safe')throw Error('Offline native player requires safe tactics');
   let inference;
   const ai=await createOfflineAI({fpu,createSearch:()=>createV3Search({load:async()=>loaded}),createInference:async()=>{
-   inference=teacher?await createTeacherInference({directory:teacher,device:arg('--'+side+'-device','cuda')}):await createNodeInference(model);
+   inference=teacher?await createTeacherInference({directory:teacher,device:arg('--'+side+'-device','cuda')}):await createNodeInference(model,{threads});
    if(!teacher){inference.backend='onnx-cpu';inference.batchSize=8;}return inference;
   }});
   const config={model:inference.manifest.sha256,bundleModel:inference.bundleManifest?.sha256??inference.manifest.sha256,modelRoutes:inference.bundleManifest?.modelRoutes??null,format:teacher?'offline-teacher-v1':'v3-onnx',backend:ai.backend,tactics,fpu,visits,wasmSha256:createHash('sha256').update(loaded).digest('hex')};
   return {name:config.model+':offline:fpu='+fpu,config,async setKind(kind){await inference.setKind?.(kind);config.model=inference.manifest.sha256;},choose:(position,seed)=>ai.chooseMove(position,{seed,maxSimulations:visits,diagnostics:arg('--diagnostics','false')==='true'}),dispose:()=>ai.dispose()};
  }
- const search=await createV3Search({load:async()=>loaded}),inference=await createNodeInference(model);
+ const search=await createV3Search({load:async()=>loaded}),inference=await createNodeInference(model,{threads});
  const config={model:inference.manifest.sha256,bundleModel:inference.bundleManifest.sha256,modelRoutes:inference.bundleManifest.modelRoutes??null,tactics,fpu,visits,wasmSha256:createHash('sha256').update(loaded).digest('hex')};
  return {name:inference.manifest.sha256+':tactics='+tactics+':fpu='+fpu,config,async setKind(kind){await inference.setKind(kind);config.model=inference.manifest.sha256;},async choose(position,seed,adjacency){
   search.start(position,{seed,tactics:tactics!=='none',fpu});let root,stalled=0;
@@ -55,7 +57,7 @@ async function player(model,tactics,side){
 let state=seed>>>0||1;const random=()=>{state^=state<<13;state^=state>>>17;state^=state<<5;return state>>>0;};
 const a=await player(arg('--a','dist/models/v3'),arg('--a-tactics','safe'),'a');
 let b;try{b=await player(arg('--b','v2'),arg('--b-tactics','safe'),'b');}catch(error){await a.dispose();throw error;}
-const report={schemaVersion:1,playerMode,seed,pairsPerBoard:pairs,simulations,komi:6.5,openingMoves:4,a:a.name,b:b.name,aConfig:{...a.config},bConfig:{...b.config},
+const report={schemaVersion:1,playerMode,onnxThreads:threads,seed,pairsPerBoard:pairs,simulations,komi:6.5,openingMoves:4,a:a.name,b:b.name,aConfig:{...a.config},bConfig:{...b.config},
  condition:playerMode==='offline'?'Finite fixed visits, research-only native ONNX/Torch inference; separate per-player budgets/backends, no wall-time cutoff or speed claim.':'Fixed v3 simulations (certified losses stop early) vs v2 depth 4 or another v3; native CPU inference, not a browser equal-time strength estimate.',boards:[]};
 const output=arg('--output','tools/ai-gnn/target/match.json');
 try{

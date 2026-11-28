@@ -5,7 +5,7 @@ import tempfile
 import unittest
 import torch
 from model import GraphNet
-from train import Prepared, load_data, loss_for, sampling_weights, split_games, surprise_weights, configure_trainable
+from train import Prepared, load_data, loss_for, sampling_weights, split_games, surprise_weights, configure_trainable, parent_replay_counts, read_manifest
 
 
 def item(game, kind='torus', size=7, source='teacher', score=0., ply=0):
@@ -16,6 +16,16 @@ def item(game, kind='torus', size=7, source='teacher', score=0., ply=0):
 
 
 class TrainingTests(unittest.TestCase):
+    def test_archived_parent_replay_counts_use_the_parent_training_ids(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "manifest.json.gz"
+            with gzip.open(path, "wt", encoding="utf-8") as f:
+                json.dump({"trainGames": ["old"], "validationGames": ["held-out"]}, f)
+            records = [item("old"), item("old", ply=1), item("new")]
+            self.assertEqual(parent_replay_counts(records, read_manifest(path)), {
+                "knownGames": 1, "newGames": 1, "rowsFromKnownGames": 2, "rowsFromNewGames": 1})
+            self.assertIsNone(parent_replay_counts(records, {}))
+
     def test_policy_only_update_preserves_backbone_and_nonpolicy_outputs(self):
         torch.manual_seed(20261028)
         model=GraphNet().eval()

@@ -1,0 +1,11 @@
+{
+  "trainingReference": "experiments/ai/v3/2026-11-28-plane-continuation/plan.json",
+  "change": "Same incumbent starting checkpoint, seed, update count and final epoch as the old-only continuation; add audited, partitioned selfplay roots with KataGo targets.",
+  "pilotSeeds": {
+    "plane7": 271244693,
+    "plane9": 1369553329,
+    "plane11": 125432901
+  },
+  "independentFirstSeed": 1723913441,
+  "decision": "Apply the same screen and independent decision from the parent plan, on newly generated seeds; no old independent games used in training or aggregation."
+}

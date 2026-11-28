@@ -1,0 +1,71 @@
+{
+  "pilot": {
+    "games": 48,
+    "completed": 48,
+    "capped": 0,
+    "wins": 21,
+    "draws": 0,
+    "losses": 27,
+    "score": 21,
+    "boards": [
+      {
+        "board": "plane7",
+        "games": 16,
+        "score": 6,
+        "pairScores": [
+          0.5,
+          0,
+          0.5,
+          0,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "board": "plane9",
+        "games": 16,
+        "score": 3,
+        "pairScores": [
+          0,
+          0.5,
+          0,
+          0.5,
+          0,
+          0,
+          0,
+          0.5
+        ]
+      },
+      {
+        "board": "plane11",
+        "games": 16,
+        "score": 12,
+        "pairScores": [
+          1,
+          0.5,
+          0.5,
+          1,
+          1,
+          1,
+          0.5,
+          0.5
+        ]
+      }
+    ],
+    "scoreRate": 0.4375,
+    "pairedBootstrap": {
+      "seed": 191352434,
+      "iterations": 10000,
+      "unit": "colour-swapped opening pair",
+      "stratifiedByBoard": true,
+      "interval95": [
+        0.3333333333333333,
+        0.5208333333333334
+      ]
+    }
+  },
+  "screenPassed": false,
+  "decision": "stop-at-screen"
+}

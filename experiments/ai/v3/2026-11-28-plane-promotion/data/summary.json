@@ -1,0 +1,131 @@
+{
+  "replay": {
+    "parentPlanePositions": 6952,
+    "childPlanePositions": 6952,
+    "newGamePly": 0,
+    "sameGamePlyChangedInputOrTarget": 0,
+    "sameGamePlySameInputAndTarget": 6952
+  },
+  "design": {
+    "split": 0.625,
+    "results": [
+      {
+        "rate": 0.5,
+        "old": 0.026182776575664483,
+        "screen": 0.30237246180883226,
+        "trials": 30000,
+        "reachFull": 0.7264333333333334,
+        "approximatePass": 0.025233333333333333
+      },
+      {
+        "rate": 0.55,
+        "old": 0.12107064287049901,
+        "screen": 0.6128031998938155,
+        "trials": 30000,
+        "reachFull": 0.9612,
+        "approximatePass": 0.8212333333333334
+      },
+      {
+        "rate": 0.6,
+        "old": 0.3678054249744422,
+        "screen": 0.8742560600098421,
+        "trials": 30000,
+        "reachFull": 0.9984333333333333,
+        "approximatePass": 0.9984333333333333
+      }
+    ]
+  },
+  "original": {
+    "decision": "stop-at-interim",
+    "pilot": {
+      "wins": 29,
+      "losses": 19,
+      "draws": 0,
+      "completed": 48,
+      "capped": 0,
+      "boards": [
+        {
+          "board": "plane7",
+          "score": 9,
+          "games": 16
+        },
+        {
+          "board": "plane9",
+          "score": 8,
+          "games": 16
+        },
+        {
+          "board": "plane11",
+          "score": 12,
+          "games": 16
+        }
+      ]
+    },
+    "interim": {
+      "wins": 40,
+      "losses": 56,
+      "draws": 0,
+      "completed": 96,
+      "capped": 0,
+      "boards": [
+        {
+          "board": "plane7",
+          "score": 10,
+          "games": 32
+        },
+        {
+          "board": "plane9",
+          "score": 14,
+          "games": 32
+        },
+        {
+          "board": "plane11",
+          "score": 16,
+          "games": 32
+        }
+      ]
+    }
+  },
+  "refreshed": {
+    "model": "8b233675423f0e07baec47f4a2ba343a18b3f19fcd55ebf809b78cd2fb84babc",
+    "decision": "stop-at-screen",
+    "pilot": {
+      "wins": 21,
+      "losses": 27,
+      "draws": 0,
+      "completed": 48,
+      "capped": 0,
+      "boards": [
+        {
+          "board": "plane7",
+          "score": 6,
+          "games": 16
+        },
+        {
+          "board": "plane9",
+          "score": 3,
+          "games": 16
+        },
+        {
+          "board": "plane11",
+          "score": 12,
+          "games": 16
+        }
+      ]
+    },
+    "data": {
+      "newPositions": {
+        "train": 360,
+        "validation": 72
+      },
+      "duplicatePositionsSkipped": 0
+    },
+    "trainingRepeatedIdenticalONNX": true,
+    "parentTrainingReplay": {
+      "knownGames": 90,
+      "newGames": 30,
+      "rowsFromKnownGames": 6952,
+      "rowsFromNewGames": 360
+    }
+  }
+}

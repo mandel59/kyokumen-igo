@@ -165,6 +165,22 @@ def surprise_weights(records, base, fraction):
     return result
 
 
+def read_manifest(path):
+    opener = gzip.open if Path(path).suffix == ".gz" else open
+    with opener(path, "rt", encoding="utf-8") as stream:
+        return json.load(stream)
+
+
+def parent_replay_counts(train, parent):
+    if parent is None or "trainGames" not in parent:
+        return None
+    seen = set(parent["trainGames"])
+    ids = [r["record"]["gameId"] for r in train]
+    unique = set(ids)
+    return dict(knownGames=len(unique & seen), newGames=len(unique - seen),
+                rowsFromKnownGames=sum(g in seen for g in ids), rowsFromNewGames=sum(g not in seen for g in ids))
+
+
 def dataset_summary(records):
     return {source:dict(positions=sum(r['record']['source']==source for r in records),
         games=len({r['record']['gameId'] for r in records if r['record']['source']==source}))
@@ -534,10 +550,15 @@ def main():
         parser.error('Invalid learning rate range')
     if args.policy_temperature <= 0 or not 0 <= args.minimum_policy_confidence <= 1 or args.policy_anchor_weight < 0 or (args.policy_anchor_weight and not args.policy_anchor):
         parser.error('Invalid policy supervision settings')
-    if args.resume and not args.split_manifest:
-        previous = Path(args.resume).with_name('manifest.json')
-        if previous.is_file():
-            args.split_manifest = str(previous)
+    parent_manifest = None
+    if args.resume:
+        for name in ("manifest.json", "manifest.json.gz"):
+            previous = Path(args.resume).with_name(name)
+            if previous.is_file():
+                parent_manifest = read_manifest(previous)
+                if not args.split_manifest:
+                    args.split_manifest = str(previous)
+                break
     torch.set_num_threads(4)
     torch.manual_seed(args.seed)
     device = "cuda" if args.device == "auto" and torch.cuda.is_available() else args.device
@@ -561,12 +582,13 @@ def main():
             raise ValueError('Normal-only learning requires replay-classified decisionReason on every row')
     if args.normal_training:
         records = [r for r in records if r['record'].get('decisionReason')!='certified-loss']
-    pinned = json.loads(Path(args.split_manifest).read_text(encoding='utf-8')) if args.split_manifest else None
+    pinned = read_manifest(args.split_manifest) if args.split_manifest else None
     train, validation = split_games(records, args.seed, pinned)
     if args.require_validation_policy and any(r['record']['source']=='selfplay' and r['record'].get('policyEligible',True) and not r['has_validation_policy'] for r in validation):
         raise ValueError('Selfplay validation root is missing its explicit common policy target')
     data_sources = dict(train=dataset_summary(train),validation=dataset_summary(validation))
-    print(json.dumps(dict(dataSources=data_sources)),flush=True)
+    replay_counts = parent_replay_counts(train, parent_manifest)
+    print(json.dumps(dict(dataSources=data_sources, parentTrainingReplay=replay_counts)),flush=True)
     topology_data = json.loads(Path(args.topologies).read_text(encoding="utf-8"))
     adjacency = {}
     for t in topology_data:
@@ -708,7 +730,7 @@ def main():
             samplesPerEpoch=args.samples_per_epoch or len(train),freshGenerationFraction=args.fresh_generation_fraction,
             emaDecay=args.ema_decay,learningRateSchedule='cosine' if args.cosine else 'constant',minimumLearningRate=args.minimum_learning_rate,
             splitManifestSha256=hashlib.sha256(Path(args.split_manifest).read_bytes()).hexdigest() if args.split_manifest else None,
-            dataSources=data_sources,
+            dataSources=data_sources, parentTrainingReplay=replay_counts,
             policyTemperature=args.policy_temperature,minimumPolicyConfidence=args.minimum_policy_confidence,
             policyAnchorSha256=hashlib.sha256(Path(args.policy_anchor).read_bytes()).hexdigest() if args.policy_anchor else None,policyAnchorWeight=args.policy_anchor_weight,
             curveAnchorSha256=hashlib.sha256(Path(args.curve_anchor).read_bytes()).hexdigest() if args.curve_anchor else None,curveAnchorWeight=args.curve_anchor_weight,

@@ -268,6 +268,12 @@ NodeのcreateNodeInference(directory,{kind:'plane'})も同じ経路とハッシ�
 
 学習・再解析・対局CLIではnode-topology-inference.mjsのcreateTopologyNodeInferenceを使い、各盤面の評価前にsetKind(kind)を呼ぶ。manifestは現在の子モデル、bundleManifestは固定した構成全体を示す。実際に使った子モデルSHAを棋譜や教師の由来に記録する。これは逐次処理用で、推論中の切替・破棄を拒否する。
 
+## 平面モデルの継続学習と対局評価
+
+`evaluate-candidate.mjs PLAN OUTPUT [JOBS]` は、固定した候補と現行モデルの予選棋譜を検証し、条件を満たせば未使用のシードで独立対局を実行する。開始局面ごとに先後を交換し、中間判定は打ち切りにだけ使う。最終の棋力判定には独立対局だけを使い、時間制限下での製品評価は別に行う。候補、比較相手、探索WASM、予選棋譜と計画を固定してから実行する。中断した場合は同じ出力先で再実行すると、保存済みの対局を検証して続きから始める。独立対局は複数ジョブを各ONNXセッション1スレッドで実行する。
+
+`refresh-plane-targets.mjs PLAN SELFPLAY_PREFIX OUTPUT` は、学習専用の完了済み自己対局から指定数の局面を取り、ローカルのKataGoで再解析する。元の特徴量、合法手、終局から計算した教師ラベルを再生検証し、新しい方策とゲーム単位の分割を出力する。学習前に旧コーパスと照合した件数も記録する。[判定条件・新規データ・実行例](../../experiments/ai/v3/2026-11-28-plane-promotion/README.md)
+
 ## 探索予算の指定
 
 自己対局の `--simulations N` は訪問上限、`--budget-ms N` は各手の考慮時間（ミリ秒）です。両方を指定できます。指定なしは64訪問、時間だけの場合はPUCTで探索します。固定訪問数は比較実験を再現したいときに使います。時間を指定した棋譜には実訪問数・経過時間・終了理由を記録します。再解析では `--low-visits N` と `--high-visits N` で教師の訪問上限（既定128・512）を個別に設定でき、`--budget-ms N` を併用できます。

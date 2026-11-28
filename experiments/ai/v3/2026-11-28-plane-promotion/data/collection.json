@@ -1,0 +1,21 @@
+{
+  "baseline": "dist/models/v3/plane",
+  "modelHash": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+  "seeds": {
+    "plane7": 1749239101,
+    "plane9": 1346700423,
+    "plane11": 1985263449
+  },
+  "gamesPerBoard": 12,
+  "validationIndices": [
+    4,
+    9
+  ],
+  "rootsPerGame": 12,
+  "eligible": "Starting at ply 4, select uniformly spaced normal or tactics-pruned eligible roots in each complete training-only selfplay game. Never train on evaluation matches.",
+  "studentVisits": 64,
+  "teacherVisits": 512,
+  "provenance": "tools/ai-tuner/target/katago-distillation-20261027/provenance.json",
+  "teacherHash": "3d8a24697ba25fe4da39af4c2b6bd405907b0ad8295322f5a550fa2d8fe4a2f4",
+  "teacherConfig": "tools/ai-gnn/target/fresh-data-study-20261028/analysis.cfg"
+}

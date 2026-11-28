@@ -4,7 +4,7 @@ import{resolve,join}from'node:path';
 import{pathToFileURL}from'node:url';
 import{v3ModelRoute}from'../../dist/ai-v3-routing.js';
 import{createNodeInference}from'./node-inference.mjs';
-export async function createTopologyNodeInference(directory,{initialKind='torus'}={}){
+export async function createTopologyNodeInference(directory,{initialKind='torus',threads=4}={}){
  directory=resolve(directory);const bundleManifest=JSON.parse(readFileSync(join(directory,'manifest.json'))),manifestURL=pathToFileURL(join(directory,'manifest.json'));
  let active=null,key=null,disposed=false,busy=false;
  async function setKind(kind){
@@ -14,7 +14,7 @@ export async function createTopologyNodeInference(directory,{initialKind='torus'
   const route=v3ModelRoute(manifestURL,bundleManifest,kind);
   if(active&&key===route.manifestURL.href)return;
   const previous=active;active=null;key=null;await previous?.dispose();
-  active=await createNodeInference(directory,{kind});key=route.manifestURL.href;
+  active=await createNodeInference(directory,{kind,threads});key=route.manifestURL.href;
   }finally{busy=false;}
  }
  await setKind(initialKind);

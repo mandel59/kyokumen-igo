@@ -6,13 +6,14 @@ import {resolve,join,dirname} from 'node:path';
 import {pathToFileURL,fileURLToPath} from 'node:url';
 import {v3ModelRoute} from '../../dist/ai-v3-routing.js';
 import {validateManifest} from '../../dist/ai-v3-inference.js';
-export async function createNodeInference(directory,{kind,ignoreRouting=false}={}){
+export async function createNodeInference(directory,{kind,ignoreRouting=false,threads=4}={}){
+ if(!Number.isInteger(threads)||threads<1)throw Error('Expected a positive ONNX thread count');
  directory=resolve(directory);const manifest=JSON.parse(readFileSync(join(directory,'manifest.json'),'utf8'));
  validateManifest(manifest);
  if(manifest.modelRoutes&&!ignoreRouting){
   if(!kind)throw new Error('Routed model requires an explicit board kind');
   const route=v3ModelRoute(pathToFileURL(join(directory,'manifest.json')),manifest,kind);
-  const inference=await createNodeInference(dirname(fileURLToPath(route.manifestURL)),{ignoreRouting:true});
+  const inference=await createNodeInference(dirname(fileURLToPath(route.manifestURL)),{ignoreRouting:true,threads});
   if(inference.manifest.sha256!==route.expectedModelSha256){await inference.dispose();throw new Error('Routed child checksum mismatch');}
   return inference;
  }
@@ -24,7 +25,7 @@ export async function createNodeInference(directory,{kind,ignoreRouting=false}={
   sessionBytes=readFileSync(join(directory,manifest.compact.model));
   if(createHash('sha256').update(sessionBytes).digest('hex')!==manifest.compact.sha256)throw Error('Compact model checksum mismatch');
  }
- const session=await ort.InferenceSession.create(sessionBytes,{executionProviders:['cpu'],intraOpNumThreads:4});
+ const session=await ort.InferenceSession.create(sessionBytes,{executionProviders:['cpu'],intraOpNumThreads:threads});
  const cache={};
  return {manifest,compact,async evaluate(request,adjacency,{auxiliary=false}={}){
   const n=request.count,input=compact?compactBoardInputs(request,adjacency,cache):{...request,adjacency,points:160};

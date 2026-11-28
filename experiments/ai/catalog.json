@@ -288,6 +288,12 @@
       "architecture": "v3",
       "title": "平面盤のKataGo教師による継続学習",
       "path": "v3/2026-11-28-plane-continuation/"
+    },
+    {
+      "id": "v3/2026-11-28-plane-promotion",
+      "architecture": "v3",
+      "title": "学習データの更新と平面候補の段階評価",
+      "path": "v3/2026-11-28-plane-promotion/"
     }
   ]
 }

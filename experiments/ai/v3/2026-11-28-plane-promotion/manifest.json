@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-11-28-plane-promotion",
+  "architecture": "v3",
+  "title": "学習データの更新と平面候補の段階評価",
+  "source": {
+    "baseCommit": "4259142162bb59a81abadd07b0d77b17a6bf877a"
+  },
+  "variants": [
+    "plane-continuation",
+    "current-plane",
+    "refreshed-plane"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "946d54ccf5e67f3886a71f6e9f0e6b317d943328eaf4419a55c7becfe2f7c484"
+  },
+  "result": {
+    "path": "data/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/audit-replay.py",
+      "sha256": "464b3506f04fbfacad5dfe8aabcddcedd72030b8ae5c07ec6b5054901c4ff069"
+    },
+    {
+      "path": "data/calibrate.mjs",
+      "sha256": "615b2d555e34db70556ca7ed87b10a4d4dc016744dd3fe276cbe4095025462b0"
+    },
+    {
+      "path": "data/calibration.json",
+      "sha256": "8246a23a9acc9b53a5c17157df6781933cf45bd416a782da6a999ac892c0a422"
+    },
+    {
+      "path": "data/collection.json",
+      "sha256": "f6851d051f4826b63458b833107841deddda5bfea504ac7fd22db1a16b85e46e"
+    },
+    {
+      "path": "data/evaluate-refresh.mjs",
+      "sha256": "718fbeeed988b4f37ec11bf8bdbea962e0de6df2da4c513321dd1bd68d0d71d8"
+    },
+    {
+      "path": "data/fresh/games.json",
+      "sha256": "728af759b218abbad64e18c98f276d1e4f04be7d793c8345af1d0696981787ba"
+    },
+    {
+      "path": "data/fresh/targets.jsonl.gz",
+      "sha256": "64b789c4f0fd06f43b625d4226e6ff44f9019fcd8b1406084b6942b325501277"
+    },
+    {
+      "path": "data/matches/plane11-0.json",
+      "sha256": "ef1c6edb70ecee6e099cd0a920344fe7bbf4d76855d4b65e211c80a08eb6feb1"
+    },
+    {
+      "path": "data/matches/plane11-12.json",
+      "sha256": "c21608f1c1d5c24c3fb2f164b9077182b372a951f8fab15f74ae490c05b51913"
+    },
+    {
+      "path": "data/matches/plane11-4.json",
+      "sha256": "a12586a910f6aa53f03053ab6788a7932dddf3ee09554bb070a7c4dcd06aae44"
+    },
+    {
+      "path": "data/matches/plane11-8.json",
+      "sha256": "cd4130fb7d4b6a8cbe89f43d421e9770504af2919569931cfd2e5f38df2f0095"
+    },
+    {
+      "path": "data/matches/plane7-0.json",
+      "sha256": "b18b3f100dc2015ece82dc5ba04d7d166b9d1ef7a3fc0adcdf87cb661a115392"
+    },
+    {
+      "path": "data/matches/plane7-12.json",
+      "sha256": "aa261cdf52feece52a324bf1308a8115c57689bb63f54de0383711f617653f42"
+    },
+    {
+      "path": "data/matches/plane7-4.json",
+      "sha256": "77645f1d1701200886b9f354cc16051d2cbb6d0699581f1c5612a230cd6dc9e0"
+    },
+    {
+      "path": "data/matches/plane7-8.json",
+      "sha256": "2dcce466bd595b4d6f1372c557f8099c8c0d4d6d127e6ef61532d645a2ec9080"
+    },
+    {
+      "path": "data/matches/plane9-0.json",
+      "sha256": "07c0f4cd013b9a4a7d0dbf1e091c965a24366e5babfc4a0b7bc78bf35931fff9"
+    },
+    {
+      "path": "data/matches/plane9-12.json",
+      "sha256": "853addd0098b12d32f63361d38dc2c2244af5b71b655c06bedd8ec25b9b9ecb6"
+    },
+    {
+      "path": "data/matches/plane9-4.json",
+      "sha256": "9854a463798c097d5b461340506438df7e2958889d64e5f366ac7d8bc206fe9a"
+    },
+    {
+      "path": "data/matches/plane9-8.json",
+      "sha256": "17dedb49e5c8c1f49ce3bf73dcc51dba0be50cee9815af84aee0a7b5e9e5d519"
+    },
+    {
+      "path": "data/matches/registration.json",
+      "sha256": "c8889fd166bb47be8d465679f770a7d02349250cfcbd0a7350f2d9d7f384f796"
+    },
+    {
+      "path": "data/matches/summary.json",
+      "sha256": "8ef1c70563095d03ddde0d7fd971e09f2b853bee3767706f3f8e23b02b6c7955"
+    },
+    {
+      "path": "data/refresh-matches/registration.json",
+      "sha256": "2332f69c61fbb9828007e28ebb16b37b19bf7883d218311d38ecc39f77257374"
+    },
+    {
+      "path": "data/refresh-matches/summary.json",
+      "sha256": "9f5a326005e5bf8c9b000333214f2c97dc727c378013997fe09272f6e2fd3be2"
+    },
+    {
+      "path": "data/refresh-model/KataGo-NN-LICENSE.txt",
+      "sha256": "178b983a067e7e92d6e908d5e12e331a7f00f79b3b96bee24f95976120104c70"
+    },
+    {
+      "path": "data/refresh-model/compact.onnx",
+      "sha256": "d0944eb169ad0950479e07ed3dec4aa8082518a9c3b716ec77706a7ccab7b537"
+    },
+    {
+      "path": "data/refresh-model/golden.json",
+      "sha256": "4bb6ec83f854bd59f4aee48277be887a8ebb789b3e63cad7b6dcf539cb8a4e7a"
+    },
+    {
+      "path": "data/refresh-model/manifest.json",
+      "sha256": "a306a37ef72dcb606716e066a0c1e6c66465381358616b111b87bf3a7b3083db"
+    },
+    {
+      "path": "data/refresh-model/model.onnx",
+      "sha256": "8b233675423f0e07baec47f4a2ba343a18b3f19fcd55ebf809b78cd2fb84babc"
+    },
+    {
+      "path": "data/refresh-model/weights.f32",
+      "sha256": "4c78393d57fc072674d7b6980838f77844fbed11f960851e3d115741eb68ca13"
+    },
+    {
+      "path": "data/refresh-model/weights.pt",
+      "sha256": "5d5a407816f0a26bbb98c330b85fd3ea30497df6a5038c8ca71d53a5ad1f9de5"
+    },
+    {
+      "path": "data/refresh-pilot/evaluation.json",
+      "sha256": "eb306c71d873531de284a4a3f6334bc2fdd8b5c5e639051cf557de99ca07f374"
+    },
+    {
+      "path": "data/refresh-pilot/plane11.json",
+      "sha256": "1de5d80065d8d0b6159f409ec4b84815c1b8ca7f12b3d4eefdf0a2a0f1a813d5"
+    },
+    {
+      "path": "data/refresh-pilot/plane7.json",
+      "sha256": "4d197a5ffcb71ee7e3d2f042faf6c28c1ffcca6daff6cbebd73a65734e8a2363"
+    },
+    {
+      "path": "data/refresh-pilot/plane9.json",
+      "sha256": "05fbacc8ce7dbd64c273cf876771e1ab8a2e3c0ad62659bb9a4ebf9cb59d1af6"
+    },
+    {
+      "path": "data/refresh-plan.json",
+      "sha256": "794b182ceda7419e3cd8faa25e4b4d2d931b337fac6e054c7ce48d3c3ad21ce5"
+    },
+    {
+      "path": "data/replay.json",
+      "sha256": "191167d6d7577c57cc19e8ab88377488ff04d9d15d8eedd1a4d4c80690565861"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "234b90a1bce10e790a15fb6408cb449a7f6433627eafc682af276a511b86b210"
+    },
+    {
+      "path": "data/train-refresh.py",
+      "sha256": "79d84301500a97e05ee44e7c73fc325c33aaf4f817ddebf2b451a874b9bcdf91"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "planSha256": "946d54ccf5e67f3886a71f6e9f0e6b317d943328eaf4419a55c7becfe2f7c484",
+  "sources": {
+    "evaluate-candidate.mjs": "d3dbd9d890fa71922155089730c3e681221d6749ec4282f5b7f3aeeba53f9355",
+    "match.mjs": "8348440b5126a2266997bf2d96f90e869a7fa981ba5082851a8e8e8c48a0540e",
+    "match-statistics.mjs": "7d58a951326130133dd6f207f8e764339c174ad64fc7a4533575dd8c96cad997",
+    "offline-player.mjs": "f30f8eb4ad529fcdbfa910ecb5fa03833d2de5a333fb83b10ce24bf6e3ad7093",
+    "node-inference.mjs": "44ff007ff596b2737a3315c3f7aebef760b98012e7b2ba3244ef38400339771c",
+    "node-topology-inference.mjs": "a50ae316225356551f0b3a4ca424bc0ef3b7051929b6acd49435d44db18b9696"
+  },
+  "pilot": {
+    "plane7": "9626f11d9e35ad81a06a7cfac16f2798e3413f5c7db7085247da1dd4f79d6105",
+    "plane9": "8768d9def393c26a014c419402d808d001d1c69e3f89d47f140e0c6d276c028e",
+    "plane11": "65f13dcf67081b95c3b723ad35dc43c3a67fb1cb165dfa625f65e3775df6435c"
+  }
+}
