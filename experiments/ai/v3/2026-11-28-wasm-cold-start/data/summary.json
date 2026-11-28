@@ -1,0 +1,84 @@
+{
+  "edge": {
+    "browser": "158.0.4370.45",
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor",
+    "cases": [
+      {
+        "delayMs": 0,
+        "metrics": {
+          "serial": {
+            "readyMs": 333.6,
+            "firstMs": 431.3,
+            "secondMs": 45.7
+          },
+          "overlap": {
+            "readyMs": 319.3,
+            "firstMs": 422,
+            "secondMs": 46.7
+          }
+        },
+        "firstReductionPct": 2.2,
+        "passed": true
+      },
+      {
+        "delayMs": 35,
+        "metrics": {
+          "serial": {
+            "readyMs": 996.4,
+            "firstMs": 1061.5,
+            "secondMs": 83.9
+          },
+          "overlap": {
+            "readyMs": 854.2,
+            "firstMs": 929.4,
+            "secondMs": 83.8
+          }
+        },
+        "firstReductionPct": 12.4,
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "firefox": {
+    "browser": "161.0",
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor",
+    "cases": [
+      {
+        "delayMs": 0,
+        "metrics": {
+          "serial": {
+            "readyMs": 271,
+            "firstMs": 354.5,
+            "secondMs": 54
+          },
+          "overlap": {
+            "readyMs": 245.5,
+            "firstMs": 327.5,
+            "secondMs": 52
+          }
+        },
+        "firstReductionPct": 7.6,
+        "passed": true
+      },
+      {
+        "delayMs": 35,
+        "metrics": {
+          "serial": {
+            "readyMs": 898.5,
+            "firstMs": 982.5,
+            "secondMs": 52.5
+          },
+          "overlap": {
+            "readyMs": 769,
+            "firstMs": 855,
+            "secondMs": 53
+          }
+        },
+        "firstReductionPct": 13,
+        "passed": true
+      }
+    ],
+    "passed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "base": "4699ce65aa55001a58b496e22e23e2faa4b37464",
+  "variants": [
+    "serial",
+    "overlap"
+  ],
+  "cases": [
+    {
+      "delayMs": 0
+    },
+    {
+      "delayMs": 35
+    }
+  ],
+  "setup": "Production module Worker, explicitly selected WASM, plane9, immediate 64-visit move followed by the same position, seed 17. Eight paired repetitions across two midgames. Real Edge and Firefox, fresh Workers, no-store HTTP. Simulated delay per static file, no bandwidth cap.",
+  "adoption": "At 35 ms per resource, reduce median launch-to-first by at least 5% on both browsers, with no more than 5% regression at zero added delay. Require identical moves and exact visits for all fixed comparisons, no v2 WASM fetch on successful v3, working v2 and failure fallback."
+}

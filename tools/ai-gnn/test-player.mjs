@@ -3,17 +3,23 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {Game,createTopology} from '../../dist/engine.js';
-import {aiPosition,AI_BOARDS} from '../../dist/ai-position.js';
+import {aiPosition,AI_BOARDS,validateAIPosition} from '../../dist/ai-position.js';
+import {createVisitPacer} from '../../dist/ai-v3-pacing.js';
 import {createV3Search} from '../../dist/ai-v3-search.js';
-import {adjacencyFor} from '../../dist/ai-v3-inference.js';
+import {adjacencyFor,preloadWasmRuntime} from '../../dist/ai-v3-inference.js';
 const source=readFileSync(new URL('../../dist/ai-v3.js',import.meta.url),'utf8');
 const wasm=readFileSync(new URL('../../dist/ai-v3.wasm',import.meta.url));
 async function player(latency,searchFactory=()=>createV3Search({load:async()=>wasm})){
  let clock=0;
  const context=vm.createContext({Int32Array,performance:{now:()=>clock},setTimeout:fn=>queueMicrotask(fn)});
+ // The batch runner and the player must observe the same simulated clock.
+ const runner=new vm.SourceTextModule(readFileSync(new URL('../../dist/ai-v3-search.js',import.meta.url),'utf8'),{context});
+ await runner.link(()=>new vm.SyntheticModule(['validateAIPosition'],function(){this.setExport('validateAIPosition',validateAIPosition);},{context}));
+ await runner.evaluate();
  const modules={
-  './engine.js':{createTopology},'./ai-v3-search.js':{createV3Search:searchFactory},
-  './ai-v3-inference.js':{adjacencyFor,async createV3Inference(){return{
+  './engine.js':{createTopology},'./ai-v3-pacing.js':{createVisitPacer},
+  './ai-v3-search.js':{createV3Search:searchFactory,runV3Search:runner.namespace.runV3Search},
+  './ai-v3-inference.js':{adjacencyFor,preloadWasmRuntime,async createV3Inference(){return{
    backend:'wasm',batchSize:8,manifest:{search:{fpu:1}},async evaluate(request){
     clock+=latency;const policy=new Float32Array(request.count*161),wdl=new Float32Array(request.count*3);
     for(let b=0;b<request.count;b++)for(let p=0;p<161;p++)policy[b*161+p]=p===160?-10:-.01*p;
@@ -55,7 +61,7 @@ try{
 const stalled=await player(1,async()=>{
  let simulations=0;
  return{start(){simulations=0;},collect(){return{count:simulations?0:1};},submit(){simulations++;},
-  result(){return{simulations,move:0,provenLoss:false};},cancel(){},dispose(){}};
+  completed(){return simulations;},provenLoss(){return false;},result(){return{simulations,move:0,provenLoss:false};},cancel(){},dispose(){}};
 });
 try{await assert.rejects(stalled.chooseMove(position),/stalled/);}finally{await stalled.dispose();}
 console.log('v3 player: fixed 64 visits despite slow inference, exact odd/larger budgets, explicit timed mode, validation, cancellation/reuse and stalled-search guard passed.');

@@ -1,13 +1,14 @@
 import {createVisitPacer} from './ai-v3-pacing.js';
 import {createTopology} from './engine.js';
 import {createV3Search,runV3Search} from './ai-v3-search.js';
-import {createV3Inference,adjacencyFor} from './ai-v3-inference.js';
+import {createV3Inference,adjacencyFor,preloadWasmRuntime} from './ai-v3-inference.js';
 
 // Shared across devices; calibrated on Pixel 8a against the 300ms target.
 export const V3_DEFAULT_SIMULATIONS=64;
 
 export async function createV3AI(options={}){
  if(options.discoverModels!==false){
+  if(options.backend==='wasm')preloadWasmRuntime();
   const manifestURL=new URL(options.manifestURL??new URL('./models/v3/manifest.json',import.meta.url),import.meta.url);
   let manifest=options.manifest;
   if(!manifest){const response=await fetch(manifestURL,{cache:'no-cache'});if(!response.ok)throw new Error('v3 model manifest HTTP '+response.status);manifest=await response.json();}

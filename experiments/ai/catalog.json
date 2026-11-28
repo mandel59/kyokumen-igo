@@ -276,6 +276,12 @@
       "architecture": "v3",
       "title": "盤選択時の先読みと初回応答時間",
       "path": "v3/2026-11-28-wasm-first-turn/"
+    },
+    {
+      "id": "v3/2026-11-28-wasm-cold-start",
+      "architecture": "v3",
+      "title": "WASM起動時の並行取得と初回応答時間",
+      "path": "v3/2026-11-28-wasm-cold-start/"
     }
   ]
 }

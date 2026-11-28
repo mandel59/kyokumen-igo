@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-11-28-wasm-cold-start",
+  "architecture": "v3",
+  "title": "WASM起動時の並行取得と初回応答時間",
+  "source": {
+    "baseCommit": "4699ce65aa55001a58b496e22e23e2faa4b37464"
+  },
+  "variants": [
+    "serial",
+    "overlap"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "c87ca22dc46fd168ed766a32a8b91c3e8db2f0042402afaaa7195d507d50d978"
+  },
+  "result": {
+    "path": "data/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/bench.mjs",
+      "sha256": "7987fc03a6e897bd19fdedea4fb35995936c518e26cedec19a8d17dad3f56f12"
+    },
+    {
+      "path": "data/edge.json",
+      "sha256": "1fb12e7a6e8d97952c531feafb9bd81a8815f8fc60dfefac4211e5b98ea632b7"
+    },
+    {
+      "path": "data/firefox.json",
+      "sha256": "2265593ab8b6ecf60912ea7e78b3f3571633d3da03d493300128d64f2215b4c0"
+    },
+    {
+      "path": "data/summarize.mjs",
+      "sha256": "a353d2434ca9382bf5111103b069ac18c2412f699584cb07eb18df65a19433a2"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "7889af723e8e642e07369a4b45be539f50a82048a9b3ea2ed165347bb48d3392"
+    }
+  ]
+}

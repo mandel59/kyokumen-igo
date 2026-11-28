@@ -63,6 +63,10 @@ async function loadRuntimeBinary(variant){
  })().catch(error=>{runtimeBinaries.delete(variant);throw error;}));
  return runtimeBinaries.get(variant);
 }
+// Start the largest download while discovering which board model to use.
+export function preloadWasmRuntime(){
+ void loadRuntimeBinary('wasm').catch(()=>{}); // A failed preload can retry during initialization.
+}
 export async function createV3Inference({
  manifestURL=new URL('./models/v3/manifest.json',import.meta.url),manifest:prefetchedManifest,expectedModelSha256,backend='auto',batchSize=8,accelerator=true,probeReadback=true,
  importRuntime=variant=>variant==='wasm'?import('./vendor/onnxruntime/ort.wasm.min.js'):import('./vendor/onnxruntime/ort.webgpu.min.js'),
@@ -117,17 +121,20 @@ export async function createV3Inference({
   if(hash!==descriptor.sha256)throw Error('v3 model checksum mismatch');
   return data;
  }
- let bytes;
- if(compact){
-  try{bytes=await modelBytes(manifest.compact);}catch{compact=false;}
+ async function loadModel(){
+  if(compact){
+   try{return await modelBytes(manifest.compact);}catch{compact=false;}
+  }
+  return modelBytes(manifest);
  }
- bytes??=await modelBytes(manifest);
  const boardCache={};
- const variant=selected==='wasm'?'wasm':'asyncify',ort=await importRuntime(variant);
+ const variant=selected==='wasm'?'wasm':'asyncify';
+ const [model,ort,binary]=await Promise.all([loadModel(),Promise.resolve().then(()=>importRuntime(variant)),loadRuntimeBinary(variant)]);
+ let bytes=model;
  // Some static servers send .mjs as text/plain. Both ES module imports must use a JS MIME type.
  const glue=variant==='wasm'?'ort-wasm-simd-threaded.js':'ort-wasm-simd-threaded.asyncify.js';
  ort.env.wasm.wasmPaths={mjs:new URL('./vendor/onnxruntime/'+glue,import.meta.url).href};
- ort.env.wasm.wasmBinary=await loadRuntimeBinary(variant);
+ ort.env.wasm.wasmBinary=binary;
  ort.env.wasm.numThreads=1; // No cross-origin isolation requirement.
  let session,disposed=false,evaluating=false,gpuInputs=null,lastAdjacency=null;
  const storage={x:new Float32Array(batchSize*160*32),mask:new Float32Array(batchSize*160),global_features:new Float32Array(batchSize*8)};
