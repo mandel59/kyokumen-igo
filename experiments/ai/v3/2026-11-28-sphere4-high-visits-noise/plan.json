@@ -1,0 +1,62 @@
+{
+  "base": "09655132bf7108b559a5081129b55e2966f57fb0",
+  "variants": [
+    "current",
+    "noise",
+    "deep",
+    "deep-noise"
+  ],
+  "board": "sphere4",
+  "komi": 6.5,
+  "openingPlies": 4,
+  "baseline": "dist/models/v3",
+  "model": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+  "wasm": "3ed0381555c915c16a8bf3d83e3f03bd1c16dcc12edb2f7b41f3c9181be2e095",
+  "arms": {
+    "current": {
+      "visits": 64,
+      "fraction": 0
+    },
+    "noise": {
+      "visits": 64,
+      "fraction": 0.25
+    },
+    "deep": {
+      "visits": 1024,
+      "fraction": 0
+    },
+    "deep-noise": {
+      "visits": 1024,
+      "fraction": 0.25
+    }
+  },
+  "concentration": 10,
+  "screen": {
+    "seed": 1837645091,
+    "pairs": 16,
+    "minScore": 19,
+    "tieOrder": [
+      "noise",
+      "deep",
+      "deep-noise"
+    ]
+  },
+  "confirm": {
+    "seed": 2718203451,
+    "pairs": 24
+  },
+  "bootstrapSeed": 179419321,
+  "jobs": 8,
+  "previous": "experiments/ai/v3/2026-11-28-sphere4-forced-moves/data/results",
+  "previousPolicy": "experiments/ai/v3/2026-11-28-sphere4-fresh-policy/data",
+  "probe": {
+    "visits": [
+      64,
+      1024,
+      4096
+    ],
+    "replicates": 3,
+    "seed": 2046115607
+  },
+  "design": "Compare all three challengers against the same fixed 64 baseline with common 4-ply openings and colour swaps. Inject Dirichlet noise into the legal root prior on each turn before search, never sample the final move. Same noise/turn seed keyed by stage,pair,absolute ply across arms and colours. Winner by score >=19/32 with tie order fixed before games. Selected arm alone plays a fixed fresh 48 games. Independent paired bootstrap lower 95% bound > 50% for follow-up; no release. Isolated CPU timing and move diversity include 4096 visits on 12 positions, cyclically assigned chronological thirds of prior fresh 12 games; three seeds on exactly the same positions, warmed, rotated order. No strength estimate at 4096 from these probes."
+}

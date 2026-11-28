@@ -1,0 +1,84 @@
+{
+  "roots": 33,
+  "newCompletions": 184,
+  "summary": {
+    "base64": {
+      "proposals": 33,
+      "changedFrom64": 0,
+      "novelVs64And256": 0,
+      "changedBetweenSeeds": 0,
+      "sourceGames": 12,
+      "score": 0.5347222222222222,
+      "delta": 0,
+      "interval95": [
+        0,
+        0
+      ]
+    },
+    "base256": {
+      "proposals": 33,
+      "changedFrom64": 33,
+      "novelVs64And256": 0,
+      "changedBetweenSeeds": 0,
+      "sourceGames": 12,
+      "score": 0.5520833333333334,
+      "delta": 0.01736111111111111,
+      "interval95": [
+        -0.10069444444444443,
+        0.14236111111111113
+      ]
+    },
+    "clean1024": {
+      "proposals": 33,
+      "changedFrom64": 26,
+      "novelVs64And256": 11,
+      "changedBetweenSeeds": 0,
+      "sourceGames": 12,
+      "score": 0.5451388888888888,
+      "delta": 0.010416666666666664,
+      "interval95": [
+        -0.09722222222222221,
+        0.12152777777777775
+      ]
+    },
+    "clean4096": {
+      "proposals": 33,
+      "changedFrom64": 31,
+      "novelVs64And256": 15,
+      "changedBetweenSeeds": 0,
+      "sourceGames": 12,
+      "score": 0.5625,
+      "delta": 0.027777777777777776,
+      "interval95": [
+        -0.09374999999999999,
+        0.14236111111111113
+      ]
+    },
+    "noise25": {
+      "proposals": 66,
+      "changedFrom64": 63,
+      "novelVs64And256": 38,
+      "changedBetweenSeeds": 11,
+      "sourceGames": 12,
+      "score": 0.5659722222222222,
+      "delta": 0.031249999999999997,
+      "interval95": [
+        -0.06944444444444445,
+        0.13888888888888887
+      ]
+    },
+    "noise50": {
+      "proposals": 66,
+      "changedFrom64": 62,
+      "novelVs64And256": 46,
+      "changedBetweenSeeds": 15,
+      "sourceGames": 12,
+      "score": 0.609375,
+      "delta": 0.07465277777777778,
+      "interval95": [
+        -0.027777777777777776,
+        0.18923611111111113
+      ]
+    }
+  }
+}

@@ -318,6 +318,12 @@
       "architecture": "v3",
       "title": "球面4の候補手の分岐対局と序盤への探索配分",
       "path": "v3/2026-11-28-sphere4-forced-moves/"
+    },
+    {
+      "id": "v3/2026-11-28-sphere4-high-visits-noise",
+      "architecture": "v3",
+      "title": "球面4で訪問数と探索のランダム性を増やす",
+      "path": "v3/2026-11-28-sphere4-high-visits-noise/"
     }
   ]
 }

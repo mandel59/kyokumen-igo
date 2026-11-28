@@ -1,0 +1,1135 @@
+{
+  "arm": "deep",
+  "pair": 1,
+  "stage": "screen",
+  "prefix": [
+    12,
+    37,
+    31,
+    22
+  ],
+  "games": [
+    {
+      "aColor": 1,
+      "turns": [
+        {
+          "move": 93,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 32,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 85,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 36,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 26,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 27,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 61,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 62,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 56,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 67,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 57,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 17,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 13,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 35,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 18,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 72,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 70,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 16,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 11,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 15,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 10,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 82,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 81,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 87,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 58,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 63,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 84,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 64,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 59,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 95,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 92,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 96,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 94,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 97,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 74,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 79,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 71,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 73,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 76,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 88,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 46,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 86,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 41,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 83,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 80,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 55,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 50,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 78,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 42,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 43,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 23,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 65,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 66,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 75,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 21,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 48,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 68,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 2,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 1,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 3,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 8,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 4,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 9,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 7,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 54,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 6,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 52,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 60,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 5,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 47,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 69,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 45,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 30,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 40,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 77,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 33,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 20,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 39,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 53,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 25,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 90,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 29,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 19,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 44,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 2,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": -1,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": -1,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        }
+      ],
+      "aScore": 1
+    },
+    {
+      "aColor": 2,
+      "turns": [
+        {
+          "move": 93,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 57,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 36,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 42,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 41,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 32,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 17,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 67,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 26,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 47,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 27,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 58,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 46,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 59,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 96,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 77,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 76,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 33,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 7,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 21,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 16,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 56,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 71,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 72,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 90,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 55,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 28,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 34,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 39,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 83,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 2,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 84,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 52,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 85,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 70,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 53,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 3,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 23,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 18,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 88,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 40,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 51,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 1,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 92,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 89,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 95,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 97,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 81,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 79,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 10,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 15,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 5,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 78,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 73,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 74,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 75,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 69,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 63,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 48,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 43,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 30,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 65,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 86,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 60,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 87,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 44,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 29,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 54,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 0,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 20,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 50,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 9,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 14,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 4,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 8,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 11,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 19,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 6,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 62,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 61,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 80,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 45,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 82,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 64,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 38,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 66,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 49,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 25,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 68,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 35,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 27,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 26,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 41,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 36,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 46,
+          "actual": 64,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": 76,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        },
+        {
+          "move": -1,
+          "actual": 1,
+          "certified": true,
+          "injected": false
+        },
+        {
+          "move": -1,
+          "actual": 1024,
+          "certified": false,
+          "injected": false
+        }
+      ],
+      "aScore": 1
+    }
+  ]
+}

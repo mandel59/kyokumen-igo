@@ -1,0 +1,273 @@
+{
+  "model": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+  "wasm": "3ed0381555c915c16a8bf3d83e3f03bd1c16dcc12edb2f7b41f3c9181be2e095",
+  "fullGames": 144,
+  "pilot": {
+    "noise": {
+      "wins": 19,
+      "losses": 13,
+      "draws": 0,
+      "interval95": [
+        0.40625,
+        0.75
+      ],
+      "meanVisits": 63.64136622390892,
+      "injectedTurns": 1581
+    },
+    "deep": {
+      "wins": 23,
+      "losses": 9,
+      "draws": 0,
+      "interval95": [
+        0.53125,
+        0.875
+      ],
+      "meanVisits": 1019.3918918918919,
+      "injectedTurns": 0
+    },
+    "deep-noise": {
+      "wins": 20,
+      "losses": 12,
+      "draws": 0,
+      "interval95": [
+        0.40625,
+        0.8125
+      ],
+      "meanVisits": 1021.3324641460234,
+      "injectedTurns": 1534
+    }
+  },
+  "selected": "deep",
+  "confirmation": {
+    "stats": {
+      "games": 48,
+      "completed": 48,
+      "capped": 0,
+      "wins": 35,
+      "draws": 0,
+      "losses": 13,
+      "score": 35,
+      "boards": [
+        {
+          "board": "sphere4",
+          "games": 48,
+          "score": 35,
+          "pairScores": [
+            0,
+            0.5,
+            1,
+            0.5,
+            0.5,
+            0.5,
+            1,
+            1,
+            0.5,
+            0.5,
+            0.5,
+            1,
+            0.5,
+            0.5,
+            1,
+            0.5,
+            1,
+            0.5,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "scoreRate": 0.7291666666666666,
+      "pairedBootstrap": {
+        "seed": 179419321,
+        "iterations": 10000,
+        "unit": "colour-swapped opening pair",
+        "stratifiedByBoard": true,
+        "interval95": [
+          0.6041666666666666,
+          0.8333333333333334
+        ]
+      }
+    },
+    "usage": {
+      "turns": 2330,
+      "visits": 2376713,
+      "injected": 0
+    }
+  },
+  "qualifiesForFollowup": true,
+  "pilotContrasts": [
+    {
+      "left": "deep-noise",
+      "right": "deep",
+      "mean": -0.09375,
+      "interval95": [
+        -0.34375,
+        0.125
+      ]
+    },
+    {
+      "left": "deep-noise",
+      "right": "noise",
+      "mean": 0.03125,
+      "interval95": [
+        -0.28125,
+        0.3125
+      ]
+    }
+  ],
+  "forks": {
+    "roots": 33,
+    "newCompletions": 184,
+    "summary": {
+      "base64": {
+        "proposals": 33,
+        "changedFrom64": 0,
+        "novelVs64And256": 0,
+        "changedBetweenSeeds": 0,
+        "sourceGames": 12,
+        "score": 0.5347222222222222,
+        "delta": 0,
+        "interval95": [
+          0,
+          0
+        ]
+      },
+      "base256": {
+        "proposals": 33,
+        "changedFrom64": 33,
+        "novelVs64And256": 0,
+        "changedBetweenSeeds": 0,
+        "sourceGames": 12,
+        "score": 0.5520833333333334,
+        "delta": 0.01736111111111111,
+        "interval95": [
+          -0.10069444444444443,
+          0.14236111111111113
+        ]
+      },
+      "clean1024": {
+        "proposals": 33,
+        "changedFrom64": 26,
+        "novelVs64And256": 11,
+        "changedBetweenSeeds": 0,
+        "sourceGames": 12,
+        "score": 0.5451388888888888,
+        "delta": 0.010416666666666664,
+        "interval95": [
+          -0.09722222222222221,
+          0.12152777777777775
+        ]
+      },
+      "clean4096": {
+        "proposals": 33,
+        "changedFrom64": 31,
+        "novelVs64And256": 15,
+        "changedBetweenSeeds": 0,
+        "sourceGames": 12,
+        "score": 0.5625,
+        "delta": 0.027777777777777776,
+        "interval95": [
+          -0.09374999999999999,
+          0.14236111111111113
+        ]
+      },
+      "noise25": {
+        "proposals": 66,
+        "changedFrom64": 63,
+        "novelVs64And256": 38,
+        "changedBetweenSeeds": 11,
+        "sourceGames": 12,
+        "score": 0.5659722222222222,
+        "delta": 0.031249999999999997,
+        "interval95": [
+          -0.06944444444444445,
+          0.13888888888888887
+        ]
+      },
+      "noise50": {
+        "proposals": 66,
+        "changedFrom64": 62,
+        "novelVs64And256": 46,
+        "changedBetweenSeeds": 15,
+        "sourceGames": 12,
+        "score": 0.609375,
+        "delta": 0.07465277777777778,
+        "interval95": [
+          -0.027777777777777776,
+          0.18923611111111113
+        ]
+      }
+    }
+  },
+  "measured": {
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor",
+    "threads": 1,
+    "positions": 12,
+    "stats": [
+      {
+        "visits": 64,
+        "fraction": 0,
+        "calls": 36,
+        "p50": 27.94560000000638,
+        "p95": 39.514900000000125,
+        "reachedBudget": 36,
+        "changedAcrossSeeds": 0,
+        "differsFrom64": 0
+      },
+      {
+        "visits": 64,
+        "fraction": 0.25,
+        "calls": 36,
+        "p50": 27.505100000009406,
+        "p95": 33.41130000000703,
+        "reachedBudget": 36,
+        "changedAcrossSeeds": 4,
+        "differsFrom64": 5
+      },
+      {
+        "visits": 1024,
+        "fraction": 0,
+        "calls": 36,
+        "p50": 438.47759999999835,
+        "p95": 514.7436999999991,
+        "reachedBudget": 36,
+        "changedAcrossSeeds": 0,
+        "differsFrom64": 15
+      },
+      {
+        "visits": 1024,
+        "fraction": 0.25,
+        "calls": 36,
+        "p50": 448.3804,
+        "p95": 505.2702999999965,
+        "reachedBudget": 36,
+        "changedAcrossSeeds": 4,
+        "differsFrom64": 19
+      },
+      {
+        "visits": 4096,
+        "fraction": 0,
+        "calls": 36,
+        "p50": 1770.9513000000006,
+        "p95": 1896.7693,
+        "reachedBudget": 36,
+        "changedAcrossSeeds": 0,
+        "differsFrom64": 15
+      },
+      {
+        "visits": 4096,
+        "fraction": 0.25,
+        "calls": 36,
+        "p50": 1764.671699999999,
+        "p95": 1999.3747000000003,
+        "reachedBudget": 36,
+        "changedAcrossSeeds": 6,
+        "differsFrom64": 22
+      }
+    ]
+  }
+}

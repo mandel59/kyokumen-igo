@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-11-28-sphere4-high-visits-noise",
+  "architecture": "v3",
+  "title": "球面4で訪問数と探索のランダム性を増やす",
+  "source": {
+    "baseCommit": "09655132bf7108b559a5081129b55e2966f57fb0"
+  },
+  "variants": [
+    "current",
+    "noise",
+    "deep",
+    "deep-noise"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "c80428115f306748bd812eeb350c5cedfed6a39ed43ab5cbc0404318fb8d563f"
+  },
+  "result": {
+    "path": "data/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/fork-plan.json",
+      "sha256": "dddfa609ea3ae30583f12d08bbea52ccc3752ba805a213fda42e5f11a4d64aa7"
+    },
+    {
+      "path": "data/forks.mjs",
+      "sha256": "069cb36c4ae79ec13e87ebf4c2535ba284bf92f50e3f24588f52c39d89aeacff"
+    },
+    {
+      "path": "data/matches.mjs",
+      "sha256": "59ac5c8c99e30b10090e8dcf1e2061648fa8d2548b9dc9b911d36cba47f70cb9"
+    },
+    {
+      "path": "data/player.mjs",
+      "sha256": "7de4689b975a0a79a3324436b7471fbb7344daa66e495093f779508a6e2c90d3"
+    },
+    {
+      "path": "data/probe.mjs",
+      "sha256": "50030d396809d8f81bc90c1b20a8080f3e548b60cdf778042a57b5acb0afafe5"
+    },
+    {
+      "path": "data/results/confirm-deep-0.json",
+      "sha256": "0a770e29d097a26820d75d5edf7b71d9730b1d2f823420b52fa6dc9b82261dc5"
+    },
+    {
+      "path": "data/results/confirm-deep-1.json",
+      "sha256": "b0fb56ba847e12fc1b3cf578970820be2f1a5c30464e478f8437fe4859046b16"
+    },
+    {
+      "path": "data/results/confirm-deep-10.json",
+      "sha256": "4d051e51fe20068212c8645fab3e054effc454e594f396e40eab85bb454d13c0"
+    },
+    {
+      "path": "data/results/confirm-deep-11.json",
+      "sha256": "c89d023641af1e16116f3053a91a731a6a5014a9ef23d2ffd5670e21b621363e"
+    },
+    {
+      "path": "data/results/confirm-deep-12.json",
+      "sha256": "fdf3a27c8990b780218b11974f33483dd9df3787893ff0920b2c83b35754bde7"
+    },
+    {
+      "path": "data/results/confirm-deep-13.json",
+      "sha256": "c0624edf55903491b63975636c0262f0c37a5ad3b43b122de67952ce3ef118f3"
+    },
+    {
+      "path": "data/results/confirm-deep-14.json",
+      "sha256": "b36ec32d737c1e5555e1440ced2fe8b2806bac6fab31b45ec049826ab9758724"
+    },
+    {
+      "path": "data/results/confirm-deep-15.json",
+      "sha256": "f36fe833d71471f50d3c756cfc7900ab570a74aa1ade2674ded9933c31496807"
+    },
+    {
+      "path": "data/results/confirm-deep-16.json",
+      "sha256": "162e162cdd0d142cd226b4de96656d739af77fb52ede51cfac58f51b2d5f0bce"
+    },
+    {
+      "path": "data/results/confirm-deep-17.json",
+      "sha256": "12b7ef3850f460bfaaae23a54458db64d6d73a68ef684ced9039dede5d547335"
+    },
+    {
+      "path": "data/results/confirm-deep-18.json",
+      "sha256": "3f6c92fd4ffa2e767da12910b9f9623da85ea9deb4d313094172474db553f0ef"
+    },
+    {
+      "path": "data/results/confirm-deep-19.json",
+      "sha256": "ad29bd411a835d9429a6ac13d07f621dba8617f6f487203c0879cf7d7f0b7b0c"
+    },
+    {
+      "path": "data/results/confirm-deep-2.json",
+      "sha256": "b884d3ae2ac657a846ec89cb142921fc255d432bbecaa778522f202488a92c91"
+    },
+    {
+      "path": "data/results/confirm-deep-20.json",
+      "sha256": "83acbccf343536b946e2f20686b710e0dfdad0852e787c821ed0ccc1613b2fb7"
+    },
+    {
+      "path": "data/results/confirm-deep-21.json",
+      "sha256": "253fcc7957d9ecf31af04c7bfec09509639aba1133b85eb10f36fd0ed6c20a2d"
+    },
+    {
+      "path": "data/results/confirm-deep-22.json",
+      "sha256": "0dcfa71877b99dbbd42764e72f6f91f5e9e28691b1ea86d58420b57511893154"
+    },
+    {
+      "path": "data/results/confirm-deep-23.json",
+      "sha256": "fb89f2616a460da3e896dd828c5739dd82cf2b8e9c7bf52303ac42fb1fcfdda8"
+    },
+    {
+      "path": "data/results/confirm-deep-3.json",
+      "sha256": "276852ed8dba0016989f63f7d95238d359a8b1720720ea6aee6479dd1025a53c"
+    },
+    {
+      "path": "data/results/confirm-deep-4.json",
+      "sha256": "25fa957b68bf221607efa6df66ca3dc6e4425e876c16f563d09b499bfcd1c4ce"
+    },
+    {
+      "path": "data/results/confirm-deep-5.json",
+      "sha256": "e985205d817f5b86550c9616cd9cb7ec1312bd0e81a1d65fa6047679bec54e36"
+    },
+    {
+      "path": "data/results/confirm-deep-6.json",
+      "sha256": "fe3c936c8246a0c66bf13e9119728b8edf873a81158590b72ae3104391aefe92"
+    },
+    {
+      "path": "data/results/confirm-deep-7.json",
+      "sha256": "b0adeebe505f6f086c98fc053628291cf5821c78c1aab95e4716f2815f5618ac"
+    },
+    {
+      "path": "data/results/confirm-deep-8.json",
+      "sha256": "d1bf8a2adc24ed6d5afaf751bbaf6dddb6a5d1719ee2c86db3df65865883e18a"
+    },
+    {
+      "path": "data/results/confirm-deep-9.json",
+      "sha256": "6503907a3e70dda86cb6be021071b9489b5721c5d5c0f8a104ba2bfad198f329"
+    },
+    {
+      "path": "data/results/fork-summary.json",
+      "sha256": "be6b73c76f6b6e70f54b7ad966deeb3b6be0db59bb9be0278d691a4faf5108f5"
+    },
+    {
+      "path": "data/results/forks/0.json",
+      "sha256": "4bf073ab54765a8fa5ff08a441cdf29c45e777403b7f2e82b5b821cead248215"
+    },
+    {
+      "path": "data/results/forks/1.json",
+      "sha256": "6e50f811314f7fcbf9a89afcb323244fdacd372de1a385cf1b056c84b342539f"
+    },
+    {
+      "path": "data/results/forks/10.json",
+      "sha256": "45f9d7133dab3fa87b849211a5b72afad2bea16165df15e55217d9a031cc73c7"
+    },
+    {
+      "path": "data/results/forks/11.json",
+      "sha256": "31b5af21f8d383fefca904e14afc10ad5070cdc0131d59f4949d39b71811ebbf"
+    },
+    {
+      "path": "data/results/forks/12.json",
+      "sha256": "31b4f25ed0b9cb92a0c642dd3825b174d22ea523a0c360819e9adb3db0816098"
+    },
+    {
+      "path": "data/results/forks/13.json",
+      "sha256": "9fb2e3d52ab1a567dcf438bc32a48b193c9045418b3bc0de4d8ddb7bd11cabc6"
+    },
+    {
+      "path": "data/results/forks/14.json",
+      "sha256": "05e0c612968d232066ff5e0b17316d4458c819aaa36d92a19238c1fcb91a0d30"
+    },
+    {
+      "path": "data/results/forks/15.json",
+      "sha256": "ab3b8f9c6dc311a31cd6ea876ff84129173b8e45e346dfb6d7211aa78e26a420"
+    },
+    {
+      "path": "data/results/forks/16.json",
+      "sha256": "686650c48fa7e4ed1204e1b702bad1d1012fb09d52ca3c98253c07ad8cc3fdc4"
+    },
+    {
+      "path": "data/results/forks/17.json",
+      "sha256": "a850de37ea2326f87f4cd92d02db0859f3b8cd7403e3278f9a4648147f0c57ab"
+    },
+    {
+      "path": "data/results/forks/18.json",
+      "sha256": "412367a3ef66abf159a72215e1d8854fbd03d4b9c7a8b1612b9af2bf484b9da8"
+    },
+    {
+      "path": "data/results/forks/19.json",
+      "sha256": "1607b0f876587e39b022a45b506e5e18d5fb9e1a203040888a800f4266216685"
+    },
+    {
+      "path": "data/results/forks/2.json",
+      "sha256": "8e681110c07b495eee4c6817be9976f4032299ea063b62decb24395c90d642d7"
+    },
+    {
+      "path": "data/results/forks/20.json",
+      "sha256": "a88a8abeb15eea3e9a50f98369e19851dbd745daa71c9a398e10289795baf9fc"
+    },
+    {
+      "path": "data/results/forks/21.json",
+      "sha256": "077f0345cc747458a6b7375d78c841e6ff8fdb489a94a7a9533ea4efe8ff2bf5"
+    },
+    {
+      "path": "data/results/forks/22.json",
+      "sha256": "e28b1bb65ae7bfc3206de952f104c9b378903fa798c6bb0b48977d01d79a8be3"
+    },
+    {
+      "path": "data/results/forks/23.json",
+      "sha256": "91c8f98e25802a07e99917a14b57ec330e49f6e268fcf98f2bca5fe6108634c4"
+    },
+    {
+      "path": "data/results/forks/24.json",
+      "sha256": "c0aa03660694249d1cde0c2ed28c35acc8ff0f45993ddb91693d91cc11dc3041"
+    },
+    {
+      "path": "data/results/forks/25.json",
+      "sha256": "38c0a6b81c7d8bfe9b3937e757c1550d808b2d47807578ae56a4544033816aec"
+    },
+    {
+      "path": "data/results/forks/26.json",
+      "sha256": "565db849aa29f844bafb5470e551fef0038f1b492c0db45b9b82e1df9ecf8e3e"
+    },
+    {
+      "path": "data/results/forks/27.json",
+      "sha256": "aaf68ab233f9add9d9f89578ee5ad04f6f228791a78e6dd394a660e31015e1fb"
+    },
+    {
+      "path": "data/results/forks/28.json",
+      "sha256": "49996e1d401f23175658688ffedc5226632fe824f9556eaf6de5e499dcf04311"
+    },
+    {
+      "path": "data/results/forks/29.json",
+      "sha256": "ed8bff56b7077404eedd5f28093878eae98e908248abecb88309a34545e26c48"
+    },
+    {
+      "path": "data/results/forks/3.json",
+      "sha256": "bd1c78fd6c16a4438d534ad2c621df98862c81ad386ffa2a3edc6fd3bece64ca"
+    },
+    {
+      "path": "data/results/forks/30.json",
+      "sha256": "cbdfcce3f854c304c41b4338394d5358e9ddf6a438571d9b3f2dbd46bd0c33f7"
+    },
+    {
+      "path": "data/results/forks/31.json",
+      "sha256": "4f88e3278ded45c09f38066df501cc9021cb57d8004f00da1c6c2d3ee159fdef"
+    },
+    {
+      "path": "data/results/forks/32.json",
+      "sha256": "bb77aa22c410c54bb0fa1f3d0f4cd113362529c86ccecd9d1de7835d39f8cdaa"
+    },
+    {
+      "path": "data/results/forks/4.json",
+      "sha256": "322055c7a78b192e24766884a2514d0907df050ab2659dd2edb95fe0da1257a3"
+    },
+    {
+      "path": "data/results/forks/5.json",
+      "sha256": "6124df56830c482ef82fa99c066961cf65a0ac41f53701969c5a0fb458eec68e"
+    },
+    {
+      "path": "data/results/forks/6.json",
+      "sha256": "c795997e13e7492c4290ecc73ca439d696c38d4cb3295a59b03035d813ddf95d"
+    },
+    {
+      "path": "data/results/forks/7.json",
+      "sha256": "00d814eb6bc915051d3dce13b12787eab3f0dabbf151930b21a70da32131791a"
+    },
+    {
+      "path": "data/results/forks/8.json",
+      "sha256": "cd515bf6e1f39f9a90a6d906e86d960263aeed1335b7f355890f49a3f39bfe40"
+    },
+    {
+      "path": "data/results/forks/9.json",
+      "sha256": "ae9c089ab282bb653d7f7adaa30863fc84300874df53224e815f8465ce359b56"
+    },
+    {
+      "path": "data/results/matches.json",
+      "sha256": "7e86ae70fc20da57b76ffba5f958085b9541d7b166bab2fa307dda30afe5b3aa"
+    },
+    {
+      "path": "data/results/probe.json",
+      "sha256": "a13b4816fc2d9c3601f232cd5638e6272bad3c142b4548677e20e0dcbd513d12"
+    },
+    {
+      "path": "data/results/screen-deep-0.json",
+      "sha256": "1b6699b6c7f578976b82eb1144131506075d99343346a17ba5f5c253301ff71b"
+    },
+    {
+      "path": "data/results/screen-deep-1.json",
+      "sha256": "10f097c232bc57bb7d496d7c64532e7e73e0caac2959bc259cd0637ceaf47054"
+    },
+    {
+      "path": "data/results/screen-deep-10.json",
+      "sha256": "f093a701119f639bb9a538ecec10b9512569507696f24e47bc49f2257a89e86d"
+    },
+    {
+      "path": "data/results/screen-deep-11.json",
+      "sha256": "b6fb4a97614dc83304f856a41c62f2699c62b2430154976f4c784e8d6383d961"
+    },
+    {
+      "path": "data/results/screen-deep-12.json",
+      "sha256": "d71e303eb14123e581b4e2600ac8ec4fa0050eb7bc7414c3ecafcabf1825f66e"
+    },
+    {
+      "path": "data/results/screen-deep-13.json",
+      "sha256": "07d81c8d1f233662f1c722c85c9507f00ceecca5a745b254c6c6bdbbc109e778"
+    },
+    {
+      "path": "data/results/screen-deep-14.json",
+      "sha256": "d724687d4d7e68e69d100cf529da5ea50c9eced4d99b37515c52bf24534e1350"
+    },
+    {
+      "path": "data/results/screen-deep-15.json",
+      "sha256": "decf7e0887f705ad7630ff00bc9dc8538eb92a897ffd5b1d090e8131b7b7ab79"
+    },
+    {
+      "path": "data/results/screen-deep-2.json",
+      "sha256": "8696492dbdc79e47ac7af08ca159a3aaffbe0216e80a35e8e695b7ac51903970"
+    },
+    {
+      "path": "data/results/screen-deep-3.json",
+      "sha256": "af66f1686c5e1aaa2417787bc5eb62f60010f33ab67788b11a0c24c0f85e55ee"
+    },
+    {
+      "path": "data/results/screen-deep-4.json",
+      "sha256": "4ac2905c45733bf88f51cb6f0b81be47ed13636549fff6889f363aee7d29b21e"
+    },
+    {
+      "path": "data/results/screen-deep-5.json",
+      "sha256": "04e9a3cc580c3fff0bda0bc3be8f9bbd82ef37f21764d20090abd2da2007dec7"
+    },
+    {
+      "path": "data/results/screen-deep-6.json",
+      "sha256": "01c623b38cd6a8e703e3fa3781e520c15f2818a4e458eaa59462b0c535ee422b"
+    },
+    {
+      "path": "data/results/screen-deep-7.json",
+      "sha256": "6fc71bde7db468c687e0469c3b8a74f2a3bd277df9deb7d3a72607a28efbc573"
+    },
+    {
+      "path": "data/results/screen-deep-8.json",
+      "sha256": "d0c2e5dfa5188c80cae834929b2b3132ae9f07e8b2165214cbf512850c98537f"
+    },
+    {
+      "path": "data/results/screen-deep-9.json",
+      "sha256": "3219dea54d06fc008821107b158206b7c95a6fa1c41431d5c2b1a32cd6b1f6be"
+    },
+    {
+      "path": "data/results/screen-deep-noise-0.json",
+      "sha256": "7293ab7e72469eb73e3c89d10a1fe11a28f90029930cabe9adda6c5d8877ce6a"
+    },
+    {
+      "path": "data/results/screen-deep-noise-1.json",
+      "sha256": "6e29f8b6cb4615f00fa644fb069e0e973f821e05bd6c952a2a9cd8b5780fb816"
+    },
+    {
+      "path": "data/results/screen-deep-noise-10.json",
+      "sha256": "21438398bf785632482eeda0be2be03aa467b2cef513d2c688cd667df5fd06c0"
+    },
+    {
+      "path": "data/results/screen-deep-noise-11.json",
+      "sha256": "d78ca1de17d03a8faaa536ed23623954c3373335a5be51909c9a512a4314e792"
+    },
+    {
+      "path": "data/results/screen-deep-noise-12.json",
+      "sha256": "628802f0163cb1e93f98af842f2c2b8b6819cc2bc09817bfda6f8567030f721f"
+    },
+    {
+      "path": "data/results/screen-deep-noise-13.json",
+      "sha256": "c0aa04bd90065aad3c46cfa8b3bc8fc8994ffa3c8d7a6afd7073f0ded089d463"
+    },
+    {
+      "path": "data/results/screen-deep-noise-14.json",
+      "sha256": "3fc67fdd88e27ea10907f671a51a6e333a0c089c35d2df0b5f6989095f775a37"
+    },
+    {
+      "path": "data/results/screen-deep-noise-15.json",
+      "sha256": "1ec8972c600cba6fa239858e684ead95052f3ca2e93b4dd97ca159d54810ed76"
+    },
+    {
+      "path": "data/results/screen-deep-noise-2.json",
+      "sha256": "1276206b6b5efd71a90dc4329dbc466706448ee41abcb858a0b44fa1daebf40c"
+    },
+    {
+      "path": "data/results/screen-deep-noise-3.json",
+      "sha256": "bbdb554817046324ee25b36e3b38c727767c71eceddc801a239b702dd454d214"
+    },
+    {
+      "path": "data/results/screen-deep-noise-4.json",
+      "sha256": "3c016660316a4984a7f928eae34fab23613fd9df81290956631ad4984420aca2"
+    },
+    {
+      "path": "data/results/screen-deep-noise-5.json",
+      "sha256": "2747c2542acf238f561492e456277088356d302c60a868d8705c7b96ad566fb0"
+    },
+    {
+      "path": "data/results/screen-deep-noise-6.json",
+      "sha256": "35ee414b23765f827fa540c874386265a05af28e1d70bfdd1b5e355521d7206c"
+    },
+    {
+      "path": "data/results/screen-deep-noise-7.json",
+      "sha256": "0c386aa96b43bc143e359baad3689e4ec6eecb6ceb0650a683ef67b433beca3b"
+    },
+    {
+      "path": "data/results/screen-deep-noise-8.json",
+      "sha256": "faedf9b827447b9380002a5aa824208d7b0890541fb1b244218d60a9c5bcf575"
+    },
+    {
+      "path": "data/results/screen-deep-noise-9.json",
+      "sha256": "fece03ecbab723abb39192cb5f1a12a5dc3f5830ed9e23c687a9a96d6258f849"
+    },
+    {
+      "path": "data/results/screen-noise-0.json",
+      "sha256": "cd45596f4ccde1f69e0145071894c9f2eb7d3cc8bad8a4be46c30c7ad653149b"
+    },
+    {
+      "path": "data/results/screen-noise-1.json",
+      "sha256": "af74d52aa220824a6eeb12af08ea9d9855604cccfa191b74ae27b950c3450456"
+    },
+    {
+      "path": "data/results/screen-noise-10.json",
+      "sha256": "6541c84b9d96bc678ea797584d0760ca987d959387f044f8eb30d4f3c8d3076c"
+    },
+    {
+      "path": "data/results/screen-noise-11.json",
+      "sha256": "91729b8252d6d7f61bf0409878082c734ca288dfd8e295b3a7c5e7b92db011c5"
+    },
+    {
+      "path": "data/results/screen-noise-12.json",
+      "sha256": "43057bdfdec1081e4b9887537f036239b93ca6ba53ea985ad6f2638407503459"
+    },
+    {
+      "path": "data/results/screen-noise-13.json",
+      "sha256": "dfad88bef5765939062c3713ef364ceae015b4a3967255553d04dbd7f561fbc4"
+    },
+    {
+      "path": "data/results/screen-noise-14.json",
+      "sha256": "90dc43af634d9058198d628bf58d8871ff6e65a8db4d758c3216f6d994f0d15f"
+    },
+    {
+      "path": "data/results/screen-noise-15.json",
+      "sha256": "8ac7a76a4bfce9be30eecc34585eec0d9e8d6a5c252ed56fb2f2257d6c06db03"
+    },
+    {
+      "path": "data/results/screen-noise-2.json",
+      "sha256": "8974a386514484852993b44dbd1685487a53e413ed25fe44957ff3a878b40b50"
+    },
+    {
+      "path": "data/results/screen-noise-3.json",
+      "sha256": "c9354eaa5315e9a1c293668ae5a79eb774650762e31baed8134ed01b29dff2a4"
+    },
+    {
+      "path": "data/results/screen-noise-4.json",
+      "sha256": "b3f478847030b04d9f090008d76352580ce7a0aad6eb321aec97b3d7a733c03e"
+    },
+    {
+      "path": "data/results/screen-noise-5.json",
+      "sha256": "93dcbbccda0227c8485c1c496c78ef0084f8f1c0b3ca578e684161f65fe71e48"
+    },
+    {
+      "path": "data/results/screen-noise-6.json",
+      "sha256": "38f25c9b80dc6e1a4f45a80f28e71dffbcfaeed5e5e48efa922dc0af1524b071"
+    },
+    {
+      "path": "data/results/screen-noise-7.json",
+      "sha256": "53d970bbd7e4f88793dd75dc2255afa8e7265663c019a6c74bb0d6763f5898c5"
+    },
+    {
+      "path": "data/results/screen-noise-8.json",
+      "sha256": "c4fe1846d82c26bc5589d841ef629de9c964a29ea0de0297cb0b3409a03bb1e7"
+    },
+    {
+      "path": "data/results/screen-noise-9.json",
+      "sha256": "7064ebe1cdf0192f2fba186a87364f15af1ac612b146e660c067a717896f28c6"
+    },
+    {
+      "path": "data/results/selection.json",
+      "sha256": "caa440762276d5cfb6cea3464d726ba9e9694488e381e50bf7d164435c073034"
+    },
+    {
+      "path": "data/summarize.mjs",
+      "sha256": "cb712d0b2855cf8bb39cda04f5265b09805ad48de66c5128b6f61bef4739d486"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "c6acb9198a96581662c629b91abc2788a76ff97a51fd22f9237eefe23a6eef59"
+    }
+  ]
+}

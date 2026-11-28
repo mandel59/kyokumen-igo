@@ -1,0 +1,222 @@
+{
+  "arms": {
+    "noise": {
+      "stats": {
+        "games": 32,
+        "completed": 32,
+        "capped": 0,
+        "wins": 19,
+        "draws": 0,
+        "losses": 13,
+        "score": 19,
+        "boards": [
+          {
+            "board": "sphere4",
+            "games": 32,
+            "score": 19,
+            "pairScores": [
+              1,
+              0.5,
+              1,
+              1,
+              1,
+              0.5,
+              1,
+              0,
+              0.5,
+              0.5,
+              0.5,
+              0,
+              0.5,
+              0.5,
+              0,
+              1
+            ]
+          }
+        ],
+        "scoreRate": 0.59375,
+        "pairedBootstrap": {
+          "seed": 179419321,
+          "iterations": 10000,
+          "unit": "colour-swapped opening pair",
+          "stratifiedByBoard": true,
+          "interval95": [
+            0.40625,
+            0.75
+          ]
+        }
+      },
+      "usage": {
+        "turns": 1581,
+        "visits": 100617,
+        "injected": 1581
+      }
+    },
+    "deep": {
+      "stats": {
+        "games": 32,
+        "completed": 32,
+        "capped": 0,
+        "wins": 23,
+        "draws": 0,
+        "losses": 9,
+        "score": 23,
+        "boards": [
+          {
+            "board": "sphere4",
+            "games": 32,
+            "score": 23,
+            "pairScores": [
+              0.5,
+              1,
+              0.5,
+              0.5,
+              1,
+              0.5,
+              0.5,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ]
+          }
+        ],
+        "scoreRate": 0.71875,
+        "pairedBootstrap": {
+          "seed": 179419321,
+          "iterations": 10000,
+          "unit": "colour-swapped opening pair",
+          "stratifiedByBoard": true,
+          "interval95": [
+            0.53125,
+            0.875
+          ]
+        }
+      },
+      "usage": {
+        "turns": 1554,
+        "visits": 1584135,
+        "injected": 0
+      }
+    },
+    "deep-noise": {
+      "stats": {
+        "games": 32,
+        "completed": 32,
+        "capped": 0,
+        "wins": 20,
+        "draws": 0,
+        "losses": 12,
+        "score": 20,
+        "boards": [
+          {
+            "board": "sphere4",
+            "games": 32,
+            "score": 20,
+            "pairScores": [
+              1,
+              0,
+              0.5,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0.5,
+              0,
+              0.5,
+              1,
+              0.5,
+              1,
+              0
+            ]
+          }
+        ],
+        "scoreRate": 0.625,
+        "pairedBootstrap": {
+          "seed": 179419321,
+          "iterations": 10000,
+          "unit": "colour-swapped opening pair",
+          "stratifiedByBoard": true,
+          "interval95": [
+            0.40625,
+            0.8125
+          ]
+        }
+      },
+      "usage": {
+        "turns": 1534,
+        "visits": 1566724,
+        "injected": 1534
+      }
+    }
+  },
+  "selected": "deep",
+  "confirmation": {
+    "stats": {
+      "games": 48,
+      "completed": 48,
+      "capped": 0,
+      "wins": 35,
+      "draws": 0,
+      "losses": 13,
+      "score": 35,
+      "boards": [
+        {
+          "board": "sphere4",
+          "games": 48,
+          "score": 35,
+          "pairScores": [
+            0,
+            0.5,
+            1,
+            0.5,
+            0.5,
+            0.5,
+            1,
+            1,
+            0.5,
+            0.5,
+            0.5,
+            1,
+            0.5,
+            0.5,
+            1,
+            0.5,
+            1,
+            0.5,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "scoreRate": 0.7291666666666666,
+      "pairedBootstrap": {
+        "seed": 179419321,
+        "iterations": 10000,
+        "unit": "colour-swapped opening pair",
+        "stratifiedByBoard": true,
+        "interval95": [
+          0.6041666666666666,
+          0.8333333333333334
+        ]
+      }
+    },
+    "usage": {
+      "turns": 2330,
+      "visits": 2376713,
+      "injected": 0
+    }
+  },
+  "qualifies": true
+}

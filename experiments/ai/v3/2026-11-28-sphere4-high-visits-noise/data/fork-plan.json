@@ -1,0 +1,32 @@
+{
+  "source": "2026-11-28-sphere4-forced-moves",
+  "rootCount": 33,
+  "conditions": [
+    {
+      "name": "clean1024",
+      "visits": 1024,
+      "fraction": 0
+    },
+    {
+      "name": "clean4096",
+      "visits": 4096,
+      "fraction": 0
+    },
+    {
+      "name": "noise25",
+      "visits": 4096,
+      "fraction": 0.25
+    },
+    {
+      "name": "noise50",
+      "visits": 4096,
+      "fraction": 0.5
+    }
+  ],
+  "noiseSeeds": [
+    1595813317,
+    287071471
+  ],
+  "bootstrapSeed": 120631773,
+  "design": "Supplementary teacher-quality diagnosis on all 33 previous fresh 6.5-komi disagreement positions. Keep original search seed; pair the same Dirichlet draws across 25% and 50%. Run each distinct proposed move under all four previously fixed 64-visit continuation seeds; reuse old branches only when the exact first action matches. Sample first eight replies, then greedy. Mean over seeds, roots within games, then 12 source games. Descriptive paired game-cluster bootstrap. No selection or promotion from this panel."
+}

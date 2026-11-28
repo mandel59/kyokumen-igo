@@ -1,0 +1,33 @@
+{
+  "gameId": "fresh-725203133",
+  "root": {
+    "ply": 87,
+    "phase": 2,
+    "low": 90,
+    "deep": 56,
+    "wide": 0
+  },
+  "choices": {
+    "base64": [
+      90
+    ],
+    "base256": [
+      56
+    ],
+    "clean1024": [
+      90
+    ],
+    "clean4096": [
+      56
+    ],
+    "noise25": [
+      56,
+      56
+    ],
+    "noise50": [
+      56,
+      56
+    ]
+  },
+  "newBranches": {}
+}
