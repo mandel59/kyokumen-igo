@@ -1,3 +1,4 @@
+import {createWeightPack} from '../../dist/ai-v3-pack.js';
 import * as ort from 'onnxruntime-node';
 import {compactBoardInputs,expandBoardOutput,hasCompactModel} from '../../dist/ai-v3-compact.js';
 import {readFileSync,existsSync} from 'node:fs';
@@ -17,12 +18,18 @@ export async function createNodeInference(directory,{kind,size,ignoreRouting=fal
   if(inference.manifest.sha256!==route.expectedModelSha256){await inference.dispose();throw new Error('Routed child checksum mismatch');}
   return inference;
  }
- const bytes=readFileSync(join(directory,manifest.model));
+ let materialize;
+ if(manifest.weightPack){
+  const indexPath=resolve(directory,manifest.weightPack);
+  materialize=await createWeightPack(JSON.parse(readFileSync(indexPath)),file=>readFileSync(join(dirname(indexPath),file)));
+ }
+ const load=model=>materialize?materialize(manifest.sha256,model):readFileSync(join(directory,model));
+ const bytes=await load(manifest.model);
  if(createHash('sha256').update(bytes).digest('hex')!==manifest.sha256)throw new Error('v3 model checksum mismatch');
- const compact=hasCompactModel(manifest)&&existsSync(join(directory,manifest.compact.model));
+ const compact=hasCompactModel(manifest)&&(Boolean(materialize)||existsSync(join(directory,manifest.compact.model)));
  let sessionBytes=bytes;
  if(compact){
-  sessionBytes=readFileSync(join(directory,manifest.compact.model));
+  sessionBytes=await load(manifest.compact.model);
   if(createHash('sha256').update(sessionBytes).digest('hex')!==manifest.compact.sha256)throw Error('Compact model checksum mismatch');
  }
  const session=await ort.InferenceSession.create(sessionBytes,{executionProviders:['cpu'],intraOpNumThreads:threads});

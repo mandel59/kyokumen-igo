@@ -1,3 +1,4 @@
+import {loadV3Asset} from './ai-v3-pack.js';
 // Fixed v3 FP32 kernels: sparse neighbours and fused residual blocks.
 // Weight format v1 follows model.py registration order; matrices are [input,output].
 function layout(){
@@ -106,10 +107,8 @@ export async function createV3WebGPU(manifest,manifestURL,batchSize){
  const descriptor=manifest.webgpu,m=layout();
  if(!descriptor||descriptor.formatVersion!==1||descriptor.model!=='weights.f32'||descriptor.sourceSha256!==manifest.sha256||
   !/^[a-f0-9]{64}$/.test(descriptor.sha256)||m.length!==manifest.parameters)throw new Error('Incompatible v3 WebGPU weights');
- const url=new URL(descriptor.model,manifestURL);url.searchParams.set('sha256',descriptor.sha256);
- const response=await fetch(url);if(!response.ok)throw new Error('v3 GPU weights HTTP '+response.status);
- const bytes=await response.arrayBuffer(),hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),v=>v.toString(16).padStart(2,'0')).join('');
- if(hash!==descriptor.sha256||bytes.byteLength!==m.length*4)throw new Error('v3 GPU weights checksum mismatch');
+ const bytes=await loadV3Asset(manifest,manifestURL,descriptor);
+ if(bytes.byteLength!==m.length*4)throw new Error('v3 GPU weights checksum mismatch');
  const adapter=await navigator.gpu?.requestAdapter();if(!adapter)throw new Error('No v3 WebGPU adapter');
  const device=await adapter.requestDevice();let disposed=false,current=null,failure=null,lastAdjacency=null;
  device.lost.then(info=>{failure='v3 GPU device lost: '+info.message;});

@@ -237,7 +237,7 @@ try{
  }
  const packageManifest=JSON.parse(readFileSync(resolve(modelDirectory,'manifest.json')));
  for(const turn of result.productionTurns)assert.equal(turn.modelSha256,packageManifest.boardModelRoutes?.[turn.kind+turn.size]?.sha256??packageManifest.modelRoutes[turn.kind]?.sha256??packageManifest.sha256);
- assert.equal(result.cancelledWorkerResult.error,undefined);assert.equal(result.cancelledWorkerResult.backend,'v3-webgpu');assert.equal(result.cancelledWorkerResult.simulations,64);assert.equal(result.cancelledWorkerResult.modelSha256,packageManifest.modelRoutes.plane.sha256);
+ assert.equal(result.cancelledWorkerResult.error,undefined);assert.equal(result.cancelledWorkerResult.backend,'v3-webgpu');assert.equal(result.cancelledWorkerResult.simulations,64);assert.equal(result.cancelledWorkerResult.modelSha256,packageManifest.boardModelRoutes?.plane7?.sha256??packageManifest.modelRoutes.plane.sha256);
  for(const backend of ['cpu','gpu'])assert.equal(result[backend].routingParity.length,9);
  result.environment={node:process.version,browser:browser.version(),platform:process.platform,arch:process.arch,cpu:cpus()[0].model,
   modelSha256:JSON.parse(readFileSync(resolve(modelDirectory,'manifest.json'))).sha256,

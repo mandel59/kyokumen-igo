@@ -1,0 +1,58 @@
+{
+  "architecture": "v3",
+  "featureVersion": 1,
+  "points": 160,
+  "channels": 32,
+  "globals": 8,
+  "hidden": 64,
+  "blocks": 6,
+  "parameters": 120905,
+  "model": "model.onnx",
+  "sha256": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+  "status": "experimental",
+  "trainPositions": 3744,
+  "webgpu": {
+    "formatVersion": 1,
+    "model": "weights.f32",
+    "sha256": "34b42c0b8228b5a75512fd8479fc2ca0362c120fb2a102ea66a4b49d01efd999",
+    "sourceSha256": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b"
+  },
+  "search": {
+    "fpu": 1
+  },
+  "teacherProvenance": {
+    "name": "kata1-b10c128-s1141046784-d204142634.txt.gz",
+    "url": "https://media.katagotraining.org/uploaded/networks/models/kata1/kata1-b10c128-s1141046784-d204142634.txt.gz",
+    "sha256": "3d8a24697ba25fe4da39af4c2b6bd405907b0ad8295322f5a550fa2d8fe4a2f4",
+    "license": "https://katagotraining.org/network_license/"
+  },
+  "compact": {
+    "model": "compact.onnx",
+    "sourceSha256": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+    "sha256": "11d88fab138ca37ea8ac7b14f7ae437e623ec3a88cce8081ca068dafec2d1be5"
+  },
+  "accepted": true,
+  "acceptedBoards": [
+    "sphere3",
+    "sphere5",
+    "torus11"
+  ],
+  "acceptance": {
+    "study": "experiments/ai/v3/2026-11-28-all-board-continuation",
+    "visits": 64
+  },
+  "weightPack": "../pack-f6dac439ce20ec75/index.json",
+  "sphere5": {
+    "model": "sphere5.onnx",
+    "sourceSha256": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+    "compactSha256": "11d88fab138ca37ea8ac7b14f7ae437e623ec3a88cce8081ca068dafec2d1be5",
+    "sha256": "1d3dc23e4e706a2d1795840e7364ad55c8bc4e3693639abf9a409a4c7356681f"
+  },
+  "grid11": {
+    "model": "torus11.onnx",
+    "sourceSha256": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+    "compactSha256": "11d88fab138ca37ea8ac7b14f7ae437e623ec3a88cce8081ca068dafec2d1be5",
+    "sha256": "3124e46ea69752a6192bad47f06ea5961dd7498535e75072064038124a3afa61",
+    "kind": "torus"
+  }
+}

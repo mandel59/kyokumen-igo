@@ -35,7 +35,7 @@
     }
   },
   "routingVersion": 2,
-  "packageParameters": 362715,
+  "packageParameters": 604525,
   "sourceComponents": {
     "plane": {
       "archive": "experiments/ai/v3/2026-10-28-fresh-data-study",
@@ -54,19 +54,24 @@
       "prefix": "data/results/r2/joint/",
       "sha256": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
       "weightsSha256": "66058c1b0f1850e48c54e7a641517e17c3f9e8bb6bb61cea1c6ab393e01b0aed"
+    },
+    "curves-next": {
+      "archive": "experiments/ai/v3/2026-11-28-all-board-continuation",
+      "prefix": "data/results/models/curves/candidate/",
+      "sha256": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+      "weightsSha256": "7796e076035205ba18a7ee33a0284971e45551a3da83f720a8ec5d53054abd7e"
+    },
+    "plane-next": {
+      "archive": "experiments/ai/v3/2026-11-28-all-board-continuation",
+      "prefix": "data/results/models/plane/candidate/",
+      "sha256": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",
+      "weightsSha256": "f5949a68a5690c652840132deab71888f94790965bfb8898fcf0aad09aaa96bf"
     }
   },
   "acceptance": {
-    "study": "v3-topology-routing-20261029",
-    "scope": "Only the registered kind-based composition; component acceptance does not apply to other topologies.",
-    "independentGames": 432,
-    "wins": 238,
-    "scoreRate": 0.5509259259259259,
-    "paired95": [
-      0.5069444444444444,
-      0.5949074074074074
-    ],
-    "latencyPassed": true
+    "study": "experiments/ai/v3/2026-11-28-all-board-continuation",
+    "visits": 64,
+    "evidence": "data/results/qualified.json"
   },
   "compact": {
     "model": "compact.onnx",
@@ -97,6 +102,27 @@
     "sphere4": {
       "manifest": "sphere4/manifest.json",
       "sha256": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b"
+    },
+    "sphere3": {
+      "manifest": "curves-next/manifest.json",
+      "sha256": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b"
+    },
+    "sphere5": {
+      "manifest": "curves-next/manifest.json",
+      "sha256": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b"
+    },
+    "torus11": {
+      "manifest": "curves-next/manifest.json",
+      "sha256": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b"
+    },
+    "plane7": {
+      "manifest": "plane-next/manifest.json",
+      "sha256": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c"
+    },
+    "plane11": {
+      "manifest": "plane-next/manifest.json",
+      "sha256": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c"
     }
-  }
+  },
+  "weightPack": "pack-f6dac439ce20ec75/index.json"
 }

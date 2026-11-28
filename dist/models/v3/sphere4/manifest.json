@@ -56,5 +56,6 @@
         ]
       }
     }
-  }
+  },
+  "weightPack": "../pack-f6dac439ce20ec75/index.json"
 }

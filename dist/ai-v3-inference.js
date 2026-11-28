@@ -1,3 +1,4 @@
+import {loadV3Asset} from './ai-v3-pack.js';
 import {compactBoardInputs,expandBoardOutput,hasCompactModel} from './ai-v3-compact.js';
 import {createFixedBoardRunner} from './ai-v3-fixed-board.js';
 export function adjacencyFor(topology){
@@ -114,12 +115,7 @@ export async function createV3Inference({
  }
  let compact=selected==='wasm'&&hasCompactModel(manifest);
  async function modelBytes(descriptor,signal){
-  const url=new URL(descriptor.model,manifestURL);url.searchParams.set('sha256',descriptor.sha256);
-  const response=await fetch(url,{signal});if(!response.ok)throw Error('v3 model HTTP '+response.status);
-  const data=new Uint8Array(await response.arrayBuffer());
-  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),v=>v.toString(16).padStart(2,'0')).join('');
-  if(hash!==descriptor.sha256)throw Error('v3 model checksum mismatch');
-  return data;
+  return loadV3Asset(manifest,manifestURL,descriptor,signal);
  }
  async function loadModel(){
   if(compact){
