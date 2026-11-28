@@ -1,0 +1,16 @@
+{
+  "base": "eb90ffd7eb0845e82a3857ad43f7e6267f992464",
+  "board": "sphere5",
+  "variants": [
+    "dense",
+    "simd",
+    "tiles"
+  ],
+  "screen": "First deep-standard game; ply 0, half, three quarters; 64 visits seed 17; warm then 6 rotated repeats. Compare Edge and installed release Firefox on same PC, one browser at a time. Target sphere5 only.",
+  "holdout": "Separate game index 2 at ply 4, half, three quarters. Repeat on both browsers before adopting a candidate.",
+  "adopt": "All four raw heads max abs error <=0.0002 at batch 1,4,8, all final moves agree and exactly 64 visits. In both browsers and fixtures median whole search <=90% of dense, nearest-rank P95 <=103%.",
+  "implementations": {
+    "simd": "Direct SIMD accumulation in WebAssembly, seven ONNX subgraphs, include intermediate copies and calls.",
+    "tiles": "Single ONNX graph with sparse columns gathered for contiguous groups of nine rows, no four-neighbour expansion."
+  }
+}

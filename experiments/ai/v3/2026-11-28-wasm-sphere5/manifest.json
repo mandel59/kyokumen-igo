@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-11-28-wasm-sphere5",
+  "architecture": "v3",
+  "title": "球面5のWASM推論を152点専用にする",
+  "source": {
+    "baseCommit": "eb90ffd7eb0845e82a3857ad43f7e6267f992464"
+  },
+  "variants": [
+    "dense",
+    "simd",
+    "tiles",
+    "active"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "ade89a70de1e5fdbfcf8c6024f406e351804ae4c6c432dbe83bef2790647836b"
+  },
+  "result": {
+    "path": "data/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/active-plan.json",
+      "sha256": "e553b23b2854998250ee2be995942b8cc15003d41581296764bba7113b1ff1c3"
+    },
+    {
+      "path": "data/aggregate.rs",
+      "sha256": "291d3a992de16a607b1805526d276d60204ff0995fbaaca27bb1e41f0162068b"
+    },
+    {
+      "path": "data/bench.mjs",
+      "sha256": "71a00a5d9fcec244782f9c24665e925fcb201d98e514134a0bd6d5943d2b001a"
+    },
+    {
+      "path": "data/build.py",
+      "sha256": "4d14caa403d75d859e81384c46728c9fe55ac9bfc047bf5516e046d29e8cf322"
+    },
+    {
+      "path": "data/edge-active-holdout.json",
+      "sha256": "bca1446a62a5c17f0057cdf11b0cdd4fdcf4405f4059835da87fdf628156bbf5"
+    },
+    {
+      "path": "data/edge-active-screen.json",
+      "sha256": "50161e503dc482cebe8b4b2aa26d87b051b8474cfac094be2507ae7d7d9a8933"
+    },
+    {
+      "path": "data/edge-holdout.json",
+      "sha256": "c51fb5b2120900f31ee4cf471ed3fccbbd3a527f711c8b0c5c07291383bf6239"
+    },
+    {
+      "path": "data/edge-integration.json",
+      "sha256": "5fa0e55c89e8c9535d25a9882082c09106c5895495106732ade2b093fabe775a"
+    },
+    {
+      "path": "data/edge-screen.json",
+      "sha256": "b559200eb532ea847393991ffe0218f00db8f3de5d1483e5aee1ac2c17e3989b"
+    },
+    {
+      "path": "data/firefox-active-holdout.json",
+      "sha256": "217d632fbd62a50449ae7f6108e7c1a3513422da9c441a0e6c1ed2d7b74acf3c"
+    },
+    {
+      "path": "data/firefox-active-screen.json",
+      "sha256": "3ac2836d6fce0b75da82236f3cbe10d23af61a43822711e6b1b1ef0b338b1987"
+    },
+    {
+      "path": "data/firefox-holdout.json",
+      "sha256": "3bb54afc69699bba44094718f358370709d785da3975603722901a61ebcd2531"
+    },
+    {
+      "path": "data/firefox-integration.json",
+      "sha256": "e870cf1502f518c20a3298bfd2bf57dfed9acdf218b0c2034007f76a9212a030"
+    },
+    {
+      "path": "data/firefox-screen.json",
+      "sha256": "9d3d108c8ecacf1074224010d7a32d8e403622953cacfd74f96adb560029d16d"
+    },
+    {
+      "path": "data/integration.js",
+      "sha256": "c4c516d7af8315a5098b18dbec0b1b9c63da554780c33298c3d160c89e2cd2e4"
+    },
+    {
+      "path": "data/summarize.mjs",
+      "sha256": "8ce46b52858eb88a8a3e3e4f157d5729b6587d95d2e0947e8865b38a3a6e0e08"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "0754d0d8adde2ead982db0c1f200ae5b1d48ed8301ca4f64d198ae9bd93d006f"
+    },
+    {
+      "path": "data/worker.js",
+      "sha256": "025bab242495b0cb7f8ee201da56e6801025b59c57f85fede64190315a9646fe"
+    }
+  ]
+}

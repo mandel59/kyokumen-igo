@@ -252,6 +252,12 @@
       "architecture": "v3",
       "title": "ブラウザWASMでの近傍集約と線形変換の比較",
       "path": "v3/2026-11-28-wasm-neighbours/"
+    },
+    {
+      "id": "v3/2026-11-28-wasm-sphere5",
+      "architecture": "v3",
+      "title": "球面5のWASM推論を152点専用にする",
+      "path": "v3/2026-11-28-wasm-sphere5/"
     }
   ]
 }

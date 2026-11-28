@@ -1,4 +1,5 @@
 import {compactBoardInputs,expandBoardOutput,hasCompactModel} from './ai-v3-compact.js';
+import {createSphere5Runner} from './ai-v3-sphere5.js';
 export function adjacencyFor(topology){
  const a=new Float32Array(160*160);
  if(topology.neighbors.length>160)throw new Error('v3 board too large');
@@ -108,9 +109,9 @@ export async function createV3Inference({
   }
  }
  let compact=selected==='wasm'&&hasCompactModel(manifest);
- async function modelBytes(descriptor){
+ async function modelBytes(descriptor,signal){
   const url=new URL(descriptor.model,manifestURL);url.searchParams.set('sha256',descriptor.sha256);
-  const response=await fetch(url);if(!response.ok)throw Error('v3 model HTTP '+response.status);
+  const response=await fetch(url,{signal});if(!response.ok)throw Error('v3 model HTTP '+response.status);
   const data=new Uint8Array(await response.arrayBuffer());
   const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),v=>v.toString(16).padStart(2,'0')).join('');
   if(hash!==descriptor.sha256)throw Error('v3 model checksum mismatch');
@@ -157,6 +158,9 @@ export async function createV3Inference({
   else throw error;
   session=await open(selected);
  }
+ const sphere5=compact?createSphere5Runner(manifest,async (descriptor,signal)=>
+  ort.InferenceSession.create(await modelBytes(descriptor,signal),{executionProviders:['wasm']})):null;
+ let disposal,finishEvaluation;
  return {
   get backend(){return selected;},runtime:variant,get compact(){return Boolean(compact);},manifest,batchSize,
   async evaluate(request,adjacency,{auxiliary=false}={}){
@@ -174,14 +178,19 @@ export async function createV3Inference({
     return {x:new ort.Tensor('float32',input.x,[count,points,32]),adjacency:new ort.Tensor('float32',input.adjacency,[1,points,points]),
      mask:new ort.Tensor('float32',input.mask,[count,points,1]),global_features:new ort.Tensor('float32',input.global_features,[count,8])};
    };
-   try{feeds=gpu?gpuFeeds(adjacency):cpuFeeds();outputs=await session.run(feeds,auxiliary?['policy','wdl','score','ownership']:['policy','wdl']);}
+   const keys=auxiliary?['policy','wdl','score','ownership']:['policy','wdl'];
+   try{
+    feeds=gpu?gpuFeeds(adjacency):cpuFeeds();
+    if(compact&&sphere5)outputs=await sphere5.run(feeds,keys);
+    outputs??=await session.run(feeds,keys);
+   }
    catch(error){
     if(compact){
      compact=false;for(const t of Object.values(feeds??{}))t.dispose();feeds=null;
      bytes=await modelBytes(manifest);
     }else if(backend!=='auto'||selected==='wasm')throw error;
     releaseGPU();await session.release();selected='wasm';session=await open(selected);gpu=false;feeds=cpuFeeds();
-    outputs=await session.run(feeds,auxiliary?['policy','wdl','score','ownership']:['policy','wdl']);
+    outputs=await session.run(feeds,keys);
    }
    const result={};
    for(const [key,tensor] of Object.entries(outputs)){
@@ -193,9 +202,18 @@ export async function createV3Inference({
    }finally{
     for(const t of Object.values(outputs??{}))t.dispose();
     if(!gpu)for(const t of Object.values(feeds??{}))t.dispose();
-    evaluating=false;
+    evaluating=false;finishEvaluation?.();
    }
   },
-  async dispose(){if(!disposed){disposed=true;releaseGPU();await session.release();}}
+  dispose(){
+   if(!disposal){
+    disposed=true;
+    disposal=(async()=>{
+     if(evaluating)await new Promise(resolve=>{finishEvaluation=resolve;});
+     releaseGPU();try{await sphere5?.dispose();}finally{await session.release();}
+    })();
+   }
+   return disposal;
+  }
  };
 }

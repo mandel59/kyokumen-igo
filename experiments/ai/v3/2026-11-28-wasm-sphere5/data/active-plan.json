@@ -1,0 +1,17 @@
+{
+  "candidate": "tiles at 8 rows per group, operate on 152 actual points; pad the hidden state for point heads only; retain existing weight order",
+  "games": [
+    1,
+    3
+  ],
+  "openings": [
+    0,
+    16
+  ],
+  "otherPositions": [
+    "half",
+    "three quarters"
+  ],
+  "parity": "Four heads, batches 1,4,8 and abs error <=0.0002; all final moves agree; 64 visits",
+  "speed": "Eight paired alternating repeats per root following warmup. Median <=0.90 and nearest-rank P95 <=1.03 of dense on each fixture in both installed browsers before adoption."
+}

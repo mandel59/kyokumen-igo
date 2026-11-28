@@ -1,0 +1,285 @@
+{
+  "sources": [
+    {
+      "name": "edge-screen.json",
+      "browser": "158.0.4370.45",
+      "plies": [
+        0,
+        77,
+        116
+      ],
+      "stats": {
+        "dense": {
+          "samples": 18,
+          "medianMs": 152.80000007152557,
+          "p95Ms": 167.69999992847443,
+          "mismatches": 0,
+          "policyError": 0
+        },
+        "simd": {
+          "samples": 18,
+          "medianMs": 135.70000004768372,
+          "p95Ms": 161.5,
+          "mismatches": 0,
+          "policyError": 0,
+          "maxRawError": 0,
+          "medianRatio": 0.8880890051319544,
+          "p95Ratio": 0.963029219253913,
+          "pass": true
+        },
+        "tiles": {
+          "samples": 18,
+          "medianMs": 130.00000005960464,
+          "p95Ms": 182.29999995231628,
+          "mismatches": 0,
+          "policyError": 0,
+          "maxRawError": 0,
+          "medianRatio": 0.8507853403059669,
+          "p95Ratio": 1.087060226774412,
+          "pass": false
+        }
+      }
+    },
+    {
+      "name": "edge-holdout.json",
+      "browser": "158.0.4370.45",
+      "plies": [
+        4,
+        81,
+        122
+      ],
+      "stats": {
+        "dense": {
+          "samples": 18,
+          "medianMs": 162.70000004768372,
+          "p95Ms": 184,
+          "mismatches": 0,
+          "policyError": 0
+        },
+        "simd": {
+          "samples": 18,
+          "medianMs": 146.80000001192093,
+          "p95Ms": 166.39999997615814,
+          "mismatches": 0,
+          "policyError": 0,
+          "maxRawError": 0,
+          "medianRatio": 0.9022741239637194,
+          "p95Ratio": 0.9043478259573812,
+          "pass": false
+        },
+        "tiles": {
+          "samples": 18,
+          "medianMs": 145.64999997615814,
+          "p95Ms": 161.70000004768372,
+          "mismatches": 0,
+          "policyError": 0,
+          "maxRawError": 0,
+          "medianRatio": 0.8952059000213362,
+          "p95Ratio": 0.8788043480852376,
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "edge-active-screen.json",
+      "browser": "158.0.4370.45",
+      "plies": [
+        0,
+        74,
+        111
+      ],
+      "stats": {
+        "dense": {
+          "samples": 24,
+          "medianMs": 152.05000001192093,
+          "p95Ms": 169.90000009536743,
+          "mismatches": 0,
+          "policyError": 0
+        },
+        "active": {
+          "samples": 24,
+          "medianMs": 121.19999998807907,
+          "p95Ms": 132.89999997615814,
+          "mismatches": 0,
+          "policyError": 0,
+          "maxRawError": 0,
+          "medianRatio": 0.7971062149199396,
+          "p95Ratio": 0.7822248375606791,
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "edge-active-holdout.json",
+      "browser": "158.0.4370.45",
+      "plies": [
+        16,
+        74,
+        111
+      ],
+      "stats": {
+        "dense": {
+          "samples": 24,
+          "medianMs": 158.30000001192093,
+          "p95Ms": 187.39999997615814,
+          "mismatches": 0,
+          "policyError": 0
+        },
+        "active": {
+          "samples": 24,
+          "medianMs": 132.19999998807907,
+          "p95Ms": 150,
+          "mismatches": 0,
+          "policyError": 0,
+          "maxRawError": 0,
+          "medianRatio": 0.8351231836899787,
+          "p95Ratio": 0.8004268944454838,
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "firefox-screen.json",
+      "browser": "161.0",
+      "plies": [
+        0,
+        77,
+        116
+      ],
+      "stats": {
+        "dense": {
+          "samples": 18,
+          "medianMs": 160.5,
+          "p95Ms": 194,
+          "mismatches": 0,
+          "policyError": 0
+        },
+        "simd": {
+          "samples": 18,
+          "medianMs": 138.5,
+          "p95Ms": 164,
+          "mismatches": 0,
+          "policyError": 0,
+          "maxRawError": 0,
+          "medianRatio": 0.8629283489096573,
+          "p95Ratio": 0.845360824742268,
+          "pass": true
+        },
+        "tiles": {
+          "samples": 18,
+          "medianMs": 141.5,
+          "p95Ms": 160,
+          "mismatches": 0,
+          "policyError": 0,
+          "maxRawError": 0,
+          "medianRatio": 0.881619937694704,
+          "p95Ratio": 0.8247422680412371,
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "firefox-holdout.json",
+      "browser": "161.0",
+      "plies": [
+        4,
+        81,
+        122
+      ],
+      "stats": {
+        "dense": {
+          "samples": 18,
+          "medianMs": 155.5,
+          "p95Ms": 178,
+          "mismatches": 0,
+          "policyError": 0
+        },
+        "simd": {
+          "samples": 18,
+          "medianMs": 144.5,
+          "p95Ms": 169,
+          "mismatches": 0,
+          "policyError": 0,
+          "maxRawError": 0,
+          "medianRatio": 0.9292604501607717,
+          "p95Ratio": 0.949438202247191,
+          "pass": false
+        },
+        "tiles": {
+          "samples": 18,
+          "medianMs": 142,
+          "p95Ms": 156,
+          "mismatches": 0,
+          "policyError": 0,
+          "maxRawError": 0,
+          "medianRatio": 0.9131832797427653,
+          "p95Ratio": 0.8764044943820225,
+          "pass": false
+        }
+      }
+    },
+    {
+      "name": "firefox-active-screen.json",
+      "browser": "161.0",
+      "plies": [
+        0,
+        74,
+        111
+      ],
+      "stats": {
+        "dense": {
+          "samples": 24,
+          "medianMs": 162,
+          "p95Ms": 184,
+          "mismatches": 0,
+          "policyError": 0
+        },
+        "active": {
+          "samples": 24,
+          "medianMs": 135,
+          "p95Ms": 149,
+          "mismatches": 0,
+          "policyError": 0,
+          "maxRawError": 0,
+          "medianRatio": 0.8333333333333334,
+          "p95Ratio": 0.8097826086956522,
+          "pass": true
+        }
+      }
+    },
+    {
+      "name": "firefox-active-holdout.json",
+      "browser": "161.0",
+      "plies": [
+        16,
+        74,
+        111
+      ],
+      "stats": {
+        "dense": {
+          "samples": 24,
+          "medianMs": 176.5,
+          "p95Ms": 190,
+          "mismatches": 0,
+          "policyError": 0
+        },
+        "active": {
+          "samples": 24,
+          "medianMs": 146,
+          "p95Ms": 161,
+          "mismatches": 0,
+          "policyError": 0,
+          "maxRawError": 0,
+          "medianRatio": 0.8271954674220963,
+          "p95Ratio": 0.8473684210526315,
+          "pass": true
+        }
+      }
+    }
+  ],
+  "passed": {
+    "simd": false,
+    "tiles": false,
+    "active": true
+  }
+}

@@ -66,5 +66,10 @@
     "model": "compact.onnx",
     "sourceSha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
     "sha256": "98bdb6e19595a8cd62afebe94cd6a1911b2faa5682b0357ce52e207ed3d2a27f"
+  },
+  "sphere5": {
+    "model": "sphere5.onnx",
+    "sourceSha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+    "sha256": "d8567048948f77f16b31bfb4f64e9481fbc9e110472700179086fc9efdf55839"
   }
 }
