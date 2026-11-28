@@ -1,0 +1,2896 @@
+{
+  "archive": {
+    "sources": 4,
+    "positions": 33,
+    "budgets": {
+      "64": {
+        "overall": {
+          "roots": 33,
+          "sourceGames": 4,
+          "pairedRuns": 66,
+          "lowScore": 0.6305555555555555,
+          "deepScore": 0.425,
+          "delta": -0.20555555555555555,
+          "marginDelta": -21.041666666666668,
+          "descriptiveCluster95": [
+            -0.35,
+            -0.05555555555555555
+          ],
+          "deepBetter": 4,
+          "deepWorse": 16,
+          "tied": 46,
+          "allReplicatePairsIdentical": 31,
+          "byGame": [
+            {
+              "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+              "roots": 5,
+              "low": 0.8,
+              "deep": 0.4,
+              "delta": -0.4,
+              "marginDelta": -46.8
+            },
+            {
+              "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+              "roots": 9,
+              "low": 0.6666666666666666,
+              "deep": 0.4444444444444444,
+              "delta": -0.2222222222222222,
+              "marginDelta": -6.111111111111111
+            },
+            {
+              "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+              "roots": 9,
+              "low": 0.5555555555555556,
+              "deep": 0.5555555555555556,
+              "delta": 0,
+              "marginDelta": -7.555555555555555
+            },
+            {
+              "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+              "roots": 10,
+              "low": 0.5,
+              "deep": 0.3,
+              "delta": -0.2,
+              "marginDelta": -23.7
+            }
+          ]
+        },
+        "thirds": [
+          {
+            "roots": 15,
+            "sourceGames": 4,
+            "pairedRuns": 30,
+            "lowScore": 0.7083333333333333,
+            "deepScore": 0.4583333333333333,
+            "delta": -0.25,
+            "marginDelta": -20.541666666666664,
+            "descriptiveCluster95": [
+              -0.5,
+              0
+            ],
+            "deepBetter": 4,
+            "deepWorse": 12,
+            "tied": 14,
+            "allReplicatePairsIdentical": 13,
+            "byGame": [
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+                "roots": 3,
+                "low": 0.6666666666666666,
+                "deep": 0.6666666666666666,
+                "delta": 0,
+                "marginDelta": -8
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+                "roots": 3,
+                "low": 1,
+                "deep": 0.3333333333333333,
+                "delta": -0.6666666666666666,
+                "marginDelta": -18.333333333333332
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+                "roots": 3,
+                "low": 0.3333333333333333,
+                "deep": 0.3333333333333333,
+                "delta": 0,
+                "marginDelta": -28.333333333333332
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+                "roots": 6,
+                "low": 0.8333333333333334,
+                "deep": 0.5,
+                "delta": -0.3333333333333333,
+                "marginDelta": -27.5
+              }
+            ]
+          },
+          {
+            "roots": 8,
+            "sourceGames": 4,
+            "pairedRuns": 16,
+            "lowScore": 0.5,
+            "deepScore": 0.25,
+            "delta": -0.25,
+            "marginDelta": -30.833333333333332,
+            "descriptiveCluster95": [
+              -0.75,
+              0
+            ],
+            "deepBetter": 0,
+            "deepWorse": 2,
+            "tied": 14,
+            "allReplicatePairsIdentical": 8,
+            "byGame": [
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -101
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+                "roots": 2,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": -1
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+                "roots": 3,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 9.666666666666666
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+                "roots": 2,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": -31
+              }
+            ]
+          },
+          {
+            "roots": 10,
+            "sourceGames": 4,
+            "pairedRuns": 20,
+            "lowScore": 0.5208333333333334,
+            "deepScore": 0.2708333333333333,
+            "delta": -0.25,
+            "marginDelta": -29.375,
+            "descriptiveCluster95": [
+              -0.75,
+              0
+            ],
+            "deepBetter": 0,
+            "deepWorse": 2,
+            "tied": 18,
+            "allReplicatePairsIdentical": 10,
+            "byGame": [
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -109
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+                "roots": 4,
+                "low": 0.75,
+                "deep": 0.75,
+                "delta": 0,
+                "marginDelta": 0.5
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+                "roots": 3,
+                "low": 0.3333333333333333,
+                "deep": 0.3333333333333333,
+                "delta": 0,
+                "marginDelta": -4
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+                "roots": 2,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": -5
+              }
+            ]
+          }
+        ],
+        "wideAgreement": {
+          "deep": {
+            "roots": 10,
+            "sourceGames": 4,
+            "pairedRuns": 20,
+            "lowScore": 0.5,
+            "deepScore": 0.5833333333333334,
+            "delta": 0.08333333333333336,
+            "marginDelta": 2.583333333333333,
+            "descriptiveCluster95": [
+              -0.3333333333333333,
+              0.6666666666666667
+            ],
+            "deepBetter": 4,
+            "deepWorse": 6,
+            "tied": 10,
+            "allReplicatePairsIdentical": 9,
+            "byGame": [
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 19
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+                "roots": 3,
+                "low": 0.6666666666666666,
+                "deep": 0.3333333333333333,
+                "delta": -0.3333333333333333,
+                "marginDelta": -2.6666666666666665
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+                "roots": 3,
+                "low": 0.6666666666666666,
+                "deep": 0.6666666666666666,
+                "delta": 0,
+                "marginDelta": -13.333333333333334
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+                "roots": 3,
+                "low": 0.6666666666666666,
+                "deep": 0.3333333333333333,
+                "delta": -0.3333333333333333,
+                "marginDelta": 7.333333333333333
+              }
+            ]
+          },
+          "low": {
+            "roots": 9,
+            "sourceGames": 4,
+            "pairedRuns": 18,
+            "lowScore": 0.8125,
+            "deepScore": 0.5625,
+            "delta": -0.25,
+            "marginDelta": -18.083333333333336,
+            "descriptiveCluster95": [
+              -0.75,
+              0
+            ],
+            "deepBetter": 0,
+            "deepWorse": 2,
+            "tied": 16,
+            "allReplicatePairsIdentical": 9,
+            "byGame": [
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -38
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+                "roots": 3,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -5.333333333333333
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+                "roots": 4,
+                "low": 0.25,
+                "deep": 0.25,
+                "delta": 0,
+                "marginDelta": -29
+              }
+            ]
+          },
+          "third": {
+            "roots": 14,
+            "sourceGames": 4,
+            "pairedRuns": 28,
+            "lowScore": 0.5666666666666667,
+            "deepScore": 0.26666666666666666,
+            "delta": -0.3,
+            "marginDelta": -33.18333333333334,
+            "descriptiveCluster95": [
+              -0.5499999999999999,
+              -0.08333333333333333
+            ],
+            "deepBetter": 0,
+            "deepWorse": 8,
+            "tied": 20,
+            "allReplicatePairsIdentical": 13,
+            "byGame": [
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+                "roots": 3,
+                "low": 1,
+                "deep": 0.3333333333333333,
+                "delta": -0.6666666666666666,
+                "marginDelta": -71.66666666666667
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+                "roots": 5,
+                "low": 0.6,
+                "deep": 0.4,
+                "delta": -0.2,
+                "marginDelta": -9.4
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+                "roots": 3,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": -4
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+                "roots": 3,
+                "low": 0.6666666666666666,
+                "deep": 0.3333333333333333,
+                "delta": -0.3333333333333333,
+                "marginDelta": -47.666666666666664
+              }
+            ]
+          },
+          "certified": null
+        }
+      },
+      "128": {
+        "overall": {
+          "roots": 33,
+          "sourceGames": 4,
+          "pairedRuns": 66,
+          "lowScore": 0.5388888888888889,
+          "deepScore": 0.38611111111111107,
+          "delta": -0.15277777777777776,
+          "marginDelta": -12.066666666666666,
+          "descriptiveCluster95": [
+            -0.325,
+            -0.027777777777777776
+          ],
+          "deepBetter": 0,
+          "deepWorse": 8,
+          "tied": 58,
+          "allReplicatePairsIdentical": 32,
+          "byGame": [
+            {
+              "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+              "roots": 5,
+              "low": 0.6,
+              "deep": 0.2,
+              "delta": -0.4,
+              "marginDelta": -44.6
+            },
+            {
+              "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+              "roots": 9,
+              "low": 0.5555555555555556,
+              "deep": 0.4444444444444444,
+              "delta": -0.1111111111111111,
+              "marginDelta": -5.777777777777778
+            },
+            {
+              "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+              "roots": 9,
+              "low": 0.5,
+              "deep": 0.5,
+              "delta": 0,
+              "marginDelta": 8.11111111111111
+            },
+            {
+              "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+              "roots": 10,
+              "low": 0.5,
+              "deep": 0.4,
+              "delta": -0.1,
+              "marginDelta": -6
+            }
+          ]
+        },
+        "thirds": [
+          {
+            "roots": 15,
+            "sourceGames": 4,
+            "pairedRuns": 30,
+            "lowScore": 0.5,
+            "deepScore": 0.29166666666666663,
+            "delta": -0.20833333333333331,
+            "marginDelta": -9,
+            "descriptiveCluster95": [
+              -0.3333333333333333,
+              -0.08333333333333333
+            ],
+            "deepBetter": 0,
+            "deepWorse": 6,
+            "tied": 24,
+            "allReplicatePairsIdentical": 15,
+            "byGame": [
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+                "roots": 3,
+                "low": 0.3333333333333333,
+                "deep": 0,
+                "delta": -0.3333333333333333,
+                "marginDelta": -13.666666666666666
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+                "roots": 3,
+                "low": 0.6666666666666666,
+                "deep": 0.3333333333333333,
+                "delta": -0.3333333333333333,
+                "marginDelta": -17.333333333333332
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+                "roots": 3,
+                "low": 0.16666666666666666,
+                "deep": 0.16666666666666666,
+                "delta": 0,
+                "marginDelta": 9.666666666666666
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+                "roots": 6,
+                "low": 0.8333333333333334,
+                "deep": 0.6666666666666666,
+                "delta": -0.16666666666666666,
+                "marginDelta": -14.666666666666666
+              }
+            ]
+          },
+          {
+            "roots": 8,
+            "sourceGames": 4,
+            "pairedRuns": 16,
+            "lowScore": 0.5,
+            "deepScore": 0.5,
+            "delta": 0,
+            "marginDelta": -13.708333333333334,
+            "descriptiveCluster95": [
+              0,
+              0
+            ],
+            "deepBetter": 0,
+            "deepWorse": 0,
+            "tied": 16,
+            "allReplicatePairsIdentical": 7,
+            "byGame": [
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -78
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+                "roots": 2,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 1
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+                "roots": 3,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 14.666666666666666
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+                "roots": 2,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 7.5
+              }
+            ]
+          },
+          {
+            "roots": 10,
+            "sourceGames": 4,
+            "pairedRuns": 20,
+            "lowScore": 0.5208333333333334,
+            "deepScore": 0.2708333333333333,
+            "delta": -0.25,
+            "marginDelta": -24.5,
+            "descriptiveCluster95": [
+              -0.75,
+              0
+            ],
+            "deepBetter": 0,
+            "deepWorse": 2,
+            "tied": 18,
+            "allReplicatePairsIdentical": 10,
+            "byGame": [
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -104
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+                "roots": 4,
+                "low": 0.75,
+                "deep": 0.75,
+                "delta": 0,
+                "marginDelta": -0.5
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+                "roots": 3,
+                "low": 0.3333333333333333,
+                "deep": 0.3333333333333333,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+                "roots": 2,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 6.5
+              }
+            ]
+          }
+        ],
+        "wideAgreement": {
+          "deep": {
+            "roots": 10,
+            "sourceGames": 4,
+            "pairedRuns": 20,
+            "lowScore": 0.41666666666666663,
+            "deepScore": 0.41666666666666663,
+            "delta": 0,
+            "marginDelta": 4.166666666666667,
+            "descriptiveCluster95": [
+              0,
+              0
+            ],
+            "deepBetter": 0,
+            "deepWorse": 0,
+            "tied": 20,
+            "allReplicatePairsIdentical": 10,
+            "byGame": [
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+                "roots": 3,
+                "low": 0.3333333333333333,
+                "deep": 0.3333333333333333,
+                "delta": 0,
+                "marginDelta": -0.3333333333333333
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+                "roots": 3,
+                "low": 0.6666666666666666,
+                "deep": 0.6666666666666666,
+                "delta": 0,
+                "marginDelta": 18.666666666666668
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+                "roots": 3,
+                "low": 0.6666666666666666,
+                "deep": 0.6666666666666666,
+                "delta": 0,
+                "marginDelta": -1.6666666666666667
+              }
+            ]
+          },
+          "low": {
+            "roots": 9,
+            "sourceGames": 4,
+            "pairedRuns": 18,
+            "lowScore": 0.7708333333333334,
+            "deepScore": 0.45833333333333337,
+            "delta": -0.3125,
+            "marginDelta": -11.583333333333334,
+            "descriptiveCluster95": [
+              -0.75,
+              0
+            ],
+            "deepBetter": 0,
+            "deepWorse": 4,
+            "tied": 14,
+            "allReplicatePairsIdentical": 9,
+            "byGame": [
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -40
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+                "roots": 3,
+                "low": 0.8333333333333334,
+                "deep": 0.8333333333333334,
+                "delta": 0,
+                "marginDelta": 5.666666666666667
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+                "roots": 4,
+                "low": 0.25,
+                "deep": 0,
+                "delta": -0.25,
+                "marginDelta": -12
+              }
+            ]
+          },
+          "third": {
+            "roots": 14,
+            "sourceGames": 4,
+            "pairedRuns": 28,
+            "lowScore": 0.4833333333333333,
+            "deepScore": 0.35,
+            "delta": -0.13333333333333333,
+            "marginDelta": -18.383333333333333,
+            "descriptiveCluster95": [
+              -0.26666666666666666,
+              0
+            ],
+            "deepBetter": 0,
+            "deepWorse": 4,
+            "tied": 24,
+            "allReplicatePairsIdentical": 13,
+            "byGame": [
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+                "roots": 3,
+                "low": 0.6666666666666666,
+                "deep": 0.3333333333333333,
+                "delta": -0.3333333333333333,
+                "marginDelta": -61
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+                "roots": 5,
+                "low": 0.6,
+                "deep": 0.4,
+                "delta": -0.2,
+                "marginDelta": -10.2
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+                "roots": 3,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+                "roots": 3,
+                "low": 0.6666666666666666,
+                "deep": 0.6666666666666666,
+                "delta": 0,
+                "marginDelta": -2.3333333333333335
+              }
+            ]
+          },
+          "certified": null
+        }
+      }
+    }
+  },
+  "fresh": {
+    "sources": 12,
+    "positions": 33,
+    "budgets": {
+      "64": {
+        "overall": {
+          "roots": 33,
+          "sourceGames": 12,
+          "pairedRuns": 66,
+          "lowScore": 0.5555555555555556,
+          "deepScore": 0.5555555555555555,
+          "delta": 4.625929269271485e-18,
+          "marginDelta": -3.1805555555555567,
+          "descriptiveCluster95": [
+            -0.26388888888888884,
+            0.27777777777777773
+          ],
+          "deepBetter": 12,
+          "deepWorse": 12,
+          "tied": 42,
+          "allReplicatePairsIdentical": 31,
+          "byGame": [
+            {
+              "id": "fresh-158346253",
+              "roots": 3,
+              "low": 0.6666666666666666,
+              "deep": 0.6666666666666666,
+              "delta": 0,
+              "marginDelta": 0.6666666666666666
+            },
+            {
+              "id": "fresh-725203133",
+              "roots": 2,
+              "low": 0.5,
+              "deep": 1,
+              "delta": 0.5,
+              "marginDelta": 66
+            },
+            {
+              "id": "fresh-1149371519",
+              "roots": 3,
+              "low": 0.3333333333333333,
+              "deep": 0.3333333333333333,
+              "delta": 0,
+              "marginDelta": 1.3333333333333333
+            },
+            {
+              "id": "fresh-1789842703",
+              "roots": 3,
+              "low": 0,
+              "deep": 1,
+              "delta": 1,
+              "marginDelta": 37.666666666666664
+            },
+            {
+              "id": "fresh-2145981559",
+              "roots": 2,
+              "low": 1,
+              "deep": 1,
+              "delta": 0,
+              "marginDelta": -17
+            },
+            {
+              "id": "fresh-2840750111",
+              "roots": 3,
+              "low": 0.6666666666666666,
+              "deep": 0,
+              "delta": -0.6666666666666666,
+              "marginDelta": -32.333333333333336
+            },
+            {
+              "id": "fresh-3417533873",
+              "roots": 3,
+              "low": 0.3333333333333333,
+              "deep": 0.3333333333333333,
+              "delta": 0,
+              "marginDelta": -10.333333333333334
+            },
+            {
+              "id": "fresh-3918783503",
+              "roots": 3,
+              "low": 0.3333333333333333,
+              "deep": 0.3333333333333333,
+              "delta": 0,
+              "marginDelta": -6
+            },
+            {
+              "id": "fresh-17118281",
+              "roots": 3,
+              "low": 0.6666666666666666,
+              "deep": 0,
+              "delta": -0.6666666666666666,
+              "marginDelta": -32
+            },
+            {
+              "id": "fresh-481794097",
+              "roots": 3,
+              "low": 1,
+              "deep": 1,
+              "delta": 0,
+              "marginDelta": -39.666666666666664
+            },
+            {
+              "id": "fresh-1422313529",
+              "roots": 2,
+              "low": 0.5,
+              "deep": 0,
+              "delta": -0.5,
+              "marginDelta": -16.5
+            },
+            {
+              "id": "fresh-2927479643",
+              "roots": 3,
+              "low": 0.6666666666666666,
+              "deep": 1,
+              "delta": 0.3333333333333333,
+              "marginDelta": 10
+            }
+          ]
+        },
+        "thirds": [
+          {
+            "roots": 11,
+            "sourceGames": 11,
+            "pairedRuns": 22,
+            "lowScore": 0.5454545454545454,
+            "deepScore": 0.5454545454545454,
+            "delta": 0,
+            "marginDelta": -26.727272727272727,
+            "descriptiveCluster95": [
+              -0.45454545454545453,
+              0.45454545454545453
+            ],
+            "deepBetter": 6,
+            "deepWorse": 6,
+            "tied": 10,
+            "allReplicatePairsIdentical": 10,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 10
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 6
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 29
+              },
+              {
+                "id": "fresh-2145981559",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -48
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -64
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -86
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": -18
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -82
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -39
+              },
+              {
+                "id": "fresh-1422313529",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -33
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 31
+              }
+            ]
+          },
+          {
+            "roots": 11,
+            "sourceGames": 11,
+            "pairedRuns": 22,
+            "lowScore": 0.7272727272727273,
+            "deepScore": 0.6363636363636364,
+            "delta": -0.09090909090909091,
+            "marginDelta": 10,
+            "descriptiveCluster95": [
+              -0.45454545454545453,
+              0.2727272727272727
+            ],
+            "deepBetter": 4,
+            "deepWorse": 6,
+            "tied": 12,
+            "allReplicatePairsIdentical": 11,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -8
+              },
+              {
+                "id": "fresh-725203133",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 129
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -2
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 43
+              },
+              {
+                "id": "fresh-2145981559",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 14
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -33
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 19
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 2
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -14
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -39
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -1
+              }
+            ]
+          },
+          {
+            "roots": 11,
+            "sourceGames": 11,
+            "pairedRuns": 22,
+            "lowScore": 0.36363636363636365,
+            "deepScore": 0.45454545454545453,
+            "delta": 0.09090909090909091,
+            "marginDelta": 3.3636363636363638,
+            "descriptiveCluster95": [
+              0,
+              0.2727272727272727
+            ],
+            "deepBetter": 2,
+            "deepWorse": 0,
+            "tied": 20,
+            "allReplicatePairsIdentical": 10,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-725203133",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 3
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 41
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 36
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": -2
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -41
+              },
+              {
+                "id": "fresh-1422313529",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              }
+            ]
+          }
+        ],
+        "wideAgreement": {
+          "deep": {
+            "roots": 8,
+            "sourceGames": 8,
+            "pairedRuns": 16,
+            "lowScore": 0.5,
+            "deepScore": 0.375,
+            "delta": -0.125,
+            "marginDelta": -8.875,
+            "descriptiveCluster95": [
+              -0.5,
+              0.25
+            ],
+            "deepBetter": 2,
+            "deepWorse": 4,
+            "tied": 10,
+            "allReplicatePairsIdentical": 8,
+            "byGame": [
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 29
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -64
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 19
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": -2
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -14
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -39
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              }
+            ]
+          },
+          "low": {
+            "roots": 14,
+            "sourceGames": 10,
+            "pairedRuns": 28,
+            "lowScore": 0.65,
+            "deepScore": 0.75,
+            "delta": 0.1,
+            "marginDelta": -1.55,
+            "descriptiveCluster95": [
+              -0.1,
+              0.35
+            ],
+            "deepBetter": 6,
+            "deepWorse": 4,
+            "tied": 18,
+            "allReplicatePairsIdentical": 14,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 2,
+                "low": 0.5,
+                "deep": 0.5,
+                "delta": 0,
+                "marginDelta": 1
+              },
+              {
+                "id": "fresh-725203133",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 129
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -2
+              },
+              {
+                "id": "fresh-2145981559",
+                "roots": 2,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -17
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 2,
+                "low": 0.5,
+                "deep": 0,
+                "delta": -0.5,
+                "marginDelta": -16.5
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -86
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 2
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -41
+              },
+              {
+                "id": "fresh-1422313529",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 2,
+                "low": 0.5,
+                "deep": 1,
+                "delta": 0.5,
+                "marginDelta": 15
+              }
+            ]
+          },
+          "third": {
+            "roots": 11,
+            "sourceGames": 9,
+            "pairedRuns": 22,
+            "lowScore": 0.5,
+            "deepScore": 0.4444444444444444,
+            "delta": -0.05555555555555555,
+            "marginDelta": -4.888888888888889,
+            "descriptiveCluster95": [
+              -0.3888888888888889,
+              0.2777777777777778
+            ],
+            "deepBetter": 4,
+            "deepWorse": 4,
+            "tied": 14,
+            "allReplicatePairsIdentical": 9,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-725203133",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 3
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 6
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 2,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 42
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 36
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": -18
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 2,
+                "low": 0.5,
+                "deep": 0,
+                "delta": -0.5,
+                "marginDelta": -41
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -39
+              },
+              {
+                "id": "fresh-1422313529",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -33
+              }
+            ]
+          },
+          "certified": null
+        }
+      },
+      "128": {
+        "overall": {
+          "roots": 33,
+          "sourceGames": 12,
+          "pairedRuns": 66,
+          "lowScore": 0.5555555555555555,
+          "deepScore": 0.6666666666666666,
+          "delta": 0.1111111111111111,
+          "marginDelta": 13.138888888888891,
+          "descriptiveCluster95": [
+            -0.06944444444444443,
+            0.2916666666666667
+          ],
+          "deepBetter": 16,
+          "deepWorse": 8,
+          "tied": 42,
+          "allReplicatePairsIdentical": 32,
+          "byGame": [
+            {
+              "id": "fresh-158346253",
+              "roots": 3,
+              "low": 1,
+              "deep": 0.6666666666666666,
+              "delta": -0.3333333333333333,
+              "marginDelta": 18
+            },
+            {
+              "id": "fresh-725203133",
+              "roots": 2,
+              "low": 1,
+              "deep": 0.5,
+              "delta": -0.5,
+              "marginDelta": -58
+            },
+            {
+              "id": "fresh-1149371519",
+              "roots": 3,
+              "low": 0.3333333333333333,
+              "deep": 0.3333333333333333,
+              "delta": 0,
+              "marginDelta": 22.333333333333332
+            },
+            {
+              "id": "fresh-1789842703",
+              "roots": 3,
+              "low": 0.6666666666666666,
+              "deep": 0.6666666666666666,
+              "delta": 0,
+              "marginDelta": 0.3333333333333333
+            },
+            {
+              "id": "fresh-2145981559",
+              "roots": 2,
+              "low": 1,
+              "deep": 1,
+              "delta": 0,
+              "marginDelta": 3
+            },
+            {
+              "id": "fresh-2840750111",
+              "roots": 3,
+              "low": 0.3333333333333333,
+              "deep": 0.6666666666666666,
+              "delta": 0.3333333333333333,
+              "marginDelta": 42
+            },
+            {
+              "id": "fresh-3417533873",
+              "roots": 3,
+              "low": 0.3333333333333333,
+              "deep": 0.6666666666666666,
+              "delta": 0.3333333333333333,
+              "marginDelta": 43.666666666666664
+            },
+            {
+              "id": "fresh-3918783503",
+              "roots": 3,
+              "low": 0.3333333333333333,
+              "deep": 0.3333333333333333,
+              "delta": 0,
+              "marginDelta": -1.3333333333333333
+            },
+            {
+              "id": "fresh-17118281",
+              "roots": 3,
+              "low": 0.3333333333333333,
+              "deep": 0.6666666666666666,
+              "delta": 0.3333333333333333,
+              "marginDelta": 7
+            },
+            {
+              "id": "fresh-481794097",
+              "roots": 3,
+              "low": 0.3333333333333333,
+              "deep": 1,
+              "delta": 0.6666666666666666,
+              "marginDelta": 35.333333333333336
+            },
+            {
+              "id": "fresh-1422313529",
+              "roots": 2,
+              "low": 0,
+              "deep": 0.5,
+              "delta": 0.5,
+              "marginDelta": 41
+            },
+            {
+              "id": "fresh-2927479643",
+              "roots": 3,
+              "low": 1,
+              "deep": 1,
+              "delta": 0,
+              "marginDelta": 4.333333333333333
+            }
+          ]
+        },
+        "thirds": [
+          {
+            "roots": 11,
+            "sourceGames": 11,
+            "pairedRuns": 22,
+            "lowScore": 0.45454545454545453,
+            "deepScore": 0.9090909090909091,
+            "delta": 0.45454545454545453,
+            "marginDelta": 25.727272727272727,
+            "descriptiveCluster95": [
+              0.18181818181818182,
+              0.7272727272727273
+            ],
+            "deepBetter": 10,
+            "deepWorse": 0,
+            "tied": 12,
+            "allReplicatePairsIdentical": 11,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 58
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 83
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -42
+              },
+              {
+                "id": "fresh-2145981559",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 15
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 77
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -7
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": -32
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 14
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 26
+              },
+              {
+                "id": "fresh-1422313529",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 82
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 9
+              }
+            ]
+          },
+          {
+            "roots": 11,
+            "sourceGames": 11,
+            "pairedRuns": 22,
+            "lowScore": 0.8181818181818182,
+            "deepScore": 0.6363636363636364,
+            "delta": -0.18181818181818182,
+            "marginDelta": 7.545454545454546,
+            "descriptiveCluster95": [
+              -0.5454545454545454,
+              0.2727272727272727
+            ],
+            "deepBetter": 4,
+            "deepWorse": 8,
+            "tied": 10,
+            "allReplicatePairsIdentical": 10,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -4
+              },
+              {
+                "id": "fresh-725203133",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -111
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -16
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -80
+              },
+              {
+                "id": "fresh-2145981559",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -9
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 49
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 137
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 28
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 7
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 78
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 4
+              }
+            ]
+          },
+          {
+            "roots": 11,
+            "sourceGames": 11,
+            "pairedRuns": 22,
+            "lowScore": 0.36363636363636365,
+            "deepScore": 0.45454545454545453,
+            "delta": 0.09090909090909091,
+            "marginDelta": 11,
+            "descriptiveCluster95": [
+              0,
+              0.2727272727272727
+            ],
+            "deepBetter": 2,
+            "deepWorse": 0,
+            "tied": 20,
+            "allReplicatePairsIdentical": 11,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-725203133",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -5
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 123
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 1
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 2
+              },
+              {
+                "id": "fresh-1422313529",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              }
+            ]
+          }
+        ],
+        "wideAgreement": {
+          "deep": {
+            "roots": 8,
+            "sourceGames": 8,
+            "pairedRuns": 16,
+            "lowScore": 0.375,
+            "deepScore": 0.75,
+            "delta": 0.375,
+            "marginDelta": 32.125,
+            "descriptiveCluster95": [
+              0.125,
+              0.75
+            ],
+            "deepBetter": 6,
+            "deepWorse": 0,
+            "tied": 10,
+            "allReplicatePairsIdentical": 8,
+            "byGame": [
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -42
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 77
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 137
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 7
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 78
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              }
+            ]
+          },
+          "low": {
+            "roots": 14,
+            "sourceGames": 10,
+            "pairedRuns": 28,
+            "lowScore": 0.85,
+            "deepScore": 0.6,
+            "delta": -0.25,
+            "marginDelta": -4.3,
+            "descriptiveCluster95": [
+              -0.5,
+              0
+            ],
+            "deepBetter": 0,
+            "deepWorse": 6,
+            "tied": 22,
+            "allReplicatePairsIdentical": 13,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 2,
+                "low": 1,
+                "deep": 0.5,
+                "delta": -0.5,
+                "marginDelta": 27
+              },
+              {
+                "id": "fresh-725203133",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -111
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 1,
+                "deep": 0,
+                "delta": -1,
+                "marginDelta": -16
+              },
+              {
+                "id": "fresh-2145981559",
+                "roots": 2,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 3
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 2,
+                "low": 0.5,
+                "deep": 0.5,
+                "delta": 0,
+                "marginDelta": 24.5
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -7
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 28
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 2
+              },
+              {
+                "id": "fresh-1422313529",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 2,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 6.5
+              }
+            ]
+          },
+          "third": {
+            "roots": 11,
+            "sourceGames": 9,
+            "pairedRuns": 22,
+            "lowScore": 0.2777777777777778,
+            "deepScore": 0.6666666666666666,
+            "delta": 0.3888888888888889,
+            "marginDelta": 20.38888888888889,
+            "descriptiveCluster95": [
+              0.1111111111111111,
+              0.6666666666666666
+            ],
+            "deepBetter": 10,
+            "deepWorse": 2,
+            "tied": 10,
+            "allReplicatePairsIdentical": 11,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-725203133",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -5
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 83
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 2,
+                "low": 0.5,
+                "deep": 0.5,
+                "delta": 0,
+                "marginDelta": 21.5
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 1
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": -32
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 2,
+                "low": 0,
+                "deep": 0.5,
+                "delta": 0.5,
+                "marginDelta": 7
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 26
+              },
+              {
+                "id": "fresh-1422313529",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 82
+              }
+            ]
+          },
+          "certified": null
+        }
+      }
+    }
+  },
+  "sampled": {
+    "sources": 12,
+    "positions": 33,
+    "budgets": {
+      "64": {
+        "overall": {
+          "roots": 33,
+          "sourceGames": 12,
+          "pairedRuns": 132,
+          "lowScore": 0.5347222222222222,
+          "deepScore": 0.5520833333333334,
+          "delta": 0.01736111111111111,
+          "marginDelta": 0.47916666666666735,
+          "descriptiveCluster95": [
+            -0.10416666666666667,
+            0.1388888888888889
+          ],
+          "deepBetter": 19,
+          "deepWorse": 18,
+          "tied": 95,
+          "allReplicatePairsIdentical": 1,
+          "byGame": [
+            {
+              "id": "fresh-158346253",
+              "roots": 3,
+              "low": 0.5833333333333334,
+              "deep": 0.5833333333333334,
+              "delta": 0,
+              "marginDelta": -2.8333333333333335
+            },
+            {
+              "id": "fresh-725203133",
+              "roots": 2,
+              "low": 0.5,
+              "deep": 0.875,
+              "delta": 0.375,
+              "marginDelta": 37.875
+            },
+            {
+              "id": "fresh-1149371519",
+              "roots": 3,
+              "low": 0.3333333333333333,
+              "deep": 0.4166666666666667,
+              "delta": 0.08333333333333333,
+              "marginDelta": 6.083333333333333
+            },
+            {
+              "id": "fresh-1789842703",
+              "roots": 3,
+              "low": 0.25,
+              "deep": 0.6666666666666666,
+              "delta": 0.4166666666666667,
+              "marginDelta": 21.416666666666668
+            },
+            {
+              "id": "fresh-2145981559",
+              "roots": 2,
+              "low": 1,
+              "deep": 0.875,
+              "delta": -0.125,
+              "marginDelta": -20.375
+            },
+            {
+              "id": "fresh-2840750111",
+              "roots": 3,
+              "low": 0.5833333333333334,
+              "deep": 0.25,
+              "delta": -0.3333333333333333,
+              "marginDelta": -29.833333333333332
+            },
+            {
+              "id": "fresh-3417533873",
+              "roots": 3,
+              "low": 0.5,
+              "deep": 0.5,
+              "delta": 0,
+              "marginDelta": -9.75
+            },
+            {
+              "id": "fresh-3918783503",
+              "roots": 3,
+              "low": 0.5,
+              "deep": 0.3333333333333333,
+              "delta": -0.16666666666666666,
+              "marginDelta": -5.916666666666667
+            },
+            {
+              "id": "fresh-17118281",
+              "roots": 3,
+              "low": 0.4166666666666667,
+              "deep": 0.16666666666666666,
+              "delta": -0.25,
+              "marginDelta": -9.166666666666666
+            },
+            {
+              "id": "fresh-481794097",
+              "roots": 3,
+              "low": 0.9166666666666666,
+              "deep": 0.9166666666666666,
+              "delta": 0,
+              "marginDelta": -6.333333333333333
+            },
+            {
+              "id": "fresh-1422313529",
+              "roots": 2,
+              "low": 0,
+              "deep": 0.125,
+              "delta": 0.125,
+              "marginDelta": 16.75
+            },
+            {
+              "id": "fresh-2927479643",
+              "roots": 3,
+              "low": 0.8333333333333334,
+              "deep": 0.9166666666666666,
+              "delta": 0.08333333333333333,
+              "marginDelta": 7.833333333333333
+            }
+          ]
+        },
+        "thirds": [
+          {
+            "roots": 11,
+            "sourceGames": 11,
+            "pairedRuns": 44,
+            "lowScore": 0.5909090909090909,
+            "deepScore": 0.45454545454545453,
+            "delta": -0.13636363636363635,
+            "marginDelta": -10.613636363636363,
+            "descriptiveCluster95": [
+              -0.3181818181818182,
+              0.022727272727272728
+            ],
+            "deepBetter": 6,
+            "deepWorse": 12,
+            "tied": 26,
+            "allReplicatePairsIdentical": 0,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 1,
+                "low": 0.75,
+                "deep": 0.75,
+                "delta": 0,
+                "marginDelta": -2
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0.5,
+                "deep": 0.5,
+                "delta": 0,
+                "marginDelta": 15
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 1,
+                "low": 0.25,
+                "deep": 0.25,
+                "delta": 0,
+                "marginDelta": 17.25
+              },
+              {
+                "id": "fresh-2145981559",
+                "roots": 1,
+                "low": 1,
+                "deep": 0.75,
+                "delta": -0.25,
+                "marginDelta": -40.25
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 1,
+                "low": 0.75,
+                "deep": 0,
+                "delta": -0.75,
+                "marginDelta": -74.5
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0.75,
+                "deep": 0.75,
+                "delta": 0,
+                "marginDelta": -22
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 0.5,
+                "deep": 0,
+                "delta": -0.5,
+                "marginDelta": -14.25
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 1,
+                "low": 0.5,
+                "deep": 0.25,
+                "delta": -0.25,
+                "marginDelta": -20
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 1,
+                "deep": 0.75,
+                "delta": -0.25,
+                "marginDelta": -9.5
+              },
+              {
+                "id": "fresh-1422313529",
+                "roots": 1,
+                "low": 0,
+                "deep": 0.25,
+                "delta": 0.25,
+                "marginDelta": 33.5
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 1,
+                "low": 0.5,
+                "deep": 0.75,
+                "delta": 0.25,
+                "marginDelta": 0
+              }
+            ]
+          },
+          {
+            "roots": 11,
+            "sourceGames": 11,
+            "pairedRuns": 44,
+            "lowScore": 0.6590909090909091,
+            "deepScore": 0.7272727272727273,
+            "delta": 0.06818181818181818,
+            "marginDelta": 5.340909090909091,
+            "descriptiveCluster95": [
+              -0.11363636363636363,
+              0.25
+            ],
+            "deepBetter": 9,
+            "deepWorse": 6,
+            "tied": 29,
+            "allReplicatePairsIdentical": 0,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": -6.5
+              },
+              {
+                "id": "fresh-725203133",
+                "roots": 1,
+                "low": 0,
+                "deep": 0.75,
+                "delta": 0.75,
+                "marginDelta": 70.75
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0.5,
+                "deep": 0.75,
+                "delta": 0.25,
+                "marginDelta": 3.25
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 1,
+                "low": 0.5,
+                "deep": 0.75,
+                "delta": 0.25,
+                "marginDelta": 7
+              },
+              {
+                "id": "fresh-2145981559",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -0.5
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 1,
+                "low": 1,
+                "deep": 0.75,
+                "delta": -0.25,
+                "marginDelta": -15
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0.75,
+                "deep": 0.75,
+                "delta": 0,
+                "marginDelta": -13.25
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -2.5
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 1,
+                "low": 0.75,
+                "deep": 0.25,
+                "delta": -0.5,
+                "marginDelta": -8
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 0.75,
+                "deep": 1,
+                "delta": 0.25,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 23.5
+              }
+            ]
+          },
+          {
+            "roots": 11,
+            "sourceGames": 11,
+            "pairedRuns": 44,
+            "lowScore": 0.36363636363636365,
+            "deepScore": 0.45454545454545453,
+            "delta": 0.09090909090909091,
+            "marginDelta": 3.727272727272727,
+            "descriptiveCluster95": [
+              0,
+              0.2727272727272727
+            ],
+            "deepBetter": 4,
+            "deepWorse": 0,
+            "tied": 40,
+            "allReplicatePairsIdentical": 1,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-725203133",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 5
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 1,
+                "low": 0,
+                "deep": 1,
+                "delta": 1,
+                "marginDelta": 40
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 6
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": -1
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0.5
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -9.5
+              },
+              {
+                "id": "fresh-1422313529",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              }
+            ]
+          }
+        ],
+        "wideAgreement": {
+          "deep": {
+            "roots": 8,
+            "sourceGames": 8,
+            "pairedRuns": 32,
+            "lowScore": 0.53125,
+            "deepScore": 0.40625,
+            "delta": -0.125,
+            "marginDelta": -9.9375,
+            "descriptiveCluster95": [
+              -0.34375,
+              0.0625
+            ],
+            "deepBetter": 3,
+            "deepWorse": 7,
+            "tied": 22,
+            "allReplicatePairsIdentical": 0,
+            "byGame": [
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 1,
+                "low": 0.25,
+                "deep": 0.25,
+                "delta": 0,
+                "marginDelta": 17.25
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 1,
+                "low": 0.75,
+                "deep": 0,
+                "delta": -0.75,
+                "marginDelta": -74.5
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0.75,
+                "deep": 0.75,
+                "delta": 0,
+                "marginDelta": -13.25
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": -1
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 1,
+                "low": 0.75,
+                "deep": 0.25,
+                "delta": -0.5,
+                "marginDelta": -8
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 0.75,
+                "deep": 1,
+                "delta": 0.25,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              }
+            ]
+          },
+          "low": {
+            "roots": 14,
+            "sourceGames": 10,
+            "pairedRuns": 56,
+            "lowScore": 0.5875,
+            "deepScore": 0.675,
+            "delta": 0.0875,
+            "marginDelta": 1.9625,
+            "descriptiveCluster95": [
+              -0.0375,
+              0.2625
+            ],
+            "deepBetter": 7,
+            "deepWorse": 4,
+            "tied": 45,
+            "allReplicatePairsIdentical": 0,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 2,
+                "low": 0.375,
+                "deep": 0.375,
+                "delta": 0,
+                "marginDelta": -4.25
+              },
+              {
+                "id": "fresh-725203133",
+                "roots": 1,
+                "low": 0,
+                "deep": 0.75,
+                "delta": 0.75,
+                "marginDelta": 70.75
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0.5,
+                "deep": 0.75,
+                "delta": 0.25,
+                "marginDelta": 3.25
+              },
+              {
+                "id": "fresh-2145981559",
+                "roots": 2,
+                "low": 1,
+                "deep": 0.875,
+                "delta": -0.125,
+                "marginDelta": -20.375
+              },
+              {
+                "id": "fresh-2840750111",
+                "roots": 2,
+                "low": 0.5,
+                "deep": 0.375,
+                "delta": -0.125,
+                "marginDelta": -7.5
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0.75,
+                "deep": 0.75,
+                "delta": 0,
+                "marginDelta": -22
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -2.5
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": -9.5
+              },
+              {
+                "id": "fresh-1422313529",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-2927479643",
+                "roots": 2,
+                "low": 0.75,
+                "deep": 0.875,
+                "delta": 0.125,
+                "marginDelta": 11.75
+              }
+            ]
+          },
+          "third": {
+            "roots": 11,
+            "sourceGames": 9,
+            "pairedRuns": 44,
+            "lowScore": 0.5,
+            "deepScore": 0.5,
+            "delta": 0,
+            "marginDelta": 5.5,
+            "descriptiveCluster95": [
+              -0.18055555555555555,
+              0.19444444444444445
+            ],
+            "deepBetter": 9,
+            "deepWorse": 7,
+            "tied": 28,
+            "allReplicatePairsIdentical": 1,
+            "byGame": [
+              {
+                "id": "fresh-158346253",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 0
+              },
+              {
+                "id": "fresh-725203133",
+                "roots": 1,
+                "low": 1,
+                "deep": 1,
+                "delta": 0,
+                "marginDelta": 5
+              },
+              {
+                "id": "fresh-1149371519",
+                "roots": 1,
+                "low": 0.5,
+                "deep": 0.5,
+                "delta": 0,
+                "marginDelta": 15
+              },
+              {
+                "id": "fresh-1789842703",
+                "roots": 2,
+                "low": 0.25,
+                "deep": 0.875,
+                "delta": 0.625,
+                "marginDelta": 23.5
+              },
+              {
+                "id": "fresh-3417533873",
+                "roots": 1,
+                "low": 0,
+                "deep": 0,
+                "delta": 0,
+                "marginDelta": 6
+              },
+              {
+                "id": "fresh-3918783503",
+                "roots": 1,
+                "low": 0.5,
+                "deep": 0,
+                "delta": -0.5,
+                "marginDelta": -14.25
+              },
+              {
+                "id": "fresh-17118281",
+                "roots": 2,
+                "low": 0.25,
+                "deep": 0.125,
+                "delta": -0.125,
+                "marginDelta": -9.75
+              },
+              {
+                "id": "fresh-481794097",
+                "roots": 1,
+                "low": 1,
+                "deep": 0.75,
+                "delta": -0.25,
+                "marginDelta": -9.5
+              },
+              {
+                "id": "fresh-1422313529",
+                "roots": 1,
+                "low": 0,
+                "deep": 0.25,
+                "delta": 0.25,
+                "marginDelta": 33.5
+              }
+            ]
+          },
+          "certified": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "base": "80699ccbbe94051409a4dd78108e88322f0177a2",
+  "variants": [
+    "64-visit-move",
+    "256-visit-move"
+  ],
+  "board": "sphere4",
+  "baseline": "dist/models/v3",
+  "model": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+  "wasm": "3ed0381555c915c16a8bf3d83e3f03bd1c16dcc12edb2f7b41f3c9181be2e095",
+  "archive": "experiments/ai/v3/2026-11-28-sphere4-fresh-policy/data",
+  "freshSeeds": [
+    158346253,
+    725203133,
+    1149371519,
+    1789842703,
+    2145981559,
+    2840750111,
+    3417533873,
+    3918783503,
+    17118281,
+    481794097,
+    1422313529,
+    2927479643
+  ],
+  "freshKomi": 6.5,
+  "openingMoves": 4,
+  "probeEachThird": 5,
+  "shallow": 64,
+  "deep": 256,
+  "continuations": [
+    64,
+    128
+  ],
+  "replicateSeeds": [
+    183172187,
+    2137611073
+  ],
+  "bootstrapSeed": 1671802853,
+  "shards": 8,
+  "design": "Archived cohort: every held-out disagreement (33 roots, four games). Fresh cohort: 12 new games from uniform random legal four-ply openings, complete with baseline at 64 visits. Probe five equally spaced plies per chronological third after opening. Select at most one disagreement per third, nearest the middle tested index, ties favor earlier. Preserve history/turn/komi. Force each move then run the same baseline for both players at both budgets and two paired random streams per root. Primary: fresh cohort 64-visit continuation, mean within root then origin game. Paired gain in mover's score (1/0.5/0); secondary score margins, chronological thirds and 128-visit sensitivity. PUCT agreement with each proposed move is exploratory. Cluster bootstrap by source game. No pooled claims across cohorts, phases or replicate seeds. Descriptive diagnosis, no promotion."
+}

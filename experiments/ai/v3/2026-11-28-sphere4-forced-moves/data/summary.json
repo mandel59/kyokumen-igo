@@ -1,0 +1,281 @@
+{
+  "model": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+  "wasm": "3ed0381555c915c16a8bf3d83e3f03bd1c16dcc12edb2f7b41f3c9181be2e095",
+  "branchedGames": 792,
+  "wholeGames": 96,
+  "rootVerification": {
+    "archive": {
+      "games": 4,
+      "verifiedRoots": 33
+    },
+    "fresh": {
+      "games": 12,
+      "verifiedRoots": 33
+    }
+  },
+  "comparisons": [
+    {
+      "cohort": "archive",
+      "visits": 64,
+      "roots": 33,
+      "sourceGames": 4,
+      "pairedRuns": 66,
+      "lowScore": 0.6305555555555555,
+      "deepScore": 0.425,
+      "delta": -0.20555555555555555,
+      "marginDelta": -21.041666666666668,
+      "descriptiveCluster95": [
+        -0.35,
+        -0.05555555555555555
+      ],
+      "deepBetter": 4,
+      "deepWorse": 16,
+      "tied": 46,
+      "allReplicatePairsIdentical": 31,
+      "thirds": [
+        {
+          "roots": 15,
+          "delta": -0.25
+        },
+        {
+          "roots": 8,
+          "delta": -0.25
+        },
+        {
+          "roots": 10,
+          "delta": -0.25
+        }
+      ]
+    },
+    {
+      "cohort": "archive",
+      "visits": 128,
+      "roots": 33,
+      "sourceGames": 4,
+      "pairedRuns": 66,
+      "lowScore": 0.5388888888888889,
+      "deepScore": 0.38611111111111107,
+      "delta": -0.15277777777777776,
+      "marginDelta": -12.066666666666666,
+      "descriptiveCluster95": [
+        -0.325,
+        -0.027777777777777776
+      ],
+      "deepBetter": 0,
+      "deepWorse": 8,
+      "tied": 58,
+      "allReplicatePairsIdentical": 32,
+      "thirds": [
+        {
+          "roots": 15,
+          "delta": -0.20833333333333331
+        },
+        {
+          "roots": 8,
+          "delta": 0
+        },
+        {
+          "roots": 10,
+          "delta": -0.25
+        }
+      ]
+    },
+    {
+      "cohort": "fresh",
+      "visits": 64,
+      "roots": 33,
+      "sourceGames": 12,
+      "pairedRuns": 66,
+      "lowScore": 0.5555555555555556,
+      "deepScore": 0.5555555555555555,
+      "delta": 4.625929269271485e-18,
+      "marginDelta": -3.1805555555555567,
+      "descriptiveCluster95": [
+        -0.26388888888888884,
+        0.27777777777777773
+      ],
+      "deepBetter": 12,
+      "deepWorse": 12,
+      "tied": 42,
+      "allReplicatePairsIdentical": 31,
+      "thirds": [
+        {
+          "roots": 11,
+          "delta": 0
+        },
+        {
+          "roots": 11,
+          "delta": -0.09090909090909091
+        },
+        {
+          "roots": 11,
+          "delta": 0.09090909090909091
+        }
+      ]
+    },
+    {
+      "cohort": "fresh",
+      "visits": 128,
+      "roots": 33,
+      "sourceGames": 12,
+      "pairedRuns": 66,
+      "lowScore": 0.5555555555555555,
+      "deepScore": 0.6666666666666666,
+      "delta": 0.1111111111111111,
+      "marginDelta": 13.138888888888891,
+      "descriptiveCluster95": [
+        -0.06944444444444443,
+        0.2916666666666667
+      ],
+      "deepBetter": 16,
+      "deepWorse": 8,
+      "tied": 42,
+      "allReplicatePairsIdentical": 32,
+      "thirds": [
+        {
+          "roots": 11,
+          "delta": 0.45454545454545453
+        },
+        {
+          "roots": 11,
+          "delta": -0.18181818181818182
+        },
+        {
+          "roots": 11,
+          "delta": 0.09090909090909091
+        }
+      ]
+    },
+    {
+      "cohort": "sampled",
+      "visits": 64,
+      "roots": 33,
+      "sourceGames": 12,
+      "pairedRuns": 132,
+      "lowScore": 0.5347222222222222,
+      "deepScore": 0.5520833333333334,
+      "delta": 0.01736111111111111,
+      "marginDelta": 0.47916666666666735,
+      "descriptiveCluster95": [
+        -0.10416666666666667,
+        0.1388888888888889
+      ],
+      "deepBetter": 19,
+      "deepWorse": 18,
+      "tied": 95,
+      "allReplicatePairsIdentical": 1,
+      "thirds": [
+        {
+          "roots": 11,
+          "delta": -0.13636363636363635
+        },
+        {
+          "roots": 11,
+          "delta": 0.06818181818181818
+        },
+        {
+          "roots": 11,
+          "delta": 0.09090909090909091
+        }
+      ]
+    }
+  ],
+  "schedule": {
+    "stats": {
+      "games": 96,
+      "completed": 96,
+      "capped": 0,
+      "wins": 43,
+      "draws": 0,
+      "losses": 53,
+      "score": 43,
+      "boards": [
+        {
+          "board": "sphere4",
+          "games": 96,
+          "score": 43,
+          "pairScores": [
+            0.5,
+            1,
+            0,
+            0.5,
+            1,
+            0,
+            0.5,
+            0.5,
+            0,
+            0,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            1,
+            0,
+            0.5,
+            0,
+            0.5,
+            0.5,
+            0,
+            0,
+            1,
+            0.5,
+            1,
+            0.5,
+            0,
+            1,
+            0.5,
+            0.5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0.5,
+            0.5,
+            0.5,
+            0,
+            0.5,
+            1,
+            0.5,
+            1,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "scoreRate": 0.4479166666666667,
+      "pairedBootstrap": {
+        "seed": 277415381,
+        "iterations": 10000,
+        "unit": "colour-swapped opening pair",
+        "stratifiedByBoard": true,
+        "interval95": [
+          0.34375,
+          0.5520833333333334
+        ]
+      }
+    },
+    "usage": {
+      "scheduled": {
+        "turns": 4670,
+        "actual": 296927,
+        "requested": 298880,
+        "meanActual": 63.581798715203426,
+        "meanRequested": 64
+      },
+      "fixed": {
+        "turns": 4674,
+        "actual": 297750,
+        "requested": 299136,
+        "meanActual": 63.70346598202824,
+        "meanRequested": 64
+      }
+    },
+    "ratio": 0.9980900997308507,
+    "qualifies": false
+  },
+  "decision": "retain-current-settings"
+}

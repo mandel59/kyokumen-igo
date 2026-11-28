@@ -1,0 +1,149 @@
+{
+  "config": {
+    "cohort": "archive",
+    "id": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+    "komi": 9.5,
+    "mover": 2,
+    "ply": 81,
+    "phase": 2,
+    "low": 58,
+    "deep": 33,
+    "wide": 58
+  },
+  "trials": [
+    {
+      "visits": 64,
+      "replicate": 183172187,
+      "branches": {
+        "low": {
+          "moves": [
+            58,
+            0,
+            33,
+            66,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 7.5
+        },
+        "deep": {
+          "moves": [
+            33,
+            0,
+            63,
+            67,
+            34,
+            15,
+            58,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 7.5
+        }
+      }
+    },
+    {
+      "visits": 64,
+      "replicate": 2137611073,
+      "branches": {
+        "low": {
+          "moves": [
+            58,
+            0,
+            33,
+            66,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 7.5
+        },
+        "deep": {
+          "moves": [
+            33,
+            0,
+            63,
+            67,
+            34,
+            15,
+            58,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 7.5
+        }
+      }
+    },
+    {
+      "visits": 128,
+      "replicate": 183172187,
+      "branches": {
+        "low": {
+          "moves": [
+            58,
+            0,
+            34,
+            67,
+            38,
+            15,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 7.5
+        },
+        "deep": {
+          "moves": [
+            33,
+            0,
+            58,
+            67,
+            34,
+            15,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 7.5
+        }
+      }
+    },
+    {
+      "visits": 128,
+      "replicate": 2137611073,
+      "branches": {
+        "low": {
+          "moves": [
+            58,
+            0,
+            34,
+            67,
+            38,
+            15,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 7.5
+        },
+        "deep": {
+          "moves": [
+            33,
+            0,
+            58,
+            67,
+            34,
+            15,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 7.5
+        }
+      }
+    }
+  ]
+}

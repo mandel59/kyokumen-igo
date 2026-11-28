@@ -1,0 +1,111 @@
+{
+  "config": {
+    "cohort": "fresh",
+    "id": "fresh-158346253",
+    "komi": 6.5,
+    "mover": 2,
+    "ply": 87,
+    "phase": 2,
+    "low": 70,
+    "deep": 47,
+    "wide": 48
+  },
+  "trials": [
+    {
+      "visits": 64,
+      "replicate": 183172187,
+      "branches": {
+        "low": {
+          "moves": [
+            70,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 0.5
+        },
+        "deep": {
+          "moves": [
+            47,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 0.5
+        }
+      }
+    },
+    {
+      "visits": 64,
+      "replicate": 2137611073,
+      "branches": {
+        "low": {
+          "moves": [
+            70,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 0.5
+        },
+        "deep": {
+          "moves": [
+            47,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 0.5
+        }
+      }
+    },
+    {
+      "visits": 128,
+      "replicate": 183172187,
+      "branches": {
+        "low": {
+          "moves": [
+            70,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 0.5
+        },
+        "deep": {
+          "moves": [
+            47,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 0.5
+        }
+      }
+    },
+    {
+      "visits": 128,
+      "replicate": 2137611073,
+      "branches": {
+        "low": {
+          "moves": [
+            70,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 0.5
+        },
+        "deep": {
+          "moves": [
+            47,
+            -1,
+            -1
+          ],
+          "points": 1,
+          "margin": 0.5
+        }
+      }
+    }
+  ]
+}

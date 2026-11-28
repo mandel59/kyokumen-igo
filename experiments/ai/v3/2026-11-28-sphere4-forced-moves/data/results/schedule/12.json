@@ -1,0 +1,1235 @@
+{
+  "pair": 12,
+  "opening": [
+    89,
+    26,
+    58,
+    81
+  ],
+  "games": [
+    {
+      "aColor": 1,
+      "turns": [
+        {
+          "move": 72,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 12,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 71,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 27,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 57,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 84,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 90,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 17,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 73,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 28,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 56,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 7,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 55,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 87,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 70,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 22,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 83,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 80,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 86,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 35,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 85,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 82,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 65,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 88,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 14,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 2,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 30,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 31,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 50,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 52,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 53,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 3,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 78,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 75,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 76,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 36,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 46,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 41,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 13,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 18,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 19,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 42,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 63,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 47,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 48,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 43,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 64,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 44,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 95,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 97,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 96,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 94,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 39,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 91,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 38,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 33,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 68,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 69,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 23,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 21,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 8,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 66,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 37,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 51,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 0,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 5,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 1,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 6,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 61,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 79,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 45,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 34,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 54,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 93,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 92,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 25,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 24,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 62,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 15,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 20,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 32,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 10,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 74,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 4,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 40,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 9,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 49,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 77,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 16,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 11,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 29,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": -1,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 67,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 60,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 16,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 59,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 73,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 68,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 72,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 71,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": -1,
+          "requested": 64,
+          "actual": 1,
+          "certified": true
+        },
+        {
+          "move": -1,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        }
+      ],
+      "aScore": 0
+    },
+    {
+      "aColor": 2,
+      "turns": [
+        {
+          "move": 72,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 38,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 17,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 10,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 77,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 11,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 12,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 39,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 57,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 96,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 56,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 93,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 16,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 84,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 55,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 90,
+          "requested": 96,
+          "actual": 96,
+          "certified": false
+        },
+        {
+          "move": 47,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 14,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 7,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 6,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 8,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 9,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 59,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 87,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 92,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 1,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 61,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 2,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 3,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 27,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 15,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 82,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 42,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 37,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 41,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 36,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 40,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 35,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 88,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 65,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 83,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 66,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 67,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 71,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 86,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 76,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 75,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 46,
+          "requested": 48,
+          "actual": 48,
+          "certified": false
+        },
+        {
+          "move": 30,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 31,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 68,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 13,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 18,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 19,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 69,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 21,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 23,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 95,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 64,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 28,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 80,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 51,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 5,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 97,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 74,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 79,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 78,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 43,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 48,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 25,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 49,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 60,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 29,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 63,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 53,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 4,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 34,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 33,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 70,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 54,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 91,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 50,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 44,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 94,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 62,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 22,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 85,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 52,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 20,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 24,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 45,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": -1,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 0,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 73,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 68,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 67,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 69,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": 74,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        },
+        {
+          "move": -1,
+          "requested": 64,
+          "actual": 1,
+          "certified": true
+        },
+        {
+          "move": -1,
+          "requested": 64,
+          "actual": 64,
+          "certified": false
+        }
+      ],
+      "aScore": 1
+    }
+  ]
+}

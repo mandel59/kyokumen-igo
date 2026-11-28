@@ -1,0 +1,233 @@
+{
+  "id": "fresh-17118281",
+  "komi": 6.5,
+  "moves": [
+    32,
+    83,
+    75,
+    3,
+    93,
+    67,
+    11,
+    84,
+    12,
+    72,
+    70,
+    77,
+    94,
+    2,
+    37,
+    85,
+    88,
+    82,
+    92,
+    65,
+    27,
+    87,
+    10,
+    35,
+    36,
+    1,
+    74,
+    40,
+    41,
+    45,
+    46,
+    76,
+    62,
+    47,
+    57,
+    53,
+    13,
+    22,
+    17,
+    58,
+    63,
+    23,
+    18,
+    55,
+    56,
+    51,
+    59,
+    48,
+    54,
+    43,
+    38,
+    44,
+    39,
+    97,
+    79,
+    96,
+    95,
+    60,
+    5,
+    8,
+    80,
+    9,
+    14,
+    15,
+    50,
+    24,
+    69,
+    19,
+    90,
+    61,
+    26,
+    30,
+    52,
+    66,
+    7,
+    91,
+    4,
+    16,
+    89,
+    78,
+    6,
+    31,
+    34,
+    68,
+    73,
+    42,
+    49,
+    25,
+    0,
+    71,
+    81,
+    75,
+    3,
+    21,
+    28,
+    -1,
+    -1
+  ],
+  "probes": [
+    {
+      "ply": 6,
+      "phase": 0,
+      "low": 11,
+      "deep": 11,
+      "certified": false
+    },
+    {
+      "ply": 12,
+      "phase": 0,
+      "low": 94,
+      "deep": 94,
+      "certified": false
+    },
+    {
+      "ply": 18,
+      "phase": 0,
+      "low": 92,
+      "deep": 13,
+      "certified": false
+    },
+    {
+      "ply": 24,
+      "phase": 0,
+      "low": 36,
+      "deep": 13,
+      "certified": false
+    },
+    {
+      "ply": 30,
+      "phase": 0,
+      "low": 46,
+      "deep": 46,
+      "certified": false
+    },
+    {
+      "ply": 36,
+      "phase": 1,
+      "low": 13,
+      "deep": 58,
+      "certified": false
+    },
+    {
+      "ply": 42,
+      "phase": 1,
+      "low": 18,
+      "deep": 18,
+      "certified": false
+    },
+    {
+      "ply": 49,
+      "phase": 1,
+      "low": 43,
+      "deep": 43,
+      "certified": false
+    },
+    {
+      "ply": 55,
+      "phase": 1,
+      "low": 96,
+      "deep": 96,
+      "certified": false
+    },
+    {
+      "ply": 61,
+      "phase": 1,
+      "low": 9,
+      "deep": 9,
+      "certified": false
+    },
+    {
+      "ply": 68,
+      "phase": 2,
+      "low": 90,
+      "deep": 90,
+      "certified": false
+    },
+    {
+      "ply": 74,
+      "phase": 2,
+      "low": 7,
+      "deep": 7,
+      "certified": false
+    },
+    {
+      "ply": 81,
+      "phase": 2,
+      "low": 31,
+      "deep": 31,
+      "certified": false
+    },
+    {
+      "ply": 87,
+      "phase": 2,
+      "low": 25,
+      "deep": 81,
+      "certified": false
+    },
+    {
+      "ply": 93,
+      "phase": 2,
+      "low": 21,
+      "deep": 21,
+      "certified": false
+    }
+  ],
+  "positions": [
+    {
+      "ply": 18,
+      "phase": 0,
+      "low": 92,
+      "deep": 13,
+      "wide": 65
+    },
+    {
+      "ply": 36,
+      "phase": 1,
+      "low": 13,
+      "deep": 58,
+      "wide": 58
+    },
+    {
+      "ply": 87,
+      "phase": 2,
+      "low": 25,
+      "deep": 81,
+      "wide": 71
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "stats": {
+    "games": 96,
+    "completed": 96,
+    "capped": 0,
+    "wins": 43,
+    "draws": 0,
+    "losses": 53,
+    "score": 43,
+    "boards": [
+      {
+        "board": "sphere4",
+        "games": 96,
+        "score": 43,
+        "pairScores": [
+          0.5,
+          1,
+          0,
+          0.5,
+          1,
+          0,
+          0.5,
+          0.5,
+          0,
+          0,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          0.5,
+          0,
+          0.5,
+          0.5,
+          0,
+          0,
+          1,
+          0.5,
+          1,
+          0.5,
+          0,
+          1,
+          0.5,
+          0.5,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0.5,
+          0.5,
+          0.5,
+          0,
+          0.5,
+          1,
+          0.5,
+          1,
+          0,
+          0.5
+        ]
+      }
+    ],
+    "scoreRate": 0.4479166666666667,
+    "pairedBootstrap": {
+      "seed": 277415381,
+      "iterations": 10000,
+      "unit": "colour-swapped opening pair",
+      "stratifiedByBoard": true,
+      "interval95": [
+        0.34375,
+        0.5520833333333334
+      ]
+    }
+  },
+  "usage": {
+    "scheduled": {
+      "turns": 4670,
+      "actual": 296927,
+      "requested": 298880,
+      "meanActual": 63.581798715203426,
+      "meanRequested": 64
+    },
+    "fixed": {
+      "turns": 4674,
+      "actual": 297750,
+      "requested": 299136,
+      "meanActual": 63.70346598202824,
+      "meanRequested": 64
+    }
+  },
+  "ratio": 0.9980900997308507,
+  "qualifies": false
+}

@@ -1,0 +1,119 @@
+{
+  "config": {
+    "cohort": "fresh",
+    "id": "fresh-1149371519",
+    "komi": 6.5,
+    "mover": 1,
+    "ply": 90,
+    "phase": 2,
+    "low": 52,
+    "deep": 2,
+    "wide": 2
+  },
+  "trials": [
+    {
+      "visits": 64,
+      "replicate": 183172187,
+      "branches": {
+        "low": {
+          "moves": [
+            52,
+            64,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        },
+        "deep": {
+          "moves": [
+            2,
+            64,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        }
+      }
+    },
+    {
+      "visits": 64,
+      "replicate": 2137611073,
+      "branches": {
+        "low": {
+          "moves": [
+            52,
+            64,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        },
+        "deep": {
+          "moves": [
+            2,
+            64,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        }
+      }
+    },
+    {
+      "visits": 128,
+      "replicate": 183172187,
+      "branches": {
+        "low": {
+          "moves": [
+            52,
+            64,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        },
+        "deep": {
+          "moves": [
+            2,
+            29,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        }
+      }
+    },
+    {
+      "visits": 128,
+      "replicate": 2137611073,
+      "branches": {
+        "low": {
+          "moves": [
+            52,
+            64,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        },
+        "deep": {
+          "moves": [
+            2,
+            29,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        }
+      }
+    }
+  ]
+}

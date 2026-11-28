@@ -1,0 +1,127 @@
+{
+  "config": {
+    "cohort": "fresh",
+    "id": "fresh-3918783503",
+    "komi": 6.5,
+    "mover": 2,
+    "ply": 89,
+    "phase": 2,
+    "low": 4,
+    "deep": -1,
+    "wide": -1
+  },
+  "trials": [
+    {
+      "visits": 64,
+      "replicate": 183172187,
+      "branches": {
+        "low": {
+          "moves": [
+            4,
+            0,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -5.5
+        },
+        "deep": {
+          "moves": [
+            -1,
+            4,
+            -1,
+            0,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -7.5
+        }
+      }
+    },
+    {
+      "visits": 64,
+      "replicate": 2137611073,
+      "branches": {
+        "low": {
+          "moves": [
+            4,
+            0,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -5.5
+        },
+        "deep": {
+          "moves": [
+            -1,
+            4,
+            -1,
+            0,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -7.5
+        }
+      }
+    },
+    {
+      "visits": 128,
+      "replicate": 183172187,
+      "branches": {
+        "low": {
+          "moves": [
+            4,
+            0,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -5.5
+        },
+        "deep": {
+          "moves": [
+            -1,
+            0,
+            4,
+            82,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -5.5
+        }
+      }
+    },
+    {
+      "visits": 128,
+      "replicate": 2137611073,
+      "branches": {
+        "low": {
+          "moves": [
+            4,
+            0,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -5.5
+        },
+        "deep": {
+          "moves": [
+            -1,
+            0,
+            4,
+            82,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -5.5
+        }
+      }
+    }
+  ]
+}

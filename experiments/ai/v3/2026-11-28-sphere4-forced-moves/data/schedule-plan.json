@@ -1,0 +1,22 @@
+{
+  "base": "80699ccbbe94051409a4dd78108e88322f0177a2",
+  "board": "sphere4",
+  "komi": 6.5,
+  "openingPlies": 4,
+  "pairs": 48,
+  "seed": 2464109521,
+  "bootstrapSeed": 277415381,
+  "intervals": [
+    {
+      "endPlyExclusive": 20,
+      "visits": 96
+    },
+    {
+      "endPlyExclusive": 52,
+      "visits": 48
+    }
+  ],
+  "defaultVisits": 64,
+  "jobs": 8,
+  "decision": "Secondary fixed 96-game comparison with disjoint random four-move openings, same baseline model, FPU 1 and colour-swapped pair. Allocate 32 extra visits in the first 16 played plies and 16 fewer in the next 32. Thereafter 64. Compare with fixed 64, record granted and actual visits. Qualify for further testing only if paired 95% lower bound >.50 and mean actual visits/turn <=1.05x control. Separate from forced-move cohorts."
+}

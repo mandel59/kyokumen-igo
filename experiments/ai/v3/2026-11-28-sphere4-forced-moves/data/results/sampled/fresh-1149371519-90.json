@@ -1,0 +1,119 @@
+{
+  "config": {
+    "cohort": "sampled",
+    "id": "fresh-1149371519",
+    "komi": 6.5,
+    "mover": 1,
+    "ply": 90,
+    "phase": 2,
+    "low": 52,
+    "deep": 2,
+    "wide": 2
+  },
+  "trials": [
+    {
+      "visits": 64,
+      "replicate": 209623711,
+      "branches": {
+        "low": {
+          "moves": [
+            52,
+            64,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        },
+        "deep": {
+          "moves": [
+            2,
+            29,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        }
+      }
+    },
+    {
+      "visits": 64,
+      "replicate": 1378517903,
+      "branches": {
+        "low": {
+          "moves": [
+            52,
+            64,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        },
+        "deep": {
+          "moves": [
+            2,
+            64,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        }
+      }
+    },
+    {
+      "visits": 64,
+      "replicate": 2201223413,
+      "branches": {
+        "low": {
+          "moves": [
+            52,
+            64,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        },
+        "deep": {
+          "moves": [
+            2,
+            64,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        }
+      }
+    },
+    {
+      "visits": 64,
+      "replicate": 3033484751,
+      "branches": {
+        "low": {
+          "moves": [
+            52,
+            64,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        },
+        "deep": {
+          "moves": [
+            2,
+            64,
+            -1,
+            -1
+          ],
+          "points": 0,
+          "margin": -6.5
+        }
+      }
+    }
+  ]
+}

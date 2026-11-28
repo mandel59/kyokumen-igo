@@ -1,0 +1,13 @@
+{
+  "cohort": "fresh",
+  "visits": 64,
+  "replicateSeeds": [
+    209623711,
+    1378517903,
+    2201223413,
+    3033484751
+  ],
+  "sampledPliesAfterFork": 8,
+  "temperature": 1,
+  "design": "Supplementary after inspecting duplicate continuation paths in the archived cohort. For both players sample from the normalized finite search policy at the first eight non-forced continuation plies (count ply distance after the forced move); use ordinary best move afterwards. Matched random draws across both alternatives, four seed streams. All 33 preselected fresh roots. Separate descriptive sensitivity check; no changes to original primary."
+}
