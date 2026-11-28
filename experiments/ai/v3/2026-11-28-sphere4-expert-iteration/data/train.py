@@ -1,4 +1,5 @@
 """Train one sphere4 challenger on cumulative game-disjoint expert replay."""
+from contextlib import ExitStack
 import gzip
 import hashlib
 import json
@@ -6,7 +7,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
-import tempfile
+import uuid
 
 import torch
 
@@ -48,8 +49,13 @@ def verify(path):
 if target.exists():
     verify(target)
     sys.exit(0)
-with tempfile.TemporaryDirectory(dir=folder) as staging:
-    build = Path(staging) / "model"
+with ExitStack() as cleanup:
+    # On Windows, inherit the workspace ACL so published checkpoints remain readable.
+    staging = folder / (".train-" + uuid.uuid4().hex)
+    staging.mkdir()
+    assert staging.resolve().parent == folder.resolve()
+    cleanup.callback(shutil.rmtree, staging)
+    build = staging / "model"
     options = {"--topologies": original.parent / "topologies.json", "--output": build, "--resume": parent,
                "--split-manifest": folder / "split.json", "--seed": plan["trainingSeed"] + round_number - 1,
                "--epochs": cfg["epochs"], "--samples-per-epoch": cfg["samples"], "--batch-size": cfg["batch"],
