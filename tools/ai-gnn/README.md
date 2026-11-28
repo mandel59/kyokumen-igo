@@ -256,9 +256,9 @@ completed-q-target.mjs は、同じ根の生NN事前確率・探索Q・子訪問
 
 ## 盤面別モデルの実験
 
-createV3AI は通常のmanifestを読み、任意のmodelRoutesがあれば盤面のkindだけでモデルを選ぶ。たとえばmodelRoutes.planeにmanifest: 'plane/manifest.json'とsha256: '64桁のモデルSHA-256'を指定する。子manifestは同じ配信元・同じディレクトリ配下に限定し、宣言されたモデルハッシュを照合する。単一モデルのmanifestは従来どおり使える。discoverModels:falseは指定モデルを直接使う比較用の指定である。
+createV3AI は通常のmanifestを読み、boardModelRoutesで盤の種類とサイズに一致するモデルを優先し、該当しない盤ではmodelRoutesの種類別設定を使う。現在は球面4に専用の学習済みモデルを使う。[学習と独立対局](../../experiments/ai/v3/2026-11-28-sphere4-expert-iteration/README.md)たとえばmodelRoutes.planeにmanifest: 'plane/manifest.json'とsha256: '64桁のモデルSHA-256'を指定する。子manifestは同じ配信元・同じディレクトリ配下に限定し、宣言されたモデルハッシュを照合する。単一モデルのmanifestは従来どおり使える。discoverModels:falseは指定モデルを直接使う比較用の指定である。
 
-同時に保持するプレイヤーは1つとし、切替前の探索をキャンセルして完了を待ち、破棄してから次を初期化する。保存する重みは2モデル分になるが、1手あたりは従来と同じ120,905パラメータの1モデル・64訪問である。初回の平面手や盤面を変えた直後には読み込みが発生するため、通常時の探索速度と分けて測る。
+同時に保持するプレイヤーは1つとし、切替前の探索をキャンセルして完了を待ち、破棄してから次を初期化する。公開パッケージは3モデルを含む。1手の推論には120,905パラメータの1モデルを使い、標準の探索量は64訪問である。初回の平面手や盤面を変えた直後には読み込みが発生するため、通常時の探索速度と分けて測る。
 
 NodeのcreateNodeInference(directory,{kind:'plane'})も同じ経路とハッシュを使う。経路を持つmanifestでkindを省略するとエラーにする。意図した単体モデルとの比較にはignoreRouting:trueを指定する。単体モデル側は従来どおりkindの指定が不要である。
 
@@ -266,7 +266,7 @@ NodeのcreateNodeInference(directory,{kind:'plane'})も同じ経路とハッシ�
 
 2026年10月29日の[盤面別切替実験](../../experiments/ai/v3/2026-10-29-topology-routing/README.md)は独立432局238勝194敗と全速度条件を通過し、ローカルv3へ反映した。平面はNewData、球・トーラスはCompletedQを使う。保存容量は2モデル分、1手の推論規模は従来のままである。
 
-学習・再解析・対局CLIではnode-topology-inference.mjsのcreateTopologyNodeInferenceを使い、各盤面の評価前にsetKind(kind)を呼ぶ。manifestは現在の子モデル、bundleManifestは固定した構成全体を示す。実際に使った子モデルSHAを棋譜や教師の由来に記録する。これは逐次処理用で、推論中の切替・破棄を拒否する。
+学習・再解析・対局CLIではnode-topology-inference.mjsのcreateTopologyNodeInferenceを使い、各盤面の評価前にsetKind(kind,size)を呼ぶ。manifestは現在の子モデル、bundleManifestは固定した構成全体を示す。実際に使った子モデルSHAを棋譜や教師の由来に記録する。これは逐次処理用で、推論中の切替・破棄を拒否する。
 
 ## 平面モデルの継続学習と対局評価
 

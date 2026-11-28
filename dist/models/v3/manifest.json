@@ -34,8 +34,8 @@
       "sha256": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff"
     }
   },
-  "routingVersion": 1,
-  "packageParameters": 241810,
+  "routingVersion": 2,
+  "packageParameters": 362715,
   "sourceComponents": {
     "plane": {
       "archive": "experiments/ai/v3/2026-10-28-fresh-data-study",
@@ -48,6 +48,12 @@
       "prefix": "data/workspace/CompletedQ-r0-model/",
       "sha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
       "weightsSha256": "87cdaaed3a3af7d0b4816d8c34eb03d8cc090e252b93b7bdbe2586fbfee5135f"
+    },
+    "sphere4": {
+      "archive": "experiments/ai/v3/2026-11-28-sphere4-expert-iteration",
+      "prefix": "data/results/r2/joint/",
+      "sha256": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
+      "weightsSha256": "66058c1b0f1850e48c54e7a641517e17c3f9e8bb6bb61cea1c6ab393e01b0aed"
     }
   },
   "acceptance": {
@@ -86,5 +92,11 @@
     "compactSha256": "98bdb6e19595a8cd62afebe94cd6a1911b2faa5682b0357ce52e207ed3d2a27f",
     "sha256": "fcaace6a7b867efd4d89f53be62846b2279eb724e890db19a2268ba9ac9df292",
     "kind": "torus"
+  },
+  "boardModelRoutes": {
+    "sphere4": {
+      "manifest": "sphere4/manifest.json",
+      "sha256": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b"
+    }
   }
 }

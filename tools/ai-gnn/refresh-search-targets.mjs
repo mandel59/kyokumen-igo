@@ -23,7 +23,7 @@ const report={schemaVersion:1,input,inputSha256:createHash('sha256').update(read
 async function family(rows){
  if(!rows.length)return;
  const first=rows[0],n=first.x.length/32,game=new Game(createTopology(first.kind,first.size),Math.round(-first.global[0]*n*2)/2),selected=new Set(),phases=new Map();
- await inference.setKind(first.kind);
+ await inference.setKind(first.kind,first.size);
  for(let i=0;i<rows.length;i++){
   const r=rows[i];assert.equal(r.ply,i);assert.equal(r.source,'selfplay');
   if(r.decisionReason==='certified-loss'){report.excludedCertified++;continue;}

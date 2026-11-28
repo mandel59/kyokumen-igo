@@ -6,13 +6,13 @@ import {resolve,join,dirname} from 'node:path';
 import {pathToFileURL,fileURLToPath} from 'node:url';
 import {v3ModelRoute} from '../../dist/ai-v3-routing.js';
 import {validateManifest} from '../../dist/ai-v3-inference.js';
-export async function createNodeInference(directory,{kind,ignoreRouting=false,threads=4}={}){
+export async function createNodeInference(directory,{kind,size,ignoreRouting=false,threads=4}={}){
  if(!Number.isInteger(threads)||threads<1)throw Error('Expected a positive ONNX thread count');
  directory=resolve(directory);const manifest=JSON.parse(readFileSync(join(directory,'manifest.json'),'utf8'));
  validateManifest(manifest);
- if(manifest.modelRoutes&&!ignoreRouting){
+ if((manifest.modelRoutes||manifest.boardModelRoutes)&&!ignoreRouting){
   if(!kind)throw new Error('Routed model requires an explicit board kind');
-  const route=v3ModelRoute(pathToFileURL(join(directory,'manifest.json')),manifest,kind);
+  const route=v3ModelRoute(pathToFileURL(join(directory,'manifest.json')),manifest,kind,size);
   const inference=await createNodeInference(dirname(fileURLToPath(route.manifestURL)),{ignoreRouting:true,threads});
   if(inference.manifest.sha256!==route.expectedModelSha256){await inference.dispose();throw new Error('Routed child checksum mismatch');}
   return inference;

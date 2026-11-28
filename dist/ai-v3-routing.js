@@ -1,9 +1,13 @@
-// One active v3 player, selected only by the board topology.
-export function v3ModelRoute(manifestURL,manifest,kind){
+import {AI_BOARDS} from './ai-position.js';
+
+// An exact board override takes precedence over its topology route.
+export function v3ModelRoute(manifestURL,manifest,kind,size){
  if(!['plane','sphere','torus'].includes(kind))throw new Error('Invalid v3 board kind');
  const base=new URL(manifestURL),routes=manifest.modelRoutes??{};
  if(typeof routes!=='object'||Array.isArray(routes)||Object.keys(routes).some(k=>!['plane','sphere','torus'].includes(k)))throw new Error('Invalid v3 model routes');
- const route=routes[kind];
+ const boards=manifest.boardModelRoutes??{};
+ if(typeof boards!=='object'||Array.isArray(boards)||Object.keys(boards).some(key=>!AI_BOARDS.some(([k,n])=>k+n===key)))throw new Error('Invalid v3 board routes');
+ const route=boards[kind+size]??routes[kind];
  if(!route)return{manifestURL:base,manifest,expectedModelSha256:manifest.sha256};
  if(!route||typeof route.manifest!=='string'||!/^[a-zA-Z0-9._/-]+\.json$/.test(route.manifest)||!/^[a-f0-9]{64}$/.test(route.sha256))throw new Error('Invalid v3 child manifest');
  const url=new URL(route.manifest,base),directory=new URL('.',base);
@@ -23,9 +27,9 @@ export async function createV3ModelRouter(options,createPlayer){
   })();
   return state.retirement;
  }
- function select(kind,speculative=false){
+ function select(kind,size,speculative=false){
   if(disposed)throw cancelled();
-  const route=v3ModelRoute(manifestURL,manifest,kind),key=route.manifestURL.href;
+  const route=v3ModelRoute(manifestURL,manifest,kind,size),key=route.manifestURL.href;
   if(active?.key===key)return active;
   const previous=active,state={key,route,speculative,player:null,inflight:null,retirement:null,promise:null};
   active=state;
@@ -37,12 +41,12 @@ export async function createV3ModelRouter(options,createPlayer){
   })();
   state.promise.catch(()=>{});return state;
  }
- const initial=select(options.initialKind??'torus');await initial.promise;
+ const initial=select(options.initialKind??'torus',options.initialSize);await initial.promise;
  return{
   get backend(){return active?.player?.backend??'v3-loading';},
   async prepareBoard(kind,size){
    if(disposed||active?.inflight)return;
-   const request=++generation,state=select(kind,true);
+   const request=++generation,state=select(kind,size,true);
    try{
     const player=await state.promise;
     if(!disposed&&request===generation&&active===state)player.prepareBoard?.(kind,size);
@@ -54,7 +58,7 @@ export async function createV3ModelRouter(options,createPlayer){
   async chooseMove(position,budget={}){
    if(disposed)throw cancelled();
    const request=++generation;active?.player?.cancel();
-   let state=select(position.kind);
+   let state=select(position.kind,position.size);
    const previous=state.inflight;
    const task=(async()=>{
     await previous?.catch(()=>{});
@@ -62,7 +66,7 @@ export async function createV3ModelRouter(options,createPlayer){
      if(disposed||request!==generation||active!==state)throw cancelled();
      if(!state.speculative)throw error;
      // A turn that arrived during a failed hint gets one mandatory load attempt.
-     active=null;state=select(position.kind);state.inflight=task;
+     active=null;state=select(position.kind,position.size);state.inflight=task;
      return state.promise;
     });
     if(disposed||request!==generation||active!==state)throw cancelled();

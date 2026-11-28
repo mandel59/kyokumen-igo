@@ -39,11 +39,11 @@ async function player(model,tactics,side){
    if(!teacher){inference.backend='onnx-cpu';inference.batchSize=8;}return inference;
   }});
   const config={model:inference.manifest.sha256,bundleModel:inference.bundleManifest?.sha256??inference.manifest.sha256,modelRoutes:inference.bundleManifest?.modelRoutes??null,format:teacher?'offline-teacher-v1':'v3-onnx',backend:ai.backend,tactics,fpu,visits,wasmSha256:createHash('sha256').update(loaded).digest('hex')};
-  return {name:config.model+':offline:fpu='+fpu,config,async setKind(kind){await inference.setKind?.(kind);config.model=inference.manifest.sha256;},choose:(position,seed)=>ai.chooseMove(position,{seed,maxSimulations:visits,diagnostics:arg('--diagnostics','false')==='true'}),dispose:()=>ai.dispose()};
+  return {name:config.model+':offline:fpu='+fpu,config,async setKind(kind,size){await inference.setKind?.(kind,size);config.model=inference.manifest.sha256;},choose:(position,seed)=>ai.chooseMove(position,{seed,maxSimulations:visits,diagnostics:arg('--diagnostics','false')==='true'}),dispose:()=>ai.dispose()};
  }
  const search=await createV3Search({load:async()=>loaded}),inference=await createNodeInference(model,{threads});
  const config={model:inference.manifest.sha256,bundleModel:inference.bundleManifest.sha256,modelRoutes:inference.bundleManifest.modelRoutes??null,tactics,fpu,visits,wasmSha256:createHash('sha256').update(loaded).digest('hex')};
- return {name:inference.manifest.sha256+':tactics='+tactics+':fpu='+fpu,config,async setKind(kind){await inference.setKind(kind);config.model=inference.manifest.sha256;},async choose(position,seed,adjacency){
+ return {name:inference.manifest.sha256+':tactics='+tactics+':fpu='+fpu,config,async setKind(kind,size){await inference.setKind(kind,size);config.model=inference.manifest.sha256;},async choose(position,seed,adjacency){
   search.start(position,{seed,tactics:tactics!=='none',fpu});let root,stalled=0;
   while(search.result().simulations<visits){
    const leaves=search.collect();if(!root&&leaves.count)root=leaves;
@@ -63,7 +63,7 @@ const output=arg('--output','tools/ai-gnn/target/match.json');
 try{
  for(const [kind,size]of AI_BOARDS){
   if(arg('--board','all')!=='all'&&arg('--board','all')!==kind+size)continue;
-  await a.setKind?.(kind);await b.setKind?.(kind);
+  await a.setKind?.(kind,size);await b.setKind?.(kind,size);
   const topology=createTopology(kind,size),adjacency=adjacencyFor(topology),board={kind,size,aModel:a.config.model??a.name,bModel:b.config.model??b.name,games:[],pairScores:[]};report.boards.push(board);
   for(let pair=0;pair<pairs;pair++){
    const opening=new Game(topology,6.5),moves=[];

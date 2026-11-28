@@ -1,0 +1,60 @@
+{
+  "architecture": "v3",
+  "featureVersion": 1,
+  "points": 160,
+  "channels": 32,
+  "globals": 8,
+  "hidden": 64,
+  "blocks": 6,
+  "parameters": 120905,
+  "model": "model.onnx",
+  "sha256": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
+  "status": "experimental",
+  "trainPositions": 2080,
+  "webgpu": {
+    "formatVersion": 1,
+    "model": "weights.f32",
+    "sha256": "66058c1b0f1850e48c54e7a641517e17c3f9e8bb6bb61cea1c6ab393e01b0aed",
+    "sourceSha256": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b"
+  },
+  "compact": {
+    "model": "compact.onnx",
+    "sourceSha256": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
+    "sha256": "897fa147c84d30deea74a34dec2bb863a214020efc51302a6da9acbda72a0a3b"
+  },
+  "search": {
+    "fpu": 1
+  },
+  "teacherProvenance": {
+    "name": "kata1-b10c128-s1141046784-d204142634.txt.gz",
+    "url": "https://media.katagotraining.org/uploaded/networks/models/kata1/kata1-b10c128-s1141046784-d204142634.txt.gz",
+    "sha256": "3d8a24697ba25fe4da39af4c2b6bd405907b0ad8295322f5a550fa2d8fe4a2f4",
+    "license": "https://katagotraining.org/network_license/"
+  },
+  "accepted": true,
+  "acceptedBoards": [
+    "sphere4"
+  ],
+  "acceptance": {
+    "study": "2026-11-28-sphere4-expert-iteration",
+    "board": "sphere4",
+    "byVisits": {
+      "8": {
+        "games": 512,
+        "wins": 300,
+        "paired95": [
+          0.544921875,
+          0.626953125
+        ]
+      },
+      "64": {
+        "games": 1536,
+        "wins": 857,
+        "paired95": [
+          0.5338541666666666,
+          0.58203125
+        ]
+      }
+    }
+  }
+}

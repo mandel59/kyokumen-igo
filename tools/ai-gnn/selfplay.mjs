@@ -30,7 +30,7 @@ let written=0,capped=0,completedGames=0;const boardReports=[];
 try{
  for(const [kind,size] of AI_BOARDS){
   if(value('--board','all')!=='all'&&value('--board','all')!==kind+size)continue;
-  await inference.setKind?.(kind);
+  await inference.setKind?.(kind,size);
   const topology=createTopology(kind,size),adjacency=adjacencyFor(topology);
   const boardReport={kind,size,model:inference.manifest.sha256,attempted:games,completed:0,capped:0};boardReports.push(boardReport);
   for(let k=0;k<games;k++){

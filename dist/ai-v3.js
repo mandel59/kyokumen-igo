@@ -13,7 +13,7 @@ export async function createV3AI(options={}){
   let manifest=options.manifest;
   if(!manifest){const response=await fetch(manifestURL,{cache:'no-cache'});if(!response.ok)throw new Error('v3 model manifest HTTP '+response.status);manifest=await response.json();}
   options={...options,manifestURL,manifest,discoverModels:false};
-  if(manifest.modelRoutes){
+  if(manifest.modelRoutes||manifest.boardModelRoutes){
    const {createV3ModelRouter}=await import('./ai-v3-routing.js');
    return createV3ModelRouter(options,createV3AI);
   }

@@ -106,3 +106,22 @@ test('failed model load can be disposed without leaking a previous player',async
  const f=factory({failPlane:true}),r=await createV3ModelRouter(options,f.create);
  await assert.rejects(r.chooseMove({kind:'plane'}),/load failed/);await r.dispose();assert.equal(f.state.live,0);
 });
+
+test('initial board, hints and moves select the exact board before the topology fallback',async()=>{
+ const special={manifest:'sphere4/manifest.json',sha256:'c'.repeat(64)};
+ const config={...manifest,modelRoutes:{...manifest.modelRoutes,sphere:manifest.modelRoutes.plane},boardModelRoutes:{sphere4:special}};
+ const loaded=[],prepared=[];
+ const r=await createV3ModelRouter({...options,manifest:config,initialKind:'sphere',initialSize:4},async opts=>{
+  loaded.push(opts.expectedModelSha256);
+  return {async chooseMove(){return {};},prepareBoard:(k,n)=>prepared.push([k,n]),cancel(){},async dispose(){}};
+ });
+ try{
+  assert.deepEqual(loaded,[special.sha256]);
+  assert.equal((await r.chooseMove({kind:'sphere',size:4})).modelSha256,special.sha256);
+  await r.prepareBoard('sphere',5);
+  assert.deepEqual(prepared,[['sphere',5]]);
+  assert.equal((await r.chooseMove({kind:'sphere',size:5})).modelSha256,manifest.modelRoutes.plane.sha256);
+  assert.equal((await r.chooseMove({kind:'sphere',size:4})).modelSha256,special.sha256);
+  assert.deepEqual(loaded,[special.sha256,manifest.modelRoutes.plane.sha256,special.sha256]);
+ }finally{await r.dispose();}
+});

@@ -19,7 +19,7 @@ for(const [key,target] of Object.entries(golden.outputs)){
 await ai.dispose();
 const search=await createV3Search({load:async()=>readFileSync(new URL('../../dist/ai-v3.wasm',import.meta.url))});
 for(const [kind,size] of AI_BOARDS){
- const boardAI=await createNodeInference(directory,{kind});
+ const boardAI=await createNodeInference(directory,{kind,size});
  const game=new Game(createTopology(kind,size)),a=adjacencyFor(game.topology);
  for(let turn=0;turn<3&&!game.ended;turn++){
   search.start(aiPosition(game),{seed:turn});

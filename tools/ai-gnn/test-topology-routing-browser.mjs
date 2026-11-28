@@ -150,7 +150,7 @@ try{
     const chosen=await player.chooseMove(position,{seed:3});
     if(chosen.simulations!==V3_DEFAULT_SIMULATIONS)throw new Error('Default visit budget changed on '+backend+' '+kind+size+': '+chosen.simulations);
     if(ai.manifest.modelRoutes){
-     const route=ai.manifest.modelRoutes[kind],url=route?new URL(route.manifest,base+'/dist/models/v3/manifest.json').href:base+'/dist/models/v3/manifest.json';
+     const route=ai.manifest.boardModelRoutes?.[kind+size]??ai.manifest.modelRoutes[kind],url=route?new URL(route.manifest,base+'/dist/models/v3/manifest.json').href:base+'/dist/models/v3/manifest.json';
      const direct=await createV3AI({manifestURL:url,discoverModels:false,backend});
      try{
       const expected=await direct.chooseMove(position,{seed:3,maxSimulations:64});
@@ -206,7 +206,7 @@ try{
   const worker=new Worker(base+'/dist/ai-worker.js?ai=v3',{type:'module'});
   let production;const productionTurns=[];
   try{
-   for(const [index,[kind,size]]of [['plane',7],['plane',9],['plane',11],['torus',7]].entries()){
+   for(const [index,[kind,size]]of [['plane',7],['plane',9],['plane',11],['sphere',4],['sphere',5],['torus',7]].entries()){
     const id=index+1;
     production=await new Promise((resolve,reject)=>{worker.onmessage=e=>{if(e.data.id===id)resolve(e.data);};worker.onerror=e=>reject(new Error(e.message));
      worker.postMessage({id,position:{kind,size,komi:6.5,moves:new Int32Array()}});});
@@ -236,7 +236,7 @@ try{
   assert.equal(turn.error,undefined);assert.equal(turn.simulations,64);
  }
  const packageManifest=JSON.parse(readFileSync(resolve(modelDirectory,'manifest.json')));
- for(const turn of result.productionTurns)assert.equal(turn.modelSha256,packageManifest.modelRoutes[turn.kind]?.sha256??packageManifest.sha256);
+ for(const turn of result.productionTurns)assert.equal(turn.modelSha256,packageManifest.boardModelRoutes?.[turn.kind+turn.size]?.sha256??packageManifest.modelRoutes[turn.kind]?.sha256??packageManifest.sha256);
  assert.equal(result.cancelledWorkerResult.error,undefined);assert.equal(result.cancelledWorkerResult.backend,'v3-webgpu');assert.equal(result.cancelledWorkerResult.simulations,64);assert.equal(result.cancelledWorkerResult.modelSha256,packageManifest.modelRoutes.plane.sha256);
  for(const backend of ['cpu','gpu'])assert.equal(result[backend].routingParity.length,9);
  result.environment={node:process.version,browser:browser.version(),platform:process.platform,arch:process.arch,cpu:cpus()[0].model,

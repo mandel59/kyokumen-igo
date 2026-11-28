@@ -13,7 +13,7 @@ const knownBoard=key=>AI_BOARDS.find(([kind,size])=>kind+size===key);
 let hintedBoard=knownBoard(v3Options?.get('board'));
 let v3=null,v3Failed=false,v3Generation=0;
 const v3Ready=v3Options?.get('ai')==='v3'
-  ?import('./ai-v3.js').then(({createV3AI})=>createV3AI({discoverModels:true,initialKind:hintedBoard?.[0],backend:v3Options.get('backend')==='wasm'?'wasm':'auto',probeReadback:v3Options.get('backend')!=='webgpu'}))
+  ?import('./ai-v3.js').then(({createV3AI})=>createV3AI({discoverModels:true,initialKind:hintedBoard?.[0],initialSize:hintedBoard?.[1],backend:v3Options.get('backend')==='wasm'?'wasm':'auto',probeReadback:v3Options.get('backend')!=='webgpu'}))
     .then(ai=>{v3=ai;if(hintedBoard)void ai.prepareBoard?.(...hintedBoard);}).catch(error=>{v3Failed=true;console.warn('v3 initialization failed:',error.message);})
   :null;
 // Report the backend once loading settles, so the page can show which AI this device runs.
