@@ -1,5 +1,5 @@
 import {compactBoardInputs,expandBoardOutput,hasCompactModel} from './ai-v3-compact.js';
-import {createSphere5Runner} from './ai-v3-sphere5.js';
+import {createFixedBoardRunner} from './ai-v3-fixed-board.js';
 export function adjacencyFor(topology){
  const a=new Float32Array(160*160);
  if(topology.neighbors.length>160)throw new Error('v3 board too large');
@@ -158,7 +158,7 @@ export async function createV3Inference({
   else throw error;
   session=await open(selected);
  }
- const sphere5=compact?createSphere5Runner(manifest,async (descriptor,signal)=>
+ const fixedBoard=compact?createFixedBoardRunner(manifest,async (descriptor,signal)=>
   ort.InferenceSession.create(await modelBytes(descriptor,signal),{executionProviders:['wasm']})):null;
  let disposal,finishEvaluation;
  return {
@@ -181,7 +181,7 @@ export async function createV3Inference({
    const keys=auxiliary?['policy','wdl','score','ownership']:['policy','wdl'];
    try{
     feeds=gpu?gpuFeeds(adjacency):cpuFeeds();
-    if(compact&&sphere5)outputs=await sphere5.run(feeds,keys);
+    if(compact&&fixedBoard)outputs=await fixedBoard.run(feeds,keys);
     outputs??=await session.run(feeds,keys);
    }
    catch(error){
@@ -210,7 +210,7 @@ export async function createV3Inference({
     disposed=true;
     disposal=(async()=>{
      if(evaluating)await new Promise(resolve=>{finishEvaluation=resolve;});
-     releaseGPU();try{await sphere5?.dispose();}finally{await session.release();}
+     releaseGPU();try{await fixedBoard?.dispose();}finally{await session.release();}
     })();
    }
    return disposal;

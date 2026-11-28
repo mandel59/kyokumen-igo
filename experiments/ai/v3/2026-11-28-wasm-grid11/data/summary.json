@@ -1,0 +1,328 @@
+{
+  "sources": [
+    {
+      "file": "edge-torus-screen.json",
+      "engine": "edge",
+      "kind": "torus",
+      "fixture": "screen",
+      "browser": "158.0.4370.45",
+      "plies": [
+        0,
+        63,
+        95
+      ],
+      "stats": {
+        "dense": {
+          "medianMs": 128.95000004768372,
+          "p95Ms": 146.90000009536743,
+          "mismatches": 0,
+          "maxPolicyError": 0
+        },
+        "tiles": {
+          "medianMs": 109.90000003576279,
+          "p95Ms": 132.20000004768372,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.8522683210168551,
+          "p95Ratio": 0.8999319262209634,
+          "pass": true
+        },
+        "gather": {
+          "medianMs": 108.25,
+          "p95Ms": 127.10000002384186,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.8394726635127633,
+          "p95Ratio": 0.865214431186716,
+          "pass": true
+        }
+      }
+    },
+    {
+      "file": "edge-torus-holdout.json",
+      "engine": "edge",
+      "kind": "torus",
+      "fixture": "holdout",
+      "browser": "158.0.4370.45",
+      "plies": [
+        12,
+        60,
+        90
+      ],
+      "stats": {
+        "dense": {
+          "medianMs": 116.44999992847443,
+          "p95Ms": 148.5,
+          "mismatches": 0,
+          "maxPolicyError": 0
+        },
+        "tiles": {
+          "medianMs": 92.65000003576279,
+          "p95Ms": 127.89999997615814,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.7956204387519965,
+          "p95Ratio": 0.8612794611189101,
+          "pass": true
+        },
+        "gather": {
+          "medianMs": 85.39999997615814,
+          "p95Ms": 122.80000007152557,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.7333619581675592,
+          "p95Ratio": 0.8269360274176807,
+          "pass": true
+        }
+      }
+    },
+    {
+      "file": "firefox-torus-screen.json",
+      "engine": "firefox",
+      "kind": "torus",
+      "fixture": "screen",
+      "browser": "161.0",
+      "plies": [
+        0,
+        63,
+        95
+      ],
+      "stats": {
+        "dense": {
+          "medianMs": 121,
+          "p95Ms": 141,
+          "mismatches": 0,
+          "maxPolicyError": 0
+        },
+        "tiles": {
+          "medianMs": 108,
+          "p95Ms": 117,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.8925619834710744,
+          "p95Ratio": 0.8297872340425532,
+          "pass": true
+        },
+        "gather": {
+          "medianMs": 107,
+          "p95Ms": 114,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.8842975206611571,
+          "p95Ratio": 0.8085106382978723,
+          "pass": true
+        }
+      }
+    },
+    {
+      "file": "firefox-torus-holdout.json",
+      "engine": "firefox",
+      "kind": "torus",
+      "fixture": "holdout",
+      "browser": "161.0",
+      "plies": [
+        12,
+        60,
+        90
+      ],
+      "stats": {
+        "dense": {
+          "medianMs": 130,
+          "p95Ms": 142,
+          "mismatches": 0,
+          "maxPolicyError": 0
+        },
+        "tiles": {
+          "medianMs": 114,
+          "p95Ms": 134,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.8769230769230769,
+          "p95Ratio": 0.9436619718309859,
+          "pass": true
+        },
+        "gather": {
+          "medianMs": 114.5,
+          "p95Ms": 129,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.8807692307692307,
+          "p95Ratio": 0.9084507042253521,
+          "pass": true
+        }
+      }
+    },
+    {
+      "file": "edge-plane-screen.json",
+      "engine": "edge",
+      "kind": "plane",
+      "fixture": "screen",
+      "browser": "158.0.4370.45",
+      "plies": [
+        0,
+        64,
+        96
+      ],
+      "stats": {
+        "dense": {
+          "medianMs": 118.35000002384186,
+          "p95Ms": 142.5,
+          "mismatches": 0,
+          "maxPolicyError": 0
+        },
+        "tiles": {
+          "medianMs": 89.60000002384186,
+          "p95Ms": 122.5,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.7570764681520216,
+          "p95Ratio": 0.8596491228070176,
+          "pass": true
+        },
+        "gather": {
+          "medianMs": 107.85000002384186,
+          "p95Ms": 128.10000002384186,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.9112801014120426,
+          "p95Ratio": 0.8989473685883639,
+          "pass": false
+        }
+      }
+    },
+    {
+      "file": "edge-plane-holdout.json",
+      "engine": "edge",
+      "kind": "plane",
+      "fixture": "holdout",
+      "browser": "158.0.4370.45",
+      "plies": [
+        12,
+        63,
+        94
+      ],
+      "stats": {
+        "dense": {
+          "medianMs": 121.75000005960464,
+          "p95Ms": 133.10000002384186,
+          "mismatches": 0,
+          "maxPolicyError": 0
+        },
+        "tiles": {
+          "medianMs": 104.90000003576279,
+          "p95Ms": 115.09999990463257,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.861601642582401,
+          "p95Ratio": 0.8647633349663035,
+          "pass": true
+        },
+        "gather": {
+          "medianMs": 110.80000001192093,
+          "p95Ms": 119.70000004768372,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.9100616012950885,
+          "p95Ratio": 0.8993238168763499,
+          "pass": false
+        }
+      }
+    },
+    {
+      "file": "firefox-plane-screen.json",
+      "engine": "firefox",
+      "kind": "plane",
+      "fixture": "screen",
+      "browser": "161.0",
+      "plies": [
+        0,
+        64,
+        96
+      ],
+      "stats": {
+        "dense": {
+          "medianMs": 125.5,
+          "p95Ms": 145,
+          "mismatches": 0,
+          "maxPolicyError": 0
+        },
+        "tiles": {
+          "medianMs": 110,
+          "p95Ms": 129,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.8764940239043825,
+          "p95Ratio": 0.8896551724137931,
+          "pass": true
+        },
+        "gather": {
+          "medianMs": 117,
+          "p95Ms": 130,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.9322709163346613,
+          "p95Ratio": 0.896551724137931,
+          "pass": false
+        }
+      }
+    },
+    {
+      "file": "firefox-plane-holdout.json",
+      "engine": "firefox",
+      "kind": "plane",
+      "fixture": "holdout",
+      "browser": "161.0",
+      "plies": [
+        12,
+        63,
+        94
+      ],
+      "stats": {
+        "dense": {
+          "medianMs": 128,
+          "p95Ms": 140,
+          "mismatches": 0,
+          "maxPolicyError": 0
+        },
+        "tiles": {
+          "medianMs": 112.5,
+          "p95Ms": 131,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.87890625,
+          "p95Ratio": 0.9357142857142857,
+          "pass": true
+        },
+        "gather": {
+          "medianMs": 115,
+          "p95Ms": 131,
+          "mismatches": 0,
+          "maxPolicyError": 0,
+          "rawError": 0,
+          "medianRatio": 0.8984375,
+          "p95Ratio": 0.9357142857142857,
+          "pass": true
+        }
+      }
+    }
+  ],
+  "selected": {
+    "torus": "gather",
+    "plane": "tiles"
+  }
+}

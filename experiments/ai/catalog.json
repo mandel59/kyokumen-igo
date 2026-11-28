@@ -258,6 +258,12 @@
       "architecture": "v3",
       "title": "球面5のWASM推論を152点専用にする",
       "path": "v3/2026-11-28-wasm-sphere5/"
+    },
+    {
+      "id": "v3/2026-11-28-wasm-grid11",
+      "architecture": "v3",
+      "title": "トーラス11と平面11のWASM推論",
+      "path": "v3/2026-11-28-wasm-grid11/"
     }
   ]
 }

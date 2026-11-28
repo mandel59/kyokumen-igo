@@ -71,5 +71,11 @@
     "model": "sphere5.onnx",
     "sourceSha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
     "sha256": "d8567048948f77f16b31bfb4f64e9481fbc9e110472700179086fc9efdf55839"
+  },
+  "grid11": {
+    "kind": "torus",
+    "model": "torus11.onnx",
+    "sourceSha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+    "sha256": "10184881faa44feaf9f59b15fcb9e9f18b535abd79aad684dd56a3ec48eb33a0"
   }
 }

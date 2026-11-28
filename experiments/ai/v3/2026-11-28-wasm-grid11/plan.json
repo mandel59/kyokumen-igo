@@ -1,0 +1,25 @@
+{
+  "base": "b8693364b65f72e0ae749dd5feafb63ddbdfa8b9",
+  "boards": [
+    "torus11",
+    "plane11"
+  ],
+  "variants": [
+    "dense",
+    "tiles",
+    "gather"
+  ],
+  "fixtures": [
+    {
+      "game": 0,
+      "opening": 0
+    },
+    {
+      "game": 2,
+      "opening": 12
+    }
+  ],
+  "timing": "For each fixture, opening, half and three quarters ply; seed 17, 64 visits, warm all three, then rotate all six orders with each order run twice. Screen and independent fixture on installed Edge and Firefox, one browser at a time.",
+  "adoption": "Per board and candidate: raw policy/WDL/score/ownership errors <=2e-4 for batch 1/4/8 and all moves agree. Median <=90%, P95 <=103% of dense separately in both fixtures on both browsers. If both pass select the lower geometric mean of four median ratios.",
+  "implementation": "tiles uses contiguous 11-row strips of an active graph, gather uses four sorted neighbour slots, a degree-aware weighted sum and the same active-point trunk. Plane uses the deployed plane weights; torus uses the curved-board weights."
+}

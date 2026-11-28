@@ -47,5 +47,11 @@
     "model": "compact.onnx",
     "sourceSha256": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
     "sha256": "5af9762344db7ead6c0cbae1b9589d32315261f3a8f5cadf56efbe0abf6754ac"
+  },
+  "grid11": {
+    "kind": "plane",
+    "model": "plane11.onnx",
+    "sourceSha256": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+    "sha256": "90c6cb4578c5da3961251b83509a71f32d6a08050b009b9927b59f0c61530eaa"
   }
 }

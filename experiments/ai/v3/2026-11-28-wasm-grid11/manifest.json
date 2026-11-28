@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-11-28-wasm-grid11",
+  "architecture": "v3",
+  "title": "トーラス11と平面11のWASM推論",
+  "source": {
+    "baseCommit": "b8693364b65f72e0ae749dd5feafb63ddbdfa8b9"
+  },
+  "variants": [
+    "dense",
+    "tiles",
+    "gather"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "3df6e6a484858bb4ff5aa4edeb246ee04c63186ecc51700c223bbdbe66ce700b"
+  },
+  "result": {
+    "path": "data/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/bench.mjs",
+      "sha256": "788feb9254f4c4197b87c8101f7b7fb4bd5f18ce5d81996366ee8ff5e7df47c8"
+    },
+    {
+      "path": "data/build.py",
+      "sha256": "eddbbae03429c0e1b1c5fd7734b7d9573e06dea075123883df0d99a9491df4c6"
+    },
+    {
+      "path": "data/edge-plane-holdout.json",
+      "sha256": "c46811f61d7fd55102323c19c9efbbaf3fb204c3d51dd5549fdf5c0c164efdfb"
+    },
+    {
+      "path": "data/edge-plane-integration.json",
+      "sha256": "2ca91ae03eb0b7d8d44ab9d57a1662f6ebb735d71b7bd393aba211eeab168036"
+    },
+    {
+      "path": "data/edge-plane-screen.json",
+      "sha256": "319ae5891715f690e28eae8620c7aa029691a5db0a931005078f766da03406be"
+    },
+    {
+      "path": "data/edge-torus-holdout.json",
+      "sha256": "df399a15c07859d7c89e4e37b505f0be8175221ccd5a5966120cb77f688f8a19"
+    },
+    {
+      "path": "data/edge-torus-integration.json",
+      "sha256": "a23e0693ea961cb8da32fbdeb9d2e16d420b7b795063f7071cc74a378d89b6a2"
+    },
+    {
+      "path": "data/edge-torus-screen.json",
+      "sha256": "4c692463d760086bdcae3cd1a9276607b6bac097b905864ad757cedf7395a54e"
+    },
+    {
+      "path": "data/firefox-plane-holdout.json",
+      "sha256": "c55faa2b1c4e7323ca3cbe0975dfefe86040e5e4507f56f80f6c567ccfca6f28"
+    },
+    {
+      "path": "data/firefox-plane-integration.json",
+      "sha256": "c46f0c86f7b1631723bca741a5a09b33d19cf5c526492d0d021dd67cb1ee0216"
+    },
+    {
+      "path": "data/firefox-plane-screen.json",
+      "sha256": "7642139dcc46131386f07cedae9cd1d1f7b1ba8f131be72ab51cf44ac4a9306b"
+    },
+    {
+      "path": "data/firefox-torus-holdout.json",
+      "sha256": "4564c86cd67e834e7ee8d02cd9d955fa559410c38bcc7cd0ed2331278d8de6fa"
+    },
+    {
+      "path": "data/firefox-torus-integration.json",
+      "sha256": "4ea2d1e9b04645a0b25cd0309d56415e104f890d07fa52708b7b58c0bfd22086"
+    },
+    {
+      "path": "data/firefox-torus-screen.json",
+      "sha256": "a5b004165ad03ff85f9664628c1eebd30f8d5faed22a48b6c8fd9a9e50ecc4cb"
+    },
+    {
+      "path": "data/integration.js",
+      "sha256": "c49cedbc151796e8a4fd3749c39385640a0f061505b9462895c7baf2308814f1"
+    },
+    {
+      "path": "data/summarize.mjs",
+      "sha256": "1fea05b7db90af68b9f4e40859b7fa5d7aafac52d548de8c19796d09cf038c92"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "61590e2dae5e4831fd5209539956da1f18c68a46a52c9be216b67d812610c116"
+    },
+    {
+      "path": "data/worker.js",
+      "sha256": "471f688e8b5d45a848c8357eb375278fbde11637f8ff9f9509fef22f7b96e316"
+    }
+  ]
+}
