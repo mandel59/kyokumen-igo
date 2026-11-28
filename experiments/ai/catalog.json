@@ -246,6 +246,12 @@
       "architecture": "v3",
       "title": "時間制限付きの探索配分と確定手の早期終了",
       "path": "v3/2026-11-27-deadline-search/"
+    },
+    {
+      "id": "v3/2026-11-28-wasm-neighbours",
+      "architecture": "v3",
+      "title": "ブラウザWASMでの近傍集約と線形変換の比較",
+      "path": "v3/2026-11-28-wasm-neighbours/"
     }
   ]
 }

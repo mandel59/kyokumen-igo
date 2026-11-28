@@ -1,0 +1,631 @@
+[
+  {
+    "source": "edge.json",
+    "browser": "158.0.4370.45",
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor",
+    "stats": {
+      "dense": {
+        "turns": 81,
+        "medianMs": 98.19999992847443,
+        "p95Ms": 181,
+        "boardMs": {
+          "sphere3": 53.300000071525574,
+          "sphere4": 90.19999992847443,
+          "sphere5": 181,
+          "torus7": 45.5,
+          "torus9": 98.19999992847443,
+          "torus11": 127.70000004768372,
+          "plane7": 52.90000009536743,
+          "plane9": 98.89999997615814,
+          "plane11": 116.5
+        },
+        "moveDisagreements": 0,
+        "positionsWithDifferentMove": [],
+        "maxVisitPolicyError": 0
+      },
+      "sparse": {
+        "turns": 81,
+        "medianMs": 93.79999995231628,
+        "p95Ms": 172.89999997615814,
+        "boardMs": {
+          "sphere3": 51.89999997615814,
+          "sphere4": 92.39999997615814,
+          "sphere5": 172.89999997615814,
+          "torus7": 47,
+          "torus9": 101.39999997615814,
+          "torus11": 117.5,
+          "plane7": 57,
+          "plane9": 91,
+          "plane11": 115.09999990463257
+        },
+        "moveDisagreements": 0,
+        "positionsWithDifferentMove": [],
+        "maxVisitPolicyError": 0,
+        "maxError": {
+          "policy": 0,
+          "wdl": 0,
+          "score": 0,
+          "ownership": 0
+        },
+        "boardRatio": {
+          "sphere3": 0.9737335817356715,
+          "sphere4": 1.024390244450424,
+          "sphere5": 0.9552486186528074,
+          "torus7": 1.032967032967033,
+          "torus9": 1.032586558554119,
+          "torus11": 0.92012529331343,
+          "plane7": 1.0775047239554092,
+          "plane9": 0.9201213349033104,
+          "plane11": 0.9879828317994211
+        },
+        "criteria": {
+          "moves": true,
+          "outputs": true,
+          "median": false,
+          "p95": true,
+          "eachBoard": false
+        },
+        "passes": false
+      },
+      "packed": {
+        "turns": 81,
+        "medianMs": 97.20000004768372,
+        "p95Ms": 184.5,
+        "boardMs": {
+          "sphere3": 50.40000009536743,
+          "sphere4": 97.20000004768372,
+          "sphere5": 184.5,
+          "torus7": 39.89999997615814,
+          "torus9": 102.10000002384186,
+          "torus11": 132.89999997615814,
+          "plane7": 50.39999997615814,
+          "plane9": 90.30000007152557,
+          "plane11": 117.90000009536743
+        },
+        "moveDisagreements": 18,
+        "positionsWithDifferentMove": [
+          "sphere3@0",
+          "sphere4@0",
+          "torus7@0",
+          "torus9@0",
+          "torus11@0",
+          "plane11@0"
+        ],
+        "maxVisitPolicyError": 0.5516722202301025,
+        "maxError": {
+          "policy": 0.0000050067901611328125,
+          "wdl": 0.0000019073486328125,
+          "score": 5.960464477539063e-8,
+          "ownership": 0.0000010728836059570312
+        },
+        "boardRatio": {
+          "sphere3": 0.9455909948918104,
+          "sphere4": 1.0776053228909097,
+          "sphere5": 1.0193370165745856,
+          "torus7": 0.8769230763990801,
+          "torus9": 1.03971486861719,
+          "torus11": 1.0407204379524881,
+          "plane7": 0.952741018625665,
+          "plane9": 0.9130434792041884,
+          "plane11": 1.0120171682005787
+        },
+        "criteria": {
+          "moves": false,
+          "outputs": true,
+          "median": false,
+          "p95": true,
+          "eachBoard": false
+        },
+        "passes": false
+      }
+    },
+    "microMedianMs": {
+      "sphere5-batch1": {
+        "identity": 0.05833332737286886,
+        "adj": 0.5833333333333334,
+        "linear": 0.25833332538604736,
+        "full": 2.125
+      },
+      "sphere5-batch8": {
+        "identity": 0.2166666587193807,
+        "adj": 5.216666668653488,
+        "linear": 2.3000000019868216,
+        "full": 14.125
+      },
+      "torus7-batch1": {
+        "identity": 0.041666666666666664,
+        "adj": 0.14999999602635702,
+        "linear": 0.1750000019868215,
+        "full": 0.8583333293596903
+      },
+      "torus7-batch8": {
+        "identity": 0.09999999403953552,
+        "adj": 0.5833333333333334,
+        "linear": 0.649999996026357,
+        "full": 3.5416666666666665
+      },
+      "plane11-batch1": {
+        "identity": 0.041666666666666664,
+        "adj": 0.375,
+        "linear": 0.22499999403953552,
+        "full": 1.4333333273728688
+      },
+      "plane11-batch8": {
+        "identity": 0.10833332935969035,
+        "adj": 2.875,
+        "linear": 1.866666664679845,
+        "full": 10.141666660706202
+      }
+    }
+  },
+  {
+    "source": "firefox.json",
+    "browser": "150.0.2",
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor",
+    "stats": {
+      "dense": {
+        "turns": 81,
+        "medianMs": 752,
+        "p95Ms": 1582,
+        "boardMs": {
+          "sphere3": 492,
+          "sphere4": 923,
+          "sphere5": 1582,
+          "torus7": 441,
+          "torus9": 752,
+          "torus11": 1183,
+          "plane7": 438,
+          "plane9": 734,
+          "plane11": 1146
+        },
+        "moveDisagreements": 0,
+        "positionsWithDifferentMove": [],
+        "maxVisitPolicyError": 0
+      },
+      "sparse": {
+        "turns": 81,
+        "medianMs": 663,
+        "p95Ms": 1180,
+        "boardMs": {
+          "sphere3": 475,
+          "sphere4": 780,
+          "sphere5": 1180,
+          "torus7": 433,
+          "torus9": 660,
+          "torus11": 953,
+          "plane7": 422,
+          "plane9": 655,
+          "plane11": 947
+        },
+        "moveDisagreements": 0,
+        "positionsWithDifferentMove": [],
+        "maxVisitPolicyError": 0,
+        "maxError": {
+          "policy": 0,
+          "wdl": 0,
+          "score": 0,
+          "ownership": 0
+        },
+        "boardRatio": {
+          "sphere3": 0.9654471544715447,
+          "sphere4": 0.8450704225352113,
+          "sphere5": 0.7458912768647282,
+          "torus7": 0.981859410430839,
+          "torus9": 0.8776595744680851,
+          "torus11": 0.8055790363482671,
+          "plane7": 0.9634703196347032,
+          "plane9": 0.8923705722070845,
+          "plane11": 0.8263525305410122
+        },
+        "criteria": {
+          "moves": true,
+          "outputs": true,
+          "median": true,
+          "p95": true,
+          "eachBoard": true
+        },
+        "passes": true
+      },
+      "packed": {
+        "turns": 81,
+        "medianMs": 747,
+        "p95Ms": 1552,
+        "boardMs": {
+          "sphere3": 491,
+          "sphere4": 912,
+          "sphere5": 1552,
+          "torus7": 435,
+          "torus9": 737,
+          "torus11": 1169,
+          "plane7": 437,
+          "plane9": 725,
+          "plane11": 1149
+        },
+        "moveDisagreements": 18,
+        "positionsWithDifferentMove": [
+          "sphere3@0",
+          "sphere4@0",
+          "torus7@0",
+          "torus9@0",
+          "torus11@0",
+          "plane11@0"
+        ],
+        "maxVisitPolicyError": 0.5516722202301025,
+        "maxError": {
+          "policy": 0.0000050067901611328125,
+          "wdl": 0.0000019073486328125,
+          "score": 5.960464477539063e-8,
+          "ownership": 0.0000010728836059570312
+        },
+        "boardRatio": {
+          "sphere3": 0.9979674796747967,
+          "sphere4": 0.9880823401950163,
+          "sphere5": 0.9810366624525917,
+          "torus7": 0.9863945578231292,
+          "torus9": 0.9800531914893617,
+          "torus11": 0.9881656804733728,
+          "plane7": 0.997716894977169,
+          "plane9": 0.9877384196185286,
+          "plane11": 1.0026178010471205
+        },
+        "criteria": {
+          "moves": false,
+          "outputs": true,
+          "median": false,
+          "p95": true,
+          "eachBoard": true
+        },
+        "passes": false
+      }
+    },
+    "microMedianMs": {
+      "sphere5-batch1": {
+        "identity": 0.16666666666666666,
+        "adj": 9.333333333333334,
+        "linear": 4.333333333333333,
+        "full": 26.333333333333332
+      },
+      "sphere5-batch8": {
+        "identity": 0.25,
+        "adj": 69.83333333333333,
+        "linear": 30.083333333333332,
+        "full": 185.41666666666666
+      },
+      "torus7-batch1": {
+        "identity": 0.16666666666666666,
+        "adj": 1.25,
+        "linear": 1.5833333333333333,
+        "full": 7.75
+      },
+      "torus7-batch8": {
+        "identity": 0.16666666666666666,
+        "adj": 9.25,
+        "linear": 10.166666666666666,
+        "full": 49.666666666666664
+      },
+      "plane11-batch1": {
+        "identity": 0.16666666666666666,
+        "adj": 6.333333333333333,
+        "linear": 3.75,
+        "full": 20.5
+      },
+      "plane11-batch8": {
+        "identity": 0.25,
+        "adj": 44.333333333333336,
+        "linear": 22.75,
+        "full": 134.91666666666666
+      }
+    }
+  },
+  {
+    "source": "firefox-release-screen.json",
+    "browser": "161.0",
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor",
+    "stats": {
+      "dense": {
+        "turns": 81,
+        "medianMs": 90,
+        "p95Ms": 153,
+        "boardMs": {
+          "sphere3": 62,
+          "sphere4": 106,
+          "sphere5": 149,
+          "torus7": 47,
+          "torus9": 80,
+          "torus11": 133,
+          "plane7": 49,
+          "plane9": 80,
+          "plane11": 122
+        },
+        "moveDisagreements": 0,
+        "positionsWithDifferentMove": [],
+        "maxVisitPolicyError": 0
+      },
+      "sparse": {
+        "turns": 81,
+        "medianMs": 98,
+        "p95Ms": 146,
+        "boardMs": {
+          "sphere3": 66,
+          "sphere4": 107,
+          "sphere5": 141,
+          "torus7": 48,
+          "torus9": 85,
+          "torus11": 124,
+          "plane7": 51,
+          "plane9": 80,
+          "plane11": 119
+        },
+        "moveDisagreements": 0,
+        "positionsWithDifferentMove": [],
+        "maxVisitPolicyError": 0,
+        "maxError": {
+          "policy": 0,
+          "wdl": 0,
+          "score": 0,
+          "ownership": 0
+        },
+        "boardRatio": {
+          "sphere3": 1.064516129032258,
+          "sphere4": 1.009433962264151,
+          "sphere5": 0.9463087248322147,
+          "torus7": 1.0212765957446808,
+          "torus9": 1.0625,
+          "torus11": 0.9323308270676691,
+          "plane7": 1.0408163265306123,
+          "plane9": 1,
+          "plane11": 0.9754098360655737
+        },
+        "criteria": {
+          "moves": true,
+          "outputs": true,
+          "median": false,
+          "p95": true,
+          "eachBoard": false
+        },
+        "passes": false
+      },
+      "packed": {
+        "turns": 81,
+        "medianMs": 90,
+        "p95Ms": 154,
+        "boardMs": {
+          "sphere3": 64,
+          "sphere4": 107,
+          "sphere5": 154,
+          "torus7": 46,
+          "torus9": 80,
+          "torus11": 129,
+          "plane7": 48,
+          "plane9": 90,
+          "plane11": 126
+        },
+        "moveDisagreements": 18,
+        "positionsWithDifferentMove": [
+          "sphere3@0",
+          "sphere4@0",
+          "torus7@0",
+          "torus9@0",
+          "torus11@0",
+          "plane11@0"
+        ],
+        "maxVisitPolicyError": 0.5516722202301025,
+        "maxError": {
+          "policy": 0.0000050067901611328125,
+          "wdl": 0.0000019073486328125,
+          "score": 5.960464477539063e-8,
+          "ownership": 0.0000010728836059570312
+        },
+        "boardRatio": {
+          "sphere3": 1.032258064516129,
+          "sphere4": 1.009433962264151,
+          "sphere5": 1.0335570469798658,
+          "torus7": 0.9787234042553191,
+          "torus9": 1,
+          "torus11": 0.9699248120300752,
+          "plane7": 0.9795918367346939,
+          "plane9": 1.125,
+          "plane11": 1.0327868852459017
+        },
+        "criteria": {
+          "moves": false,
+          "outputs": true,
+          "median": false,
+          "p95": true,
+          "eachBoard": false
+        },
+        "passes": false
+      }
+    },
+    "microMedianMs": {
+      "sphere5-batch1": {
+        "identity": 0.08333333333333333,
+        "adj": 0.75,
+        "linear": 0.3333333333333333,
+        "full": 2.5
+      },
+      "sphere5-batch8": {
+        "identity": 0.16666666666666666,
+        "adj": 5.083333333333333,
+        "linear": 2.25,
+        "full": 15.833333333333334
+      },
+      "torus7-batch1": {
+        "identity": 0.08333333333333333,
+        "adj": 0.16666666666666666,
+        "linear": 0.16666666666666666,
+        "full": 0.6666666666666666
+      },
+      "torus7-batch8": {
+        "identity": 0.08333333333333333,
+        "adj": 0.5,
+        "linear": 0.75,
+        "full": 4.166666666666667
+      },
+      "plane11-batch1": {
+        "identity": 0.08333333333333333,
+        "adj": 0.5833333333333334,
+        "linear": 0.4166666666666667,
+        "full": 2.25
+      },
+      "plane11-batch8": {
+        "identity": 0.16666666666666666,
+        "adj": 3.4166666666666665,
+        "linear": 2.1666666666666665,
+        "full": 12
+      }
+    }
+  },
+  {
+    "source": "firefox-release.json",
+    "browser": "161.0",
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor",
+    "stats": {
+      "dense": {
+        "turns": 81,
+        "medianMs": 97,
+        "p95Ms": 176,
+        "boardMs": {
+          "sphere3": 63,
+          "sphere4": 108,
+          "sphere5": 176,
+          "torus7": 52,
+          "torus9": 80,
+          "torus11": 132,
+          "plane7": 48,
+          "plane9": 101,
+          "plane11": 130
+        },
+        "moveDisagreements": 0,
+        "positionsWithDifferentMove": [],
+        "maxVisitPolicyError": 0
+      },
+      "sparse": {
+        "turns": 81,
+        "medianMs": 102,
+        "p95Ms": 150,
+        "boardMs": {
+          "sphere3": 69,
+          "sphere4": 111,
+          "sphere5": 150,
+          "torus7": 57,
+          "torus9": 87,
+          "torus11": 128,
+          "plane7": 56,
+          "plane9": 99,
+          "plane11": 134
+        },
+        "moveDisagreements": 0,
+        "positionsWithDifferentMove": [],
+        "maxVisitPolicyError": 0,
+        "maxError": {
+          "policy": 0,
+          "wdl": 0,
+          "score": 0,
+          "ownership": 0
+        },
+        "boardRatio": {
+          "sphere3": 1.0952380952380953,
+          "sphere4": 1.0277777777777777,
+          "sphere5": 0.8522727272727273,
+          "torus7": 1.0961538461538463,
+          "torus9": 1.0875,
+          "torus11": 0.9696969696969697,
+          "plane7": 1.1666666666666667,
+          "plane9": 0.9801980198019802,
+          "plane11": 1.0307692307692307
+        },
+        "criteria": {
+          "moves": true,
+          "outputs": true,
+          "median": false,
+          "p95": true,
+          "eachBoard": false
+        },
+        "passes": false
+      },
+      "packed": {
+        "turns": 81,
+        "medianMs": 100,
+        "p95Ms": 179,
+        "boardMs": {
+          "sphere3": 64,
+          "sphere4": 105,
+          "sphere5": 173,
+          "torus7": 54,
+          "torus9": 81,
+          "torus11": 131,
+          "plane7": 49,
+          "plane9": 101,
+          "plane11": 132
+        },
+        "moveDisagreements": 0,
+        "positionsWithDifferentMove": [],
+        "maxVisitPolicyError": 9.834766387939453e-7,
+        "maxError": {
+          "policy": 0.000005245208740234375,
+          "wdl": 0.000001430511474609375,
+          "score": 8.195638656616211e-8,
+          "ownership": 0.0000011920928955078125
+        },
+        "boardRatio": {
+          "sphere3": 1.0158730158730158,
+          "sphere4": 0.9722222222222222,
+          "sphere5": 0.9829545454545454,
+          "torus7": 1.0384615384615385,
+          "torus9": 1.0125,
+          "torus11": 0.9924242424242424,
+          "plane7": 1.0208333333333333,
+          "plane9": 1,
+          "plane11": 1.0153846153846153
+        },
+        "criteria": {
+          "moves": true,
+          "outputs": true,
+          "median": false,
+          "p95": true,
+          "eachBoard": true
+        },
+        "passes": false
+      }
+    },
+    "microMedianMs": {
+      "sphere5-batch1": {
+        "identity": 0,
+        "adj": 0.5833333333333334,
+        "linear": 0.3333333333333333,
+        "full": 2.0833333333333335
+      },
+      "sphere5-batch8": {
+        "identity": 0.16666666666666666,
+        "adj": 5.25,
+        "linear": 2.5,
+        "full": 15.416666666666666
+      },
+      "torus7-batch1": {
+        "identity": 0.08333333333333333,
+        "adj": 0.16666666666666666,
+        "linear": 0.16666666666666666,
+        "full": 0.8333333333333334
+      },
+      "torus7-batch8": {
+        "identity": 0.08333333333333333,
+        "adj": 0.6666666666666666,
+        "linear": 0.8333333333333334,
+        "full": 5.25
+      },
+      "plane11-batch1": {
+        "identity": 0.08333333333333333,
+        "adj": 0.4166666666666667,
+        "linear": 0.25,
+        "full": 1.8333333333333333
+      },
+      "plane11-batch8": {
+        "identity": 0.16666666666666666,
+        "adj": 3.75,
+        "linear": 2.0833333333333335,
+        "full": 11.333333333333334
+      }
+    }
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-11-28-wasm-neighbours",
+  "architecture": "v3",
+  "title": "ブラウザWASMでの近傍集約と線形変換の比較",
+  "source": {
+    "baseCommit": "0ef7b8ce585d09b609ad1c3b6aa60a62734d7585"
+  },
+  "variants": [
+    "dense",
+    "sparse",
+    "packed"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "53e1ac8e3d68d5505c16aa9c9fc66305e067558e9e904fc916d55a4f0a5348a2"
+  },
+  "result": {
+    "path": "data/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/bench.mjs",
+      "sha256": "7dc5b0742bcb2123ef5c8376087ee1e34eb2402e48515b53f1e5ad680a4fa7d6"
+    },
+    {
+      "path": "data/build.py",
+      "sha256": "1fef3fe0efccec493efe5a61e833cb696bf3df91d37aab6515dad9d55a330330"
+    },
+    {
+      "path": "data/edge-deep.json",
+      "sha256": "070e91a90fb0b22a846d84fb140e77699d1e7d1f9c59fe80bbbb6099b0ab6609"
+    },
+    {
+      "path": "data/edge.json",
+      "sha256": "219422c7a4a0c6feacb92ac2ef994b091623738e0d811fa6e28161cf23606a21"
+    },
+    {
+      "path": "data/firefox-release-screen.json",
+      "sha256": "94d1a42d149d07ea7586e2ae13c49b38781a20e8a33ec238235327c4a704299a"
+    },
+    {
+      "path": "data/firefox-release.json",
+      "sha256": "05ca9a474b2e6680ba552a893ad99e9b4da5915b72b3fac7c4f6c36bd8438b54"
+    },
+    {
+      "path": "data/firefox.json",
+      "sha256": "a07dc62355e8cdba65176779156bcde4516d18926cf32b9c2416c070daa74f26"
+    },
+    {
+      "path": "data/summarize.mjs",
+      "sha256": "2e84d42452cb629ea1fe0d97241685063c314b33eec6198d1d8ee5a56ad9b150"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "4bb28d3483fd3d1510dd83c8c8c1c4ddbb5a0fc0f09404d5eca5d3ced0617bdf"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "base": "0ef7b8ce585d09b609ad1c3b6aa60a62734d7585",
+  "variants": [
+    "dense",
+    "sparse",
+    "packed"
+  ],
+  "screen": "Headless Edge, single-thread WASM; all nine boards; first archived deep-standard game per board, opening / midpoint / three quarters; 64 visits and fixed seed 17; warm all variants before timed runs; three orders rotated across three repeats. Same four-output parity also tested at batches 1 and 8. No candidate ships unless all root moves agree, maximum raw head error <= 0.0002, median turn time improves >=10%, pooled P95 within 3%, each board median within 5%. A qualifying candidate requires a new set of positions before adoption.",
+  "micro": "Time six adjacent matrix products and six 64x64 feature transforms in isolated ONNX graphs at batches 1 and 8; report Identity control and full graph separately, do not add operator times as a full-model profile."
+}
