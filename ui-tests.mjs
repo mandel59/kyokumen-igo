@@ -372,6 +372,7 @@ console.log(viewport.width+'x'+viewport.height+' canvas simulation: UI integrati
   const v3Worker=instances.at(-1);
   el('pass').onclick();await tick();
   const v3Request=v3Worker.requests.at(-1);
+  assert.equal(new URL(v3Worker.url).searchParams.get('board'),v3Request.position.kind+v3Request.position.size,'worker starts with the current AI board');
   assert.deepEqual(v3Request.searchPrefs,{visits:64,time:0,depth:4});
   const position=restoreAIPosition(v3Request.position);
   v3Worker.onmessage({data:{id:v3Request.id,move:legacyChooseMove(position,{random:()=>0}),backend:'v3-wasm'}});
@@ -402,6 +403,18 @@ console.log(viewport.width+'x'+viewport.height+' canvas simulation: UI integrati
  const invalid=instances.at(-1);
  invalid.onmessage({data:{id:invalid.requests.at(-1).id,move:-17}});await tick();advance(400);
  assert.equal(invalid.terminated,true);assert.equal(el('moveCount').textContent,'2 手','JS rejects invalid Worker moves and falls back');
+ reset();
+ el('boardKind').value='torus';el('boardKind').onchange();el('size').value='9';el('newGame').onclick();
+ el('aiChoice_v3').onchange();
+ const switching=instances.at(-1);
+ assert.equal(new URL(switching.url).searchParams.get('board'),'torus9');
+ el('boardKind').value='plane';el('boardKind').onchange();el('size').value='9';el('newGame').onclick();
+ assert.deepEqual(switching.requests,[{type:'prepare',board:'plane9'}],'prepare the new board while the human is to play');
+ el('newGame').onclick();
+ el('opponent').value='human';el('size').value='11';el('newGame').onclick();
+ assert.equal(instances.at(-1),switching);
+ assert.equal(switching.requests.length,1,'same board and human games do not send additional hints');
+ el('aiChoice_v2').onchange();
  reset();delete globalThis.Worker;
  globalThis.setTimeout=realTimeout;globalThis.clearTimeout=realClearTimeout;Date.now=realNow;
  console.log('Persistent AI Worker UI tests passed: v2 minimum 400 ms, immediate v3 and slow replies, compact transfer, reuse, cancellation during delay, stale responses and error/illegal-move fallback.');

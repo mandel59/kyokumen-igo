@@ -198,12 +198,24 @@ function v3UsesWasm(){
   const nav=globalThis.navigator;
   return nav?.userAgentData?.mobile??/Android|iPhone|iPod|Mobile/i.test(nav?.userAgent??'');
 }
+let workerBoard=null;
+function boardHint(){
+  return game&&!game.ended&&!replay&&settings.opponent==='ai'&&!window.location?.hash?.startsWith('#kifu=')
+    ?game.topology.kind+game.topology.size:null;
+}
+function notifyBoard(){
+  const board=boardHint();
+  if(worker&&workerChoice==='v3'&&board&&board!==workerBoard){
+    worker.postMessage({type:'prepare',board});workerBoard=board;
+  }
+}
 function ensureWorker(){
   if(worker&&workerChoice!==aiChoice){worker.terminate();worker=null;}
   if(worker)return worker;
   const url=new URL('./ai-worker.js',import.meta.url);
   if(aiChoice==='v3'){
     url.searchParams.set('ai','v3');
+    workerBoard=boardHint();if(workerBoard)url.searchParams.set('board',workerBoard);
     if(v3UsesWasm())url.searchParams.set('backend','wasm');
     else if(aiQuery?.get('backend')==='webgpu')url.searchParams.set('backend','webgpu');
   }
@@ -307,8 +319,8 @@ function sizeOptions(boardKind=$('boardKind').value){
   $('size').value=String(BOARD_SIZES[boardKind][ordinal]);
   syncChoices();
 }
-function startGame(){restoreWarning='';cancelAI();if(replay){replay=null;clearSharedRecordURL();}kind=$('boardKind').value;settings={opponent:$('opponent').value,human:Number($('humanColor').value)};game=new Game(createTopology(kind,Number($('size').value)),Number($('komi').value));selected=null;hover=null;orientation=defaultOrientation(kind);showGame();}
-function showGame(){for(const k of KINDS){$(k+'Tab').classList.toggle('active',kind===k);$(k+'Tab').setAttribute('aria-pressed',kind===k);}SIZE_TABS.forEach((id,i)=>{const active=BOARD_SIZES[kind][i]===game.topology.size;$(id).classList.toggle('active',active);$(id).setAttribute('aria-pressed',active);});syncView();$('topologyName').textContent=KIND_NAMES[kind]+'盤';$('nodeCount').textContent=game.board.length+' INTERSECTIONS';update();resize();scheduleAI();}
+function startGame(){restoreWarning='';if(replay){replay=null;clearSharedRecordURL();}kind=$('boardKind').value;settings={opponent:$('opponent').value,human:Number($('humanColor').value)};game=new Game(createTopology(kind,Number($('size').value)),Number($('komi').value));cancelAI();selected=null;hover=null;orientation=defaultOrientation(kind);showGame();}
+function showGame(){notifyBoard();for(const k of KINDS){$(k+'Tab').classList.toggle('active',kind===k);$(k+'Tab').setAttribute('aria-pressed',kind===k);}SIZE_TABS.forEach((id,i)=>{const active=BOARD_SIZES[kind][i]===game.topology.size;$(id).classList.toggle('active',active);$(id).setAttribute('aria-pressed',active);});syncView();$('topologyName').textContent=KIND_NAMES[kind]+'盤';$('nodeCount').textContent=game.board.length+' INTERSECTIONS';update();resize();scheduleAI();}
 function syncView(){const showMap=mapView;$('surfaceSection').hidden=showMap;$('mapSection').hidden=!showMap;$('viewToggle').hidden=false;$('viewToggle').textContent=showMap?'立体盤':MAP_NAMES[kind];$('viewToggle').setAttribute('aria-pressed',String(showMap));$('homeView').disabled=showMap;$('mapHint').textContent={sphere:'表裏を正距方位で投影 · 円周上の点は両図で共通',torus:'上下・左右の端がつながります',plane:''}[kind];applyInputWords();$('boardHint').textContent=defaultHint();if(showMap)renderMap();else resize();}
 // The board hint when nothing is selected; contextual hints (a selected point) replace it.
 function defaultHint(){

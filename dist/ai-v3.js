@@ -39,6 +39,7 @@ export async function createV3AI(options={}){
  let cancelled=0,busy=false;
  return {
   get backend(){return 'v3-'+inference.backend;},
+  prepareBoard(kind,size){if(!busy)inference.prepareBoard?.(kind,size);},
   async chooseMove(position,{seed=0,budgetMs,maxSimulations=budgetMs===undefined?V3_DEFAULT_SIMULATIONS:undefined}={}){
    if(busy)throw new Error('v3 search already running');
    busy=true;const generation=cancelled,start=performance.now();

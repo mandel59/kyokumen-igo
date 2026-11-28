@@ -23,11 +23,11 @@ export async function createV3ModelRouter(options,createPlayer){
   })();
   return state.retirement;
  }
- function select(kind){
+ function select(kind,speculative=false){
   if(disposed)throw cancelled();
   const route=v3ModelRoute(manifestURL,manifest,kind),key=route.manifestURL.href;
   if(active?.key===key)return active;
-  const previous=active,state={key,route,player:null,inflight:null,retirement:null,promise:null};
+  const previous=active,state={key,route,speculative,player:null,inflight:null,retirement:null,promise:null};
   active=state;
   state.promise=(async()=>{
    await retire(previous);
@@ -40,19 +40,38 @@ export async function createV3ModelRouter(options,createPlayer){
  const initial=select(options.initialKind??'torus');await initial.promise;
  return{
   get backend(){return active?.player?.backend??'v3-loading';},
+  async prepareBoard(kind,size){
+   if(disposed||active?.inflight)return;
+   const request=++generation,state=select(kind,true);
+   try{
+    const player=await state.promise;
+    if(!disposed&&request===generation&&active===state)player.prepareBoard?.(kind,size);
+   }catch{
+    // Mandatory selection on the next turn can retry a failed speculative load.
+    if(active===state&&!state.player&&!state.inflight)active=null;
+   }
+  },
   async chooseMove(position,budget={}){
    if(disposed)throw cancelled();
    const request=++generation;active?.player?.cancel();
-   const state=select(position.kind),previous=state.inflight;
+   let state=select(position.kind);
+   const previous=state.inflight;
    const task=(async()=>{
     await previous?.catch(()=>{});
-    const player=await state.promise;
+    const player=await state.promise.catch(error=>{
+     if(disposed||request!==generation||active!==state)throw cancelled();
+     if(!state.speculative)throw error;
+     // A turn that arrived during a failed hint gets one mandatory load attempt.
+     active=null;state=select(position.kind);state.inflight=task;
+     return state.promise;
+    });
     if(disposed||request!==generation||active!==state)throw cancelled();
     const result=await player.chooseMove(position,budget);
     if(disposed||request!==generation||active!==state)throw cancelled();
     return{...result,modelSha256:state.route.expectedModelSha256};
    })();
-   state.inflight=task;return task;
+   state.inflight=task;
+   try{return await task;}finally{if(state.inflight===task)state.inflight=null;}
   },
   cancel(){generation++;active?.player?.cancel();},
   async dispose(){

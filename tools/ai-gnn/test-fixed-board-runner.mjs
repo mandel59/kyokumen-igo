@@ -36,6 +36,22 @@ test('equal-sized boards and partial masks cannot select the wrong weights',asyn
  await runner.dispose();
 });
 
+test('preparation only opens the selected board once and never bypasses feed checks',async()=>{
+ const calls=[];
+ const runner=createFixedBoardRunner({sha256:sha,grid9:descriptor('plane',9)},async model=>{
+  calls.push(model.model);
+  return {run:async()=>9,release:async()=>{}};
+ });
+ runner.prepare('torus',9);runner.prepare('plane',7);
+ assert.equal(calls.length,0);
+ runner.prepare('plane',9);runner.prepare('plane',9);
+ await new Promise(resolve=>setImmediate(resolve));
+ assert.deepEqual(calls,['plane9.onnx']);
+ assert.equal(await runner.run(feedsFor('torus',9),[]),undefined);
+ assert.equal(await runner.run(feedsFor('plane',9),[]),9);
+ await runner.dispose();
+});
+
 test('an external-data graph requires its exact compact base, while standalone graphs still work',async()=>{
  const grid9={...descriptor('plane',9),compactSha256:sha};
  const open=async()=>({run:async()=>9,release:async()=>{}});

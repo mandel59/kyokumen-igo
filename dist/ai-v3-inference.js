@@ -167,6 +167,7 @@ export async function createV3Inference({
  let disposal,finishEvaluation;
  return {
   get backend(){return selected;},runtime:variant,get compact(){return Boolean(compact);},manifest,batchSize,
+  prepareBoard(kind,size){if(!disposed&&compact)fixedBoard?.prepare(kind,size);},
   async evaluate(request,adjacency,{auxiliary=false}={}){
    if(disposed)throw new Error('v3 inference disposed');
    if(evaluating)throw new Error('v3 inference already running');

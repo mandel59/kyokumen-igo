@@ -270,6 +270,12 @@
       "architecture": "v3",
       "title": "9路盤のWASM高速化と専用モデルの重み共有",
       "path": "v3/2026-11-28-wasm-grid9-shared/"
+    },
+    {
+      "id": "v3/2026-11-28-wasm-first-turn",
+      "architecture": "v3",
+      "title": "盤選択時の先読みと初回応答時間",
+      "path": "v3/2026-11-28-wasm-first-turn/"
     }
   ]
 }

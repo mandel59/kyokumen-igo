@@ -1,0 +1,286 @@
+{
+  "edge": {
+    "browser": "158.0.4370.45",
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor",
+    "cases": {
+      "plane9-idle": {
+        "variants": {
+          "lazy": {
+            "readyMs": 399.3,
+            "launchToFirstMs": 861.5,
+            "firstMs": 155,
+            "firstMaxMs": 167.2,
+            "secondMs": 51.4,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 0,
+            "curveWeightFetches": 8
+          },
+          "board-hint": {
+            "readyMs": 408.5,
+            "launchToFirstMs": 783.1,
+            "firstMs": 68.5,
+            "firstMaxMs": 78.7,
+            "secondMs": 49.1,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 8,
+            "curveWeightFetches": 0
+          }
+        },
+        "firstReductionPct": 55.8
+      },
+      "plane9-immediate": {
+        "variants": {
+          "lazy": {
+            "readyMs": 394.9,
+            "launchToFirstMs": 567.1,
+            "firstMs": 567,
+            "firstMaxMs": 585.4,
+            "secondMs": 50.8,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 0,
+            "curveWeightFetches": 8
+          },
+          "board-hint": {
+            "readyMs": 393.3,
+            "launchToFirstMs": 516,
+            "firstMs": 515.3,
+            "firstMaxMs": 537.9,
+            "secondMs": 49.2,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 0,
+            "curveWeightFetches": 0
+          }
+        },
+        "firstReductionPct": 9.1
+      },
+      "torus9-idle": {
+        "variants": {
+          "lazy": {
+            "readyMs": 404.1,
+            "launchToFirstMs": 822.4,
+            "firstMs": 111.1,
+            "firstMaxMs": 124.2,
+            "secondMs": 48.8,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 0,
+            "curveWeightFetches": 8
+          },
+          "board-hint": {
+            "readyMs": 399.9,
+            "launchToFirstMs": 780.1,
+            "firstMs": 71.3,
+            "firstMaxMs": 93.9,
+            "secondMs": 48.9,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 8,
+            "curveWeightFetches": 8
+          }
+        },
+        "firstReductionPct": 35.8
+      },
+      "switch-torus9-plane9": {
+        "variants": {
+          "lazy": {
+            "readyMs": 387.7,
+            "launchToFirstMs": 952.7,
+            "firstMs": 121.9,
+            "firstMaxMs": 150.5,
+            "secondMs": 51.9,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 0,
+            "curveWeightFetches": 8
+          },
+          "board-hint": {
+            "readyMs": 381.5,
+            "launchToFirstMs": 866.1,
+            "firstMs": 53.8,
+            "firstMaxMs": 57.4,
+            "secondMs": 51.6,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 8,
+            "curveWeightFetches": 8
+          }
+        },
+        "firstReductionPct": 55.9
+      },
+      "plane9-deadline": {
+        "variants": {
+          "lazy": {
+            "readyMs": 395.1,
+            "launchToFirstMs": 850.1,
+            "firstMs": 140.4,
+            "firstMaxMs": 143.5,
+            "secondMs": 100.8,
+            "firstVisits": 49,
+            "secondVisits": 121,
+            "earlyTargetFetches": 0,
+            "curveWeightFetches": 8
+          },
+          "board-hint": {
+            "readyMs": 392.4,
+            "launchToFirstMs": 806.1,
+            "firstMs": 100.1,
+            "firstMaxMs": 104.9,
+            "secondMs": 95.5,
+            "firstVisits": 97,
+            "secondVisits": 121,
+            "earlyTargetFetches": 8,
+            "curveWeightFetches": 0
+          }
+        },
+        "firstReductionPct": 28.7
+      }
+    },
+    "meetsAdoptionCriterion": true
+  },
+  "firefox": {
+    "browser": "161.0",
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor",
+    "cases": {
+      "plane9-idle": {
+        "variants": {
+          "lazy": {
+            "readyMs": 337,
+            "launchToFirstMs": 795.5,
+            "firstMs": 162,
+            "firstMaxMs": 362,
+            "secondMs": 67,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 0,
+            "curveWeightFetches": 8
+          },
+          "board-hint": {
+            "readyMs": 332.5,
+            "launchToFirstMs": 702,
+            "firstMs": 70.5,
+            "firstMaxMs": 87,
+            "secondMs": 57.5,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 8,
+            "curveWeightFetches": 0
+          }
+        },
+        "firstReductionPct": 56.5
+      },
+      "plane9-immediate": {
+        "variants": {
+          "lazy": {
+            "readyMs": 351.5,
+            "launchToFirstMs": 512.5,
+            "firstMs": 512,
+            "firstMaxMs": 603,
+            "secondMs": 63,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 0,
+            "curveWeightFetches": 8
+          },
+          "board-hint": {
+            "readyMs": 364.5,
+            "launchToFirstMs": 471.5,
+            "firstMs": 471,
+            "firstMaxMs": 571,
+            "secondMs": 66,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 0,
+            "curveWeightFetches": 0
+          }
+        },
+        "firstReductionPct": 8
+      },
+      "torus9-idle": {
+        "variants": {
+          "lazy": {
+            "readyMs": 327.5,
+            "launchToFirstMs": 724,
+            "firstMs": 97,
+            "firstMaxMs": 119,
+            "secondMs": 56.5,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 0,
+            "curveWeightFetches": 8
+          },
+          "board-hint": {
+            "readyMs": 368.5,
+            "launchToFirstMs": 743.5,
+            "firstMs": 72.5,
+            "firstMaxMs": 91,
+            "secondMs": 60,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 8,
+            "curveWeightFetches": 8
+          }
+        },
+        "firstReductionPct": 25.3
+      },
+      "switch-torus9-plane9": {
+        "variants": {
+          "lazy": {
+            "readyMs": 342,
+            "launchToFirstMs": 894.5,
+            "firstMs": 141,
+            "firstMaxMs": 161,
+            "secondMs": 56.5,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 0,
+            "curveWeightFetches": 8
+          },
+          "board-hint": {
+            "readyMs": 311,
+            "launchToFirstMs": 770,
+            "firstMs": 59.5,
+            "firstMaxMs": 83,
+            "secondMs": 54,
+            "firstVisits": 64,
+            "secondVisits": 64,
+            "earlyTargetFetches": 8,
+            "curveWeightFetches": 8
+          }
+        },
+        "firstReductionPct": 57.8
+      },
+      "plane9-deadline": {
+        "variants": {
+          "lazy": {
+            "readyMs": 346,
+            "launchToFirstMs": 798.5,
+            "firstMs": 148,
+            "firstMaxMs": 168,
+            "secondMs": 96,
+            "firstVisits": 65,
+            "secondVisits": 93,
+            "earlyTargetFetches": 0,
+            "curveWeightFetches": 8
+          },
+          "board-hint": {
+            "readyMs": 334.5,
+            "launchToFirstMs": 737,
+            "firstMs": 98.5,
+            "firstMaxMs": 105,
+            "secondMs": 97.5,
+            "firstVisits": 81,
+            "secondVisits": 85,
+            "earlyTargetFetches": 8,
+            "curveWeightFetches": 0
+          }
+        },
+        "firstReductionPct": 33.4
+      }
+    },
+    "meetsAdoptionCriterion": true
+  }
+}

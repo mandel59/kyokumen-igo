@@ -18,6 +18,50 @@ function factory({initGate=null,chooseGate=null,failPlane=false}={}){
  return{state,create};
 }
 const options={manifestURL,manifest,discoverModels:false};
+test('hints yield to an in-flight turn and only the latest idle hint prepares a board',async()=>{
+ const gate=defer(),f=factory({chooseGate:gate}),prepared=[];
+ const r=await createV3ModelRouter(options,async opts=>{
+  const player=await f.create(opts);
+  return {...player,prepareBoard:(kind,size)=>prepared.push([kind,size])};
+ });
+ const turn=r.chooseMove({kind:'sphere'});await f.state.choosing.promise;
+ await r.prepareBoard('plane',9);
+ assert.deepEqual(f.state.created,['curve']);
+ gate.resolve();await turn;
+ await Promise.all([r.prepareBoard('torus',11),r.prepareBoard('sphere',5)]);
+ assert.deepEqual(prepared,[['sphere',5]]);
+ await r.prepareBoard('plane',9);
+ assert.deepEqual(prepared,[['sphere',5],['plane',9]]);
+ assert.equal(f.state.maxLive,1);
+ await r.dispose();
+});
+
+test('an idle load failure can be retried by the actual move',async()=>{
+ const f=factory();let attempts=0;
+ const r=await createV3ModelRouter(options,async opts=>{
+  if(opts.manifestURL.href.includes('/plane/')&&++attempts===1)throw Error('transient');
+  return f.create(opts);
+ });
+ await r.prepareBoard('plane',9);
+ assert.equal((await r.chooseMove({kind:'plane'})).move,115);
+ assert.equal(attempts,2);
+ await r.dispose();
+});
+
+test('a move overlapping a failed hint retries its own route exactly once',async()=>{
+ const gate=defer(),entered=defer(),f=factory();let attempts=0;
+ const r=await createV3ModelRouter(options,async opts=>{
+  if(opts.manifestURL.href.includes('/plane/')&&++attempts===1){
+   entered.resolve();await gate.promise;throw Error('hint failed');
+  }
+  return f.create(opts);
+ });
+ const hint=r.prepareBoard('plane',9);await entered.promise;
+ const move=r.chooseMove({kind:'plane'});gate.resolve();await hint;
+ assert.equal((await move).move,115);assert.equal(attempts,2);
+ await r.dispose();
+});
+
 test('only the known topology and pinned same-directory child is selected',()=>{
  const p=v3ModelRoute(manifestURL,manifest,'plane'),c=v3ModelRoute(manifestURL,manifest,'sphere');
  assert.equal(p.manifestURL.href,'https://local.test/models/v3/plane/manifest.json');assert.equal(p.expectedModelSha256,'b'.repeat(64));assert.equal(p.manifest,undefined);

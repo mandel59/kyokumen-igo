@@ -1,0 +1,17 @@
+{
+  "base": "0136bb2ac18f867edda328a5b45157f4fc9bcfa0",
+  "variants": [
+    "lazy",
+    "board-hint"
+  ],
+  "setup": "Actual module Worker, WASM, deterministic seed 17; pinned old Worker and current build, sequentially alternated. Fresh Worker each run. 8 paired repetitions on desktop Edge and installed Firefox. Local HTTP, 300ms simulated player time for idle cases.",
+  "cases": [
+    "plane9-idle",
+    "plane9-immediate",
+    "torus9-idle",
+    "switch-torus9-plane9",
+    "plane9-deadline"
+  ],
+  "measure": "Measure Worker ready, request to first and next response, launch to first response, exact fixed 64 visits / moves. Deadline case: 100ms time-only on first and second request, elapsed and visits. Count compact/specialized model fetches, inspect whether they start before request.",
+  "adoption": "On both browsers, plane9-idle first median at least 10% faster with correct fixed-visit results. Report immediate and warm turns and deadline behavior separately. Scope to actual AI games without blocking normal search on optional preparations."
+}

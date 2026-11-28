@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-11-28-wasm-first-turn",
+  "architecture": "v3",
+  "title": "盤選択時の先読みと初回応答時間",
+  "source": {
+    "baseCommit": "0136bb2ac18f867edda328a5b45157f4fc9bcfa0"
+  },
+  "variants": [
+    "lazy",
+    "board-hint"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "c78cbf2eac57fddbf3b4991adb5ff4b77109a806019807256582c8c71ce82a5d"
+  },
+  "result": {
+    "path": "data/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/bench.mjs",
+      "sha256": "fb344a2e36c4caeaa2a9882aa22871959e532e78f49b407b870f055397e2600b"
+    },
+    {
+      "path": "data/edge.json",
+      "sha256": "d2fb8fca921c636f8b129a69a092ee631b572677d47c205030bcc9d47337609f"
+    },
+    {
+      "path": "data/firefox.json",
+      "sha256": "5555ea91522631df8e7f0668b0bf4052c5521a411b955b8f7aefef99049df14a"
+    },
+    {
+      "path": "data/summarize.mjs",
+      "sha256": "7c844f5ebbac4c9f26af00da1307a8b1e4a3c67f2bc05653a29a0c7382928c18"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "3db7b12972d811694113aede437ab16d5fea8eb65514a915f0d54fd48d610767"
+    }
+  ]
+}

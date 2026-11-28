@@ -65,6 +65,11 @@ export function createFixedBoardRunner(manifest,open) {
   state=next;
  }
  return {
+  prepare(kind,size) {
+   for (const board of boards.values()) {
+    if (board.kind===kind && board.size===size && !board.disabled && state?.board!==board) begin(board);
+   }
+  },
   async run({x,adjacency,mask,global_features},keys) {
    const points=x.dims[1];
    const board=boards.get(points);
