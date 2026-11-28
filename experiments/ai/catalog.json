@@ -300,6 +300,12 @@
       "architecture": "v3",
       "title": "平面盤の探索勝率を用いた勝敗ヘッドの学習",
       "path": "v3/2026-11-28-plane-value-teacher/"
+    },
+    {
+      "id": "v3/2026-11-28-curve-search-value",
+      "architecture": "v3",
+      "title": "曲面盤の探索勝率学習と球面4の再評価",
+      "path": "v3/2026-11-28-curve-search-value/"
     }
   ]
 }

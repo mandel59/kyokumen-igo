@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-11-28-curve-search-value",
+  "architecture": "v3",
+  "title": "曲面盤の探索勝率学習と球面4の再評価",
+  "source": {
+    "baseCommit": "64d16c044d686ef69ccc67d6fcd649e3e1f70e06"
+  },
+  "variants": [
+    "curve-search-value",
+    "current-curve"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "577b7a8df1656fb3495246dd5ec56e4af4ff3a99663d2b9d1288eb6ac89beaa1"
+  },
+  "result": {
+    "path": "data/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/confirmation/registration.json",
+      "sha256": "8a9ad5702dc2272e8f616191a43317083b8a25bf357ba60fcc7c71b4e1c2462c"
+    },
+    {
+      "path": "data/confirmation/summary.json",
+      "sha256": "f34ed732879fdd64509192072a8a76b2bff7c788802d17e08254bc1368ed7881"
+    },
+    {
+      "path": "data/diagnose.py",
+      "sha256": "ac61806f880a4e7c3b54593d70305fa6e74988d9211bde2bee3dbff88933ad08"
+    },
+    {
+      "path": "data/diagnostics.json",
+      "sha256": "be45080aa1495a89060514a5ade4d3006c5daa35898645f6784c2c5504fb2a4e"
+    },
+    {
+      "path": "data/model/KataGo-NN-LICENSE.txt",
+      "sha256": "178b983a067e7e92d6e908d5e12e331a7f00f79b3b96bee24f95976120104c70"
+    },
+    {
+      "path": "data/model/compact.onnx",
+      "sha256": "f54a66df94c841c2d0a2243f96c52f1424805097e87fba53dec6d2a9a91fba5c"
+    },
+    {
+      "path": "data/model/golden.json",
+      "sha256": "28c48fb1dedcdd36e2ccc277f3d9502d297222226bf41f73923cb906045425d0"
+    },
+    {
+      "path": "data/model/manifest.json",
+      "sha256": "721d60d6b1282847e8fe105b9e86841782028486394e87003c43cab4f4dbc261"
+    },
+    {
+      "path": "data/model/model.onnx",
+      "sha256": "1a3bad123174278207831009dfa032f81bd1f8b735c13601bf499be6f12e409d"
+    },
+    {
+      "path": "data/model/weights.f32",
+      "sha256": "214ea9b1b642ec9614ccbeb1dafceb37161ab8d34108e813e49af6747d2d9796"
+    },
+    {
+      "path": "data/model/weights.pt",
+      "sha256": "162733a162ef715b5e3f098e64e7419e3eff0713ebfb8b97baa263958b83d2ad"
+    },
+    {
+      "path": "data/pilot/evaluation.json",
+      "sha256": "92db71f6ab15a482114ce560445fd2c032a6f0d2cf712378c5cac3b1e02ed758"
+    },
+    {
+      "path": "data/pilot/sphere3.json",
+      "sha256": "6204bf25aeda8cc75ba37c635180938795fbcf0c0b9dc3c1af38dbaf38231e9b"
+    },
+    {
+      "path": "data/pilot/sphere4.json",
+      "sha256": "998bfc5e9c04fdcf6fbbbb84d069574ade329d2175c811e0b358f40662f7726a"
+    },
+    {
+      "path": "data/pilot/sphere5.json",
+      "sha256": "2b03d4da01ccdfd6ac5e5fea649740dca87ec07f45b1fa67c42472c2eb0d7918"
+    },
+    {
+      "path": "data/pilot/torus11.json",
+      "sha256": "330c4d0419a2daef6d17f6772b26162cef22c09357619a72e3e01b8a13d87163"
+    },
+    {
+      "path": "data/pilot/torus7.json",
+      "sha256": "76bf10f3b395c606b08ffff498635078856a97adbd52faf8fee425d69a0b4abd"
+    },
+    {
+      "path": "data/pilot/torus9.json",
+      "sha256": "20d40c1f049ba955156d0e66d50ec6af6b169abaa24eb754d19fb8e11cfb6b97"
+    },
+    {
+      "path": "data/prepare.py",
+      "sha256": "eb4ee84ef0ab7e36ac3db1eb4448af403dcf35b325e19ea50784533f9245bab7"
+    },
+    {
+      "path": "data/sphere4-check.mjs",
+      "sha256": "bc765463601d5d78f1248a5a042f1dfb987c795e94101bf972e8336d7b988910"
+    },
+    {
+      "path": "data/sphere4-plan.json",
+      "sha256": "c37d7f0f7cd9467a062c368d3719680117753c44c0beec1cf60b673111320e78"
+    },
+    {
+      "path": "data/sphere4/1367106311.json",
+      "sha256": "1e0e21de86c28259da1ff9e53e1d131f313ed4e5eac29706dbbfbcf934d7a83c"
+    },
+    {
+      "path": "data/sphere4/197403271.json",
+      "sha256": "a66ebf6db51f31069ca55d54d46d772a26bc54f0ffd626c804f437e7b29085e0"
+    },
+    {
+      "path": "data/sphere4/199283891.json",
+      "sha256": "4a770fa35b9ebac536733066be06d312eab95117f2891919be81fb966927d20b"
+    },
+    {
+      "path": "data/sphere4/2365737471.json",
+      "sha256": "76546dccfed6c2a2697e8faa7a5a73408bd335ab772966cd3a91729a3bc72dd4"
+    },
+    {
+      "path": "data/sphere4/291754019.json",
+      "sha256": "983ffdaf9df7cad75068c089eb672c21b36acdb228ec7a0166a32bdba91d454a"
+    },
+    {
+      "path": "data/sphere4/2950012033.json",
+      "sha256": "27fa8c715a541e3ded47f00d7d752af770880d865fe58f037f279af141b91067"
+    },
+    {
+      "path": "data/sphere4/summary.json",
+      "sha256": "d88bf55ccd7a7e3c00fc64813d99b41000ebac7a792b024b78d4280f65dd6f76"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "533ecc3d85f78903dde1a2087316fd8cbcc69b81713c669c01f0e6b278bc68d8"
+    },
+    {
+      "path": "data/train_candidate.py",
+      "sha256": "07a42adc34d1b561f26cb8709a5bf6ddabac1d146874cbc2c819fa272d240a74"
+    }
+  ]
+}

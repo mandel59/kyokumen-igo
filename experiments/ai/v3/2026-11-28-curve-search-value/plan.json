@@ -1,0 +1,36 @@
+{
+  "base": "64d16c044d686ef69ccc67d6fcd649e3e1f70e06",
+  "variants": [
+    "curve-search-value",
+    "current-curve"
+  ],
+  "baseModel": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+  "baseline": "dist/models/v3",
+  "training": {
+    "teacher": "experiments/ai/v3/2026-10-25-teacher-distillation-pilot/data/teacher4096.jsonl.gz",
+    "parent": "experiments/ai/v3/2026-10-29-curve-retention/data/workspace/CompletedQ-r0-model",
+    "teacherSha": "8e5b41e3974cbd30349fa483bb8a3a0f5c055ea9bb6cddef82c63b69b88b4b9a",
+    "teacherWasm": "1ff2d06a137cdd2f39d1b0cd18acacd3478121139a7d4fee03e2389a288ee940",
+    "visits": 4096,
+    "seed": 110728613,
+    "epochs": 8,
+    "samplesPerEpoch": 2048,
+    "batchSize": 64,
+    "teacherMix": 0.35,
+    "learningRate": 0.0003,
+    "minimumLearningRate": 0.00003,
+    "emaDecay": 0.98,
+    "selection": "Last EMA, WDL only. Use non-certified full 4095-edge visit records only. Preserve parent split. Weight each board equally."
+  },
+  "evaluationReference": "experiments/ai/v3/2026-11-28-curve-search-value/protocol.json",
+  "pilotSeeds": {
+    "sphere3": 1175800159,
+    "sphere4": 1175800356,
+    "sphere5": 1175800553,
+    "torus7": 1175800750,
+    "torus9": 1175800947,
+    "torus11": 1175801144
+  },
+  "independentFirstSeed": 187341109,
+  "decision": "Pilot: at least 26/48 points and 2/8 per board. Independent: 96-game futility look (<47.5%), final 288 games; lower paired bootstrap 95% bound above .50 and each board at least 40%. Passing qualifies for product validation."
+}

@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "path": "dist/models/v3",
+    "sha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af"
+  },
+  "boards": [
+    "sphere3",
+    "sphere4",
+    "sphere5",
+    "torus7",
+    "torus9",
+    "torus11"
+  ],
+  "visits": 64,
+  "fpu": 1,
+  "wasmSha256": "3ed0381555c915c16a8bf3d83e3f03bd1c16dcc12edb2f7b41f3c9181be2e095",
+  "screen": {
+    "pairsPerBoard": 4,
+    "minOverall": 0.5416666666666666,
+    "minBoard": 0.25
+  },
+  "independent": {
+    "pairsPerBoard": 24,
+    "interimPairs": 8,
+    "chunkPairs": 4,
+    "minInterim": 0.475,
+    "minBoard": 0.4,
+    "bootstrapSeed": 214137111
+  },
+  "design": "Pilot: at least 26/48 points and 2/8 per board. Independent: 96-game futility look (<47.5%), final 288 games; lower paired bootstrap 95% bound above .50 and each board at least 40%. Passing qualifies for product validation."
+}

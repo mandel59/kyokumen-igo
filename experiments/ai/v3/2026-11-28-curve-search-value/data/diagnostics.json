@@ -1,0 +1,121 @@
+{
+  "changed": [
+    "value.0.weight",
+    "value.0.bias",
+    "value.2.weight",
+    "value.2.bias"
+  ],
+  "phase": "Ply divided by board vertices, split at 1/3 and 2/3",
+  "groups": {
+    "all": {
+      "positions": 1095,
+      "baseline": {
+        "searchRMSE": 0.12697068664113284,
+        "outcomeRMSE": 0.43805770751964573
+      },
+      "candidate": {
+        "searchRMSE": 0.12704485940971072,
+        "outcomeRMSE": 0.43812186905874145
+      }
+    },
+    "sphere3": {
+      "positions": 115,
+      "baseline": {
+        "searchRMSE": 0.16061504054860698,
+        "outcomeRMSE": 0.3902038217617965
+      },
+      "candidate": {
+        "searchRMSE": 0.1620715626184715,
+        "outcomeRMSE": 0.39199958631682236
+      }
+    },
+    "first": {
+      "positions": 376,
+      "baseline": {
+        "searchRMSE": 0.09223591311061469,
+        "outcomeRMSE": 0.4899774283266179
+      },
+      "candidate": {
+        "searchRMSE": 0.09431360195503974,
+        "outcomeRMSE": 0.48860484866405984
+      }
+    },
+    "middle": {
+      "positions": 372,
+      "baseline": {
+        "searchRMSE": 0.1287341424024796,
+        "outcomeRMSE": 0.4671065203533915
+      },
+      "candidate": {
+        "searchRMSE": 0.1292665055275506,
+        "outcomeRMSE": 0.4675694964585418
+      }
+    },
+    "late": {
+      "positions": 347,
+      "baseline": {
+        "searchRMSE": 0.15455928171876684,
+        "outcomeRMSE": 0.33391025545185743
+      },
+      "candidate": {
+        "searchRMSE": 0.1529078052085762,
+        "outcomeRMSE": 0.33565605228768547
+      }
+    },
+    "sphere4": {
+      "positions": 176,
+      "baseline": {
+        "searchRMSE": 0.06740282010695081,
+        "outcomeRMSE": 0.4034132356864519
+      },
+      "candidate": {
+        "searchRMSE": 0.06555581880341618,
+        "outcomeRMSE": 0.4034096734573619
+      }
+    },
+    "sphere5": {
+      "positions": 287,
+      "baseline": {
+        "searchRMSE": 0.15389947249630725,
+        "outcomeRMSE": 0.4426531602255595
+      },
+      "candidate": {
+        "searchRMSE": 0.15429582414741183,
+        "outcomeRMSE": 0.44281895730422666
+      }
+    },
+    "torus7": {
+      "positions": 95,
+      "baseline": {
+        "searchRMSE": 0.10590251795745084,
+        "outcomeRMSE": 0.3783295252971682
+      },
+      "candidate": {
+        "searchRMSE": 0.10663869722998974,
+        "outcomeRMSE": 0.37898911156590165
+      }
+    },
+    "torus9": {
+      "positions": 161,
+      "baseline": {
+        "searchRMSE": 0.10735452471494258,
+        "outcomeRMSE": 0.4398777003677054
+      },
+      "candidate": {
+        "searchRMSE": 0.10942864936211079,
+        "outcomeRMSE": 0.4417844869420194
+      }
+    },
+    "torus11": {
+      "positions": 261,
+      "baseline": {
+        "searchRMSE": 0.12637357256380996,
+        "outcomeRMSE": 0.49125253166473964
+      },
+      "candidate": {
+        "searchRMSE": 0.12465632773604303,
+        "outcomeRMSE": 0.48945649105598193
+      }
+    }
+  }
+}

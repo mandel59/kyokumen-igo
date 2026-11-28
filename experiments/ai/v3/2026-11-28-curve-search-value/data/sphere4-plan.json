@@ -1,0 +1,19 @@
+{
+  "board": "sphere4",
+  "oldArchive": "experiments/ai/v3/2026-10-29-topology-routing/data/workspace/baseline",
+  "oldHash": "d866f7d8ec0c3a5813832da25f925c6fb74662eee9b2511eedbe379bd09e1f7f",
+  "priorMatch": "experiments/ai/v3/2026-10-29-topology-routing/data/workspace/results/independent-Routed-r0-sphere4.json.gz",
+  "seeds": [
+    197403271,
+    291754019,
+    1367106311,
+    199283891,
+    2365737471,
+    2950012033
+  ],
+  "pairsPerSeed": 8,
+  "bootstrapSeed": 1328410093,
+  "visits": 64,
+  "fpu": 1,
+  "criterion": "Single board, fixed 96 fresh games. Old-model score's two-sided colour-paired bootstrap lower bound must exceed 50%, with no capped games. Exclude prior matches and all study pilot openings. No deployment based on this check."
+}

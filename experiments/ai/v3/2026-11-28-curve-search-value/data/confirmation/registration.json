@@ -1,0 +1,19 @@
+{
+  "planSha256": "92db71f6ab15a482114ce560445fd2c032a6f0d2cf712378c5cac3b1e02ed758",
+  "sources": {
+    "evaluate-candidate.mjs": "d3dbd9d890fa71922155089730c3e681221d6749ec4282f5b7f3aeeba53f9355",
+    "match.mjs": "8348440b5126a2266997bf2d96f90e869a7fa981ba5082851a8e8e8c48a0540e",
+    "match-statistics.mjs": "7d58a951326130133dd6f207f8e764339c174ad64fc7a4533575dd8c96cad997",
+    "offline-player.mjs": "f30f8eb4ad529fcdbfa910ecb5fa03833d2de5a333fb83b10ce24bf6e3ad7093",
+    "node-inference.mjs": "44ff007ff596b2737a3315c3f7aebef760b98012e7b2ba3244ef38400339771c",
+    "node-topology-inference.mjs": "a50ae316225356551f0b3a4ca424bc0ef3b7051929b6acd49435d44db18b9696"
+  },
+  "pilot": {
+    "sphere3": "6204bf25aeda8cc75ba37c635180938795fbcf0c0b9dc3c1af38dbaf38231e9b",
+    "sphere4": "998bfc5e9c04fdcf6fbbbb84d069574ade329d2175c811e0b358f40662f7726a",
+    "sphere5": "2b03d4da01ccdfd6ac5e5fea649740dca87ec07f45b1fa67c42472c2eb0d7918",
+    "torus7": "76bf10f3b395c606b08ffff498635078856a97adbd52faf8fee425d69a0b4abd",
+    "torus9": "20d40c1f049ba955156d0e66d50ec6af6b169abaa24eb754d19fb8e11cfb6b97",
+    "torus11": "330c4d0419a2daef6d17f6772b26162cef22c09357619a72e3e01b8a13d87163"
+  }
+}

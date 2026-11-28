@@ -1,0 +1,195 @@
+{
+  "baseline": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+  "candidate": "1a3bad123174278207831009dfa032f81bd1f8b735c13601bf499be6f12e409d",
+  "teacherCorpusSha256": "b3ae292df840bf89d67e851990b874d9bd3a169a82ebd8e7116dc635a513228a",
+  "protocolSha256": "4c11e1dc4542a60b50f6b2e237824b2f075f8533888bdf8d65363ca5251cd4e7",
+  "trainGames": 36,
+  "trainPositions": 3420,
+  "validationGames": 12,
+  "validationPositions": 1095,
+  "validation": {
+    "positions": 1095,
+    "baseline": {
+      "searchRMSE": 0.12697068664113284,
+      "outcomeRMSE": 0.43805770751964573
+    },
+    "candidate": {
+      "searchRMSE": 0.12704485940971072,
+      "outcomeRMSE": 0.43812186905874145
+    }
+  },
+  "pilot": {
+    "pilot": {
+      "games": 48,
+      "completed": 48,
+      "capped": 0,
+      "wins": 18,
+      "draws": 0,
+      "losses": 30,
+      "score": 18,
+      "boards": [
+        {
+          "board": "sphere3",
+          "games": 8,
+          "score": 5,
+          "pairScores": [
+            0.5,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "board": "sphere4",
+          "games": 8,
+          "score": 1,
+          "pairScores": [
+            0,
+            0,
+            0,
+            0.5
+          ]
+        },
+        {
+          "board": "sphere5",
+          "games": 8,
+          "score": 3,
+          "pairScores": [
+            0.5,
+            0,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "board": "torus7",
+          "games": 8,
+          "score": 3,
+          "pairScores": [
+            0.5,
+            0.5,
+            0.5,
+            0
+          ]
+        },
+        {
+          "board": "torus9",
+          "games": 8,
+          "score": 3,
+          "pairScores": [
+            0.5,
+            0.5,
+            0,
+            0.5
+          ]
+        },
+        {
+          "board": "torus11",
+          "games": 8,
+          "score": 3,
+          "pairScores": [
+            0.5,
+            0,
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "scoreRate": 0.375,
+      "pairedBootstrap": {
+        "seed": 214137111,
+        "iterations": 10000,
+        "unit": "colour-swapped opening pair",
+        "stratifiedByBoard": true,
+        "interval95": [
+          0.2708333333333333,
+          0.4791666666666667
+        ]
+      }
+    },
+    "screenPassed": false,
+    "decision": "stop-at-screen"
+  },
+  "independentCandidateGames": 0,
+  "sphere4OldModelCheck": {
+    "stats": {
+      "games": 96,
+      "completed": 96,
+      "capped": 0,
+      "wins": 41,
+      "draws": 0,
+      "losses": 55,
+      "score": 41,
+      "boards": [
+        {
+          "board": "sphere4",
+          "games": 96,
+          "score": 41,
+          "pairScores": [
+            0,
+            0,
+            0,
+            0,
+            0.5,
+            0,
+            1,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            1,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0,
+            0.5,
+            0,
+            0,
+            1,
+            0.5,
+            0.5,
+            1,
+            0,
+            0.5,
+            0.5,
+            1,
+            0,
+            0.5,
+            0.5,
+            0.5,
+            0,
+            0,
+            0.5,
+            0.5,
+            0.5,
+            1,
+            0.5,
+            0,
+            0,
+            0.5,
+            0.5,
+            1
+          ]
+        }
+      ],
+      "scoreRate": 0.4270833333333333,
+      "pairedBootstrap": {
+        "seed": 1328410093,
+        "iterations": 10000,
+        "unit": "colour-swapped opening pair",
+        "stratifiedByBoard": true,
+        "interval95": [
+          0.3333333333333333,
+          0.5208333333333334
+        ]
+      }
+    },
+    "oldModelAdvances": false
+  },
+  "decision": "retain-current-curve-model"
+}

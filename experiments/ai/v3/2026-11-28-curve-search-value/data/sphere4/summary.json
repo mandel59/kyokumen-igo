@@ -1,0 +1,80 @@
+{
+  "stats": {
+    "games": 96,
+    "completed": 96,
+    "capped": 0,
+    "wins": 41,
+    "draws": 0,
+    "losses": 55,
+    "score": 41,
+    "boards": [
+      {
+        "board": "sphere4",
+        "games": 96,
+        "score": 41,
+        "pairScores": [
+          0,
+          0,
+          0,
+          0,
+          0.5,
+          0,
+          1,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0,
+          0.5,
+          0,
+          0,
+          1,
+          0.5,
+          0.5,
+          1,
+          0,
+          0.5,
+          0.5,
+          1,
+          0,
+          0.5,
+          0.5,
+          0.5,
+          0,
+          0,
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0.5,
+          0,
+          0,
+          0.5,
+          0.5,
+          1
+        ]
+      }
+    ],
+    "scoreRate": 0.4270833333333333,
+    "pairedBootstrap": {
+      "seed": 1328410093,
+      "iterations": 10000,
+      "unit": "colour-swapped opening pair",
+      "stratifiedByBoard": true,
+      "interval95": [
+        0.3333333333333333,
+        0.5208333333333334
+      ]
+    }
+  },
+  "oldModelAdvances": false
+}
