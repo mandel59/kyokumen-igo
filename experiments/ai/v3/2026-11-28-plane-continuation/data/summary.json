@@ -1,0 +1,109 @@
+{
+  "model": "e543a4b26afe0ccc64dd827b9edc475354dda7f2ea8cf104c82448fc6c7ecc31",
+  "trainingGames": 90,
+  "validationGames": 30,
+  "trainingPositions": 6952,
+  "validationPositions": 2395,
+  "selectedEpoch": 6,
+  "updates": 384,
+  "before": {
+    "loss": 3.2790000438690186,
+    "unweightedLoss": 3.4362840879436325,
+    "policyTop1": 0.3219206680584551,
+    "policyTop5": 0.6918580375782881,
+    "policyKL": 1.4704701975143528,
+    "wdlAccuracy": 0.7586638830897704,
+    "wdlBrier": 0.2863843181188022,
+    "wdlCE": 0.42218020126565764,
+    "scoreMAE": 17.63778379436326,
+    "ownershipAccuracy": 0.7764615817458246,
+    "passRecall": 0.5875,
+    "passPrecision": 0.6911764705882353,
+    "positions": 2395,
+    "policyPositions": 2395
+  },
+  "after": {
+    "loss": 3.229351758956909,
+    "unweightedLoss": 3.384031266310021,
+    "policyTop1": 0.3436325678496868,
+    "policyTop5": 0.711482254697286,
+    "policyKL": 1.4272814661077766,
+    "wdlAccuracy": 0.7703549060542797,
+    "wdlBrier": 0.2803765983820459,
+    "wdlCE": 0.41404718387102035,
+    "scoreMAE": 17.240757111169103,
+    "ownershipAccuracy": 0.7769457854906054,
+    "passRecall": 0.675,
+    "passPrecision": 0.7465437788018433,
+    "positions": 2395,
+    "policyPositions": 2395
+  },
+  "matches": {
+    "games": 48,
+    "completed": 48,
+    "capped": 0,
+    "wins": 29,
+    "draws": 0,
+    "losses": 19,
+    "score": 29,
+    "boards": [
+      {
+        "board": "plane7",
+        "games": 16,
+        "score": 9,
+        "pairScores": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "board": "plane9",
+        "games": 16,
+        "score": 8,
+        "pairScores": [
+          0.5,
+          0.5,
+          0.5,
+          0,
+          0.5,
+          0.5,
+          1,
+          0.5
+        ]
+      },
+      {
+        "board": "plane11",
+        "games": 16,
+        "score": 12,
+        "pairScores": [
+          1,
+          0.5,
+          1,
+          0.5,
+          0.5,
+          1,
+          1,
+          0.5
+        ]
+      }
+    ],
+    "scoreRate": 0.6041666666666666,
+    "pairedBootstrap": {
+      "seed": 2026112812,
+      "iterations": 10000,
+      "unit": "colour-swapped opening pair",
+      "stratifiedByBoard": true,
+      "interval95": [
+        0.5,
+        0.7083333333333334
+      ]
+    }
+  },
+  "qualifiesForFurtherEvaluation": false
+}

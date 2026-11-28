@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-11-28-plane-continuation",
+  "architecture": "v3",
+  "title": "平面盤のKataGo教師による継続学習",
+  "source": {
+    "baseCommit": "60488c98bc65507bf3f60e8016282843079ce297"
+  },
+  "variants": [
+    "current-plane",
+    "plane-continuation"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "2101c950654352ea55ca0bd5680db29d4de9a8ec9514226ff265f1105a189434"
+  },
+  "result": {
+    "path": "data/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/model/KataGo-NN-LICENSE.txt",
+      "sha256": "178b983a067e7e92d6e908d5e12e331a7f00f79b3b96bee24f95976120104c70"
+    },
+    {
+      "path": "data/model/compact.onnx",
+      "sha256": "3ac02d97f4cce6f63de0ef9b292f22be313d68a9782a804b60104cc2a1a5637d"
+    },
+    {
+      "path": "data/model/golden.json",
+      "sha256": "2728bb7d71bf5ac829c1022683a780c930e7bfe6cd157bab665f3298a5a82033"
+    },
+    {
+      "path": "data/model/manifest.json",
+      "sha256": "c3226dc176bae58d5408d7589b4e7d6141a0251220bb1c94fb142254441a952a"
+    },
+    {
+      "path": "data/model/model.onnx",
+      "sha256": "e543a4b26afe0ccc64dd827b9edc475354dda7f2ea8cf104c82448fc6c7ecc31"
+    },
+    {
+      "path": "data/model/weights.f32",
+      "sha256": "b5a938beca14bc0b693d841c410dfaa03fe4853ae94019a82c5ba11b4b1545e2"
+    },
+    {
+      "path": "data/model/weights.pt",
+      "sha256": "81e5bb2c589f633b73d21054a25366bf4c8841e4ad67585b73164c2c878c5ea1"
+    },
+    {
+      "path": "data/plane11.json",
+      "sha256": "65f13dcf67081b95c3b723ad35dc43c3a67fb1cb165dfa625f65e3775df6435c"
+    },
+    {
+      "path": "data/plane7.json",
+      "sha256": "9626f11d9e35ad81a06a7cfac16f2798e3413f5c7db7085247da1dd4f79d6105"
+    },
+    {
+      "path": "data/plane9.json",
+      "sha256": "8768d9def393c26a014c419402d808d001d1c69e3f89d47f140e0c6d276c028e"
+    },
+    {
+      "path": "data/summarize.mjs",
+      "sha256": "4baa12f4c8842657f41ee96009f5cb6f83953f9f637084b7ad92f0dcae16e26c"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "f3bde56140d4deacdc5cd13f4c3e55549093192dde05a39fb3367841885cc025"
+    },
+    {
+      "path": "data/train.py",
+      "sha256": "fb029e130a76c8febbc472728e8d57cfc50c5a709c2051017e8d677bbaae2051"
+    }
+  ]
+}

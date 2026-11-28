@@ -282,6 +282,12 @@
       "architecture": "v3",
       "title": "WASM起動時の並行取得と初回応答時間",
       "path": "v3/2026-11-28-wasm-cold-start/"
+    },
+    {
+      "id": "v3/2026-11-28-plane-continuation",
+      "architecture": "v3",
+      "title": "平面盤のKataGo教師による継続学習",
+      "path": "v3/2026-11-28-plane-continuation/"
     }
   ]
 }

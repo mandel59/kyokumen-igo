@@ -1,0 +1,31 @@
+{
+  "base": "60488c98bc65507bf3f60e8016282843079ce297",
+  "variants": [
+    "current-plane",
+    "plane-continuation"
+  ],
+  "baseModel": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+  "training": {
+    "epochs": 6,
+    "samplesPerEpoch": 4096,
+    "batch": 64,
+    "seed": 2026112806,
+    "learningRate": 0.00006,
+    "minimumLearningRate": 0.00001,
+    "emaDecay": 0.99,
+    "freshGenerationFraction": 0.3,
+    "selection": "Preselected final epoch EMA; reuse parent game split; plane-only archived KataGo targets."
+  },
+  "match": {
+    "pairsPerSize": 8,
+    "visits": 64,
+    "fpu": 1,
+    "boards": {
+      "plane7": 2026112807,
+      "plane9": 2026112809,
+      "plane11": 2026112811
+    },
+    "bootstrapSeed": 2026112812
+  },
+  "decision": "Pilot only. Advance to release evaluation if no capped games, overall paired bootstrap 95% lower bound > 0.5, and score >= 0.5 on each size. Keep the released bundle during this training study."
+}
