@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-11-28-plane-value-teacher",
+  "architecture": "v3",
+  "title": "平面盤の探索勝率を用いた勝敗ヘッドの学習",
+  "source": {
+    "baseCommit": "2386dfa95ab2da8babd21734bb6e93747f6a3bd1"
+  },
+  "variants": [
+    "current-plane",
+    "terminal-only",
+    "teacher-value"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "d3d2c237a45ee5f7aaf78606b57051cddad62a3d23df5f9ad728ba96eb683242"
+  },
+  "result": {
+    "path": "data/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/independent/registration.json",
+      "sha256": "d8252654109e820e5fcbb7e374595d6167e47ae9fe718af1aae957201d3eb3de"
+    },
+    {
+      "path": "data/independent/summary.json",
+      "sha256": "a0de68110204bed22b1f5f9978cfb4c721eeaa5718e47ab59d193132d1a266d6"
+    },
+    {
+      "path": "data/pilot/evaluation.json",
+      "sha256": "21ca74968826d8fe2ad11b5f90a8c0c12af4ccf64f7c20d9948285993d5fd2e5"
+    },
+    {
+      "path": "data/pilot/plane11.json",
+      "sha256": "cbe8247ebad5f151da0cdc91d16a8f59e1020860bf956e765be8b4e2e83e02f0"
+    },
+    {
+      "path": "data/pilot/plane7.json",
+      "sha256": "6b07a2d4763ffa452aa23b8577977dc8a7e7eca7c00b0821130f0a5247cf52b7"
+    },
+    {
+      "path": "data/pilot/plane9.json",
+      "sha256": "96d869e9d98b533528450656cb8f60d784272f63df00a39aa74f18f809c3ab7f"
+    },
+    {
+      "path": "data/run/control-value.pt",
+      "sha256": "a8f0b21793e847a0b2934321a5f2f75e06b2f8317b76ade45068d545254435db"
+    },
+    {
+      "path": "data/run/learning.json",
+      "sha256": "78f4a8faaa63a256bfe2c91211ac5759fb6813c3cb7b3f119f5772026f107489"
+    },
+    {
+      "path": "data/run/model/KataGo-NN-LICENSE.txt",
+      "sha256": "178b983a067e7e92d6e908d5e12e331a7f00f79b3b96bee24f95976120104c70"
+    },
+    {
+      "path": "data/run/model/compact.onnx",
+      "sha256": "8f2aa2b729754f3b5661238128718fce261a036659656eb4882e0b01aa00ebd8"
+    },
+    {
+      "path": "data/run/model/golden.json",
+      "sha256": "1a9fdd3deff6ece9d57e8ec93bbffe347180266c6bfe0a173320218eacce9076"
+    },
+    {
+      "path": "data/run/model/manifest.json",
+      "sha256": "57218aba89866a7273df6c1fadb36c9ec3cab160a8e3b0c486d9ab2698e91037"
+    },
+    {
+      "path": "data/run/model/model.onnx",
+      "sha256": "af44b3b26f352dce09e98d6c72457963fc6f0bbf6c37189c9cb1a52277875fdb"
+    },
+    {
+      "path": "data/run/model/weights.f32",
+      "sha256": "17dc975da05c1ddfe984cd7cc3b540d072b0bf3b2a66412e19ad8ec6950a1f70"
+    },
+    {
+      "path": "data/run/model/weights.pt",
+      "sha256": "5e480365f9ec7719c979ee7df7b5f78b681d1176e012b2fe492231344ae453aa"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "6d203ee9ba00c9e977cb389a9fad432c46753e1d913c7eea266101e827be12bd"
+    },
+    {
+      "path": "data/train_heads.py",
+      "sha256": "9e655b66f1c93a3e3a2a722f39cbc804d47900502bcd9e40ec973cd7cf7973a5"
+    }
+  ]
+}

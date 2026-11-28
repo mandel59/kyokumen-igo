@@ -294,6 +294,12 @@
       "architecture": "v3",
       "title": "学習データの更新と平面候補の段階評価",
       "path": "v3/2026-11-28-plane-promotion/"
+    },
+    {
+      "id": "v3/2026-11-28-plane-value-teacher",
+      "architecture": "v3",
+      "title": "平面盤の探索勝率を用いた勝敗ヘッドの学習",
+      "path": "v3/2026-11-28-plane-value-teacher/"
     }
   ]
 }

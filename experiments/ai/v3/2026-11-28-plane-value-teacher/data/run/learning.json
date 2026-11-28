@@ -1,0 +1,671 @@
+{
+  "initial": {
+    "overall": {
+      "teacherRMSE": 0.28853288292884827,
+      "teacherCrossEntropy": 0.36891013383865356,
+      "outcomeCrossEntropy": 0.3619919419288635,
+      "outcomeBrier": 0.24059295654296875
+    },
+    "7": {
+      "teacherRMSE": 0.23549695312976837,
+      "teacherCrossEntropy": 0.2519102990627289,
+      "outcomeCrossEntropy": 0.24512404203414917,
+      "outcomeBrier": 0.15231531858444214
+    },
+    "9": {
+      "teacherRMSE": 0.2385319471359253,
+      "teacherCrossEntropy": 0.30289894342422485,
+      "outcomeCrossEntropy": 0.291420578956604,
+      "outcomeBrier": 0.18231169879436493
+    },
+    "11": {
+      "teacherRMSE": 0.37067151069641113,
+      "teacherCrossEntropy": 0.5519211292266846,
+      "outcomeCrossEntropy": 0.5494311451911926,
+      "outcomeBrier": 0.3871518671512604
+    }
+  },
+  "history": {
+    "terminal-only": [
+      {
+        "overall": {
+          "teacherRMSE": 0.28971731662750244,
+          "teacherCrossEntropy": 0.3707234263420105,
+          "outcomeCrossEntropy": 0.36347249150276184,
+          "outcomeBrier": 0.24155262112617493
+        },
+        "7": {
+          "teacherRMSE": 0.2378973662853241,
+          "teacherCrossEntropy": 0.2551564574241638,
+          "outcomeCrossEntropy": 0.24701273441314697,
+          "outcomeBrier": 0.1531010866165161
+        },
+        "9": {
+          "teacherRMSE": 0.24008971452713013,
+          "teacherCrossEntropy": 0.30522674322128296,
+          "outcomeCrossEntropy": 0.293882817029953,
+          "outcomeBrier": 0.1838211566209793
+        },
+        "11": {
+          "teacherRMSE": 0.37090450525283813,
+          "teacherCrossEntropy": 0.5517870187759399,
+          "outcomeCrossEntropy": 0.5495218634605408,
+          "outcomeBrier": 0.38773563504219055
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.29049786925315857,
+          "teacherCrossEntropy": 0.3716426491737366,
+          "outcomeCrossEntropy": 0.3637367784976959,
+          "outcomeBrier": 0.24183350801467896
+        },
+        "7": {
+          "teacherRMSE": 0.23899272084236145,
+          "teacherCrossEntropy": 0.2563706636428833,
+          "outcomeCrossEntropy": 0.2468494474887848,
+          "outcomeBrier": 0.1528211385011673
+        },
+        "9": {
+          "teacherRMSE": 0.24056629836559296,
+          "teacherCrossEntropy": 0.3057757616043091,
+          "outcomeCrossEntropy": 0.29417169094085693,
+          "outcomeBrier": 0.1839970350265503
+        },
+        "11": {
+          "teacherRMSE": 0.3717222213745117,
+          "teacherCrossEntropy": 0.5527814626693726,
+          "outcomeCrossEntropy": 0.5501891374588013,
+          "outcomeBrier": 0.38868236541748047
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.2902749478816986,
+          "teacherCrossEntropy": 0.37129342555999756,
+          "outcomeCrossEntropy": 0.36314138770103455,
+          "outcomeBrier": 0.24131086468696594
+        },
+        "7": {
+          "teacherRMSE": 0.23931409418582916,
+          "teacherCrossEntropy": 0.2568727433681488,
+          "outcomeCrossEntropy": 0.24712926149368286,
+          "outcomeBrier": 0.15283188223838806
+        },
+        "9": {
+          "teacherRMSE": 0.24069036543369293,
+          "teacherCrossEntropy": 0.30613183975219727,
+          "outcomeCrossEntropy": 0.2942101061344147,
+          "outcomeBrier": 0.18380805850028992
+        },
+        "11": {
+          "teacherRMSE": 0.37091174721717834,
+          "teacherCrossEntropy": 0.5508757829666138,
+          "outcomeCrossEntropy": 0.5480847954750061,
+          "outcomeBrier": 0.38729262351989746
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.28876060247421265,
+          "teacherCrossEntropy": 0.36925381422042847,
+          "outcomeCrossEntropy": 0.36182069778442383,
+          "outcomeBrier": 0.24014979600906372
+        },
+        "7": {
+          "teacherRMSE": 0.2388741821050644,
+          "teacherCrossEntropy": 0.256428599357605,
+          "outcomeCrossEntropy": 0.24782636761665344,
+          "outcomeBrier": 0.15342402458190918
+        },
+        "9": {
+          "teacherRMSE": 0.2404177188873291,
+          "teacherCrossEntropy": 0.30601948499679565,
+          "outcomeCrossEntropy": 0.2937511205673218,
+          "outcomeBrier": 0.18325939774513245
+        },
+        "11": {
+          "teacherRMSE": 0.3678130805492401,
+          "teacherCrossEntropy": 0.5453134179115295,
+          "outcomeCrossEntropy": 0.5438845157623291,
+          "outcomeBrier": 0.38376593589782715
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.28974342346191406,
+          "teacherCrossEntropy": 0.3703630864620209,
+          "outcomeCrossEntropy": 0.3619322180747986,
+          "outcomeBrier": 0.24023795127868652
+        },
+        "7": {
+          "teacherRMSE": 0.2410154938697815,
+          "teacherCrossEntropy": 0.25871795415878296,
+          "outcomeCrossEntropy": 0.24819503724575043,
+          "outcomeBrier": 0.15348775684833527
+        },
+        "9": {
+          "teacherRMSE": 0.24165521562099457,
+          "teacherCrossEntropy": 0.30745190382003784,
+          "outcomeCrossEntropy": 0.2943763732910156,
+          "outcomeBrier": 0.18370714783668518
+        },
+        "11": {
+          "teacherRMSE": 0.3679239749908447,
+          "teacherCrossEntropy": 0.5449194312095642,
+          "outcomeCrossEntropy": 0.5432252883911133,
+          "outcomeBrier": 0.3835190236568451
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.28952690958976746,
+          "teacherCrossEntropy": 0.37020543217658997,
+          "outcomeCrossEntropy": 0.362144410610199,
+          "outcomeBrier": 0.24028867483139038
+        },
+        "7": {
+          "teacherRMSE": 0.24160997569561005,
+          "teacherCrossEntropy": 0.2596217095851898,
+          "outcomeCrossEntropy": 0.2490442395210266,
+          "outcomeBrier": 0.15387573838233948
+        },
+        "9": {
+          "teacherRMSE": 0.24207128584384918,
+          "teacherCrossEntropy": 0.30831629037857056,
+          "outcomeCrossEntropy": 0.29529112577438354,
+          "outcomeBrier": 0.18410149216651917
+        },
+        "11": {
+          "teacherRMSE": 0.36674731969833374,
+          "teacherCrossEntropy": 0.5426782965660095,
+          "outcomeCrossEntropy": 0.5420979261398315,
+          "outcomeBrier": 0.3828888237476349
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.2875511050224304,
+          "teacherCrossEntropy": 0.36757466197013855,
+          "outcomeCrossEntropy": 0.3608483672142029,
+          "outcomeBrier": 0.23932726681232452
+        },
+        "7": {
+          "teacherRMSE": 0.23946592211723328,
+          "teacherCrossEntropy": 0.25698715448379517,
+          "outcomeCrossEntropy": 0.24840612709522247,
+          "outcomeBrier": 0.15381500124931335
+        },
+        "9": {
+          "teacherRMSE": 0.24065928161144257,
+          "teacherCrossEntropy": 0.3066657781600952,
+          "outcomeCrossEntropy": 0.2940438389778137,
+          "outcomeBrier": 0.18311560153961182
+        },
+        "11": {
+          "teacherRMSE": 0.36441195011138916,
+          "teacherCrossEntropy": 0.5390709638595581,
+          "outcomeCrossEntropy": 0.5400950312614441,
+          "outcomeBrier": 0.3810511827468872
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.2861574590206146,
+          "teacherCrossEntropy": 0.3658193349838257,
+          "outcomeCrossEntropy": 0.3609405755996704,
+          "outcomeBrier": 0.23938846588134766
+        },
+        "7": {
+          "teacherRMSE": 0.2380710393190384,
+          "teacherCrossEntropy": 0.2552333474159241,
+          "outcomeCrossEntropy": 0.24839584529399872,
+          "outcomeBrier": 0.15411913394927979
+        },
+        "9": {
+          "teacherRMSE": 0.2402532547712326,
+          "teacherCrossEntropy": 0.30618923902511597,
+          "outcomeCrossEntropy": 0.29427963495254517,
+          "outcomeBrier": 0.18336179852485657
+        },
+        "11": {
+          "teacherRMSE": 0.36229658126831055,
+          "teacherCrossEntropy": 0.5360354781150818,
+          "outcomeCrossEntropy": 0.5401462912559509,
+          "outcomeBrier": 0.38068440556526184
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.2871274948120117,
+          "teacherCrossEntropy": 0.36676734685897827,
+          "outcomeCrossEntropy": 0.3600315451622009,
+          "outcomeBrier": 0.23890841007232666
+        },
+        "7": {
+          "teacherRMSE": 0.23842473328113556,
+          "teacherCrossEntropy": 0.25538721680641174,
+          "outcomeCrossEntropy": 0.24679531157016754,
+          "outcomeBrier": 0.15295392274856567
+        },
+        "9": {
+          "teacherRMSE": 0.23976381123065948,
+          "teacherCrossEntropy": 0.30529332160949707,
+          "outcomeCrossEntropy": 0.29250848293304443,
+          "outcomeBrier": 0.1821044385433197
+        },
+        "11": {
+          "teacherRMSE": 0.3646828532218933,
+          "teacherCrossEntropy": 0.5396215915679932,
+          "outcomeCrossEntropy": 0.5407907962799072,
+          "outcomeBrier": 0.3816668689250946
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.2874820828437805,
+          "teacherCrossEntropy": 0.3671397566795349,
+          "outcomeCrossEntropy": 0.35998380184173584,
+          "outcomeBrier": 0.23887723684310913
+        },
+        "7": {
+          "teacherRMSE": 0.2388283759355545,
+          "teacherCrossEntropy": 0.2557067275047302,
+          "outcomeCrossEntropy": 0.2462749034166336,
+          "outcomeBrier": 0.15252047777175903
+        },
+        "9": {
+          "teacherRMSE": 0.23994486033916473,
+          "teacherCrossEntropy": 0.305378794670105,
+          "outcomeCrossEntropy": 0.2922687232494354,
+          "outcomeBrier": 0.18198531866073608
+        },
+        "11": {
+          "teacherRMSE": 0.3651374280452728,
+          "teacherCrossEntropy": 0.5403337478637695,
+          "outcomeCrossEntropy": 0.5414077043533325,
+          "outcomeBrier": 0.3821259140968323
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.28803297877311707,
+          "teacherCrossEntropy": 0.36764878034591675,
+          "outcomeCrossEntropy": 0.35978585481643677,
+          "outcomeBrier": 0.23882509768009186
+        },
+        "7": {
+          "teacherRMSE": 0.23925527930259705,
+          "teacherCrossEntropy": 0.25587815046310425,
+          "outcomeCrossEntropy": 0.24551254510879517,
+          "outcomeBrier": 0.15206816792488098
+        },
+        "9": {
+          "teacherRMSE": 0.2400866150856018,
+          "teacherCrossEntropy": 0.3052460551261902,
+          "outcomeCrossEntropy": 0.2916277050971985,
+          "outcomeBrier": 0.18169145286083221
+        },
+        "11": {
+          "teacherRMSE": 0.36606600880622864,
+          "teacherCrossEntropy": 0.5418221354484558,
+          "outcomeCrossEntropy": 0.5422173142433167,
+          "outcomeBrier": 0.38271564245224
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.28763601183891296,
+          "teacherCrossEntropy": 0.36715400218963623,
+          "outcomeCrossEntropy": 0.35968509316444397,
+          "outcomeBrier": 0.23870830237865448
+        },
+        "7": {
+          "teacherRMSE": 0.23895969986915588,
+          "teacherCrossEntropy": 0.2555442154407501,
+          "outcomeCrossEntropy": 0.24561312794685364,
+          "outcomeBrier": 0.15217740833759308
+        },
+        "9": {
+          "teacherRMSE": 0.23996828496456146,
+          "teacherCrossEntropy": 0.30516740679740906,
+          "outcomeCrossEntropy": 0.2917082905769348,
+          "outcomeBrier": 0.1817171573638916
+        },
+        "11": {
+          "teacherRMSE": 0.36539965867996216,
+          "teacherCrossEntropy": 0.5407503843307495,
+          "outcomeCrossEntropy": 0.5417338013648987,
+          "outcomeBrier": 0.38223037123680115
+        }
+      }
+    ],
+    "teacher-value": [
+      {
+        "overall": {
+          "teacherRMSE": 0.2844890058040619,
+          "teacherCrossEntropy": 0.36462533473968506,
+          "outcomeCrossEntropy": 0.36239302158355713,
+          "outcomeBrier": 0.24031545221805573
+        },
+        "7": {
+          "teacherRMSE": 0.2336602807044983,
+          "teacherCrossEntropy": 0.25125807523727417,
+          "outcomeCrossEntropy": 0.2510412931442261,
+          "outcomeBrier": 0.1565801054239273
+        },
+        "9": {
+          "teacherRMSE": 0.23865783214569092,
+          "teacherCrossEntropy": 0.30460697412490845,
+          "outcomeCrossEntropy": 0.29557719826698303,
+          "outcomeBrier": 0.18465571105480194
+        },
+        "11": {
+          "teacherRMSE": 0.3622806668281555,
+          "teacherCrossEntropy": 0.5380109548568726,
+          "outcomeCrossEntropy": 0.5405605435371399,
+          "outcomeBrier": 0.37971052527427673
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.28071218729019165,
+          "teacherCrossEntropy": 0.36025673151016235,
+          "outcomeCrossEntropy": 0.36118388175964355,
+          "outcomeBrier": 0.23906540870666504
+        },
+        "7": {
+          "teacherRMSE": 0.23020438849925995,
+          "teacherCrossEntropy": 0.2483363151550293,
+          "outcomeCrossEntropy": 0.25423943996429443,
+          "outcomeBrier": 0.1590496301651001
+        },
+        "9": {
+          "teacherRMSE": 0.23779501020908356,
+          "teacherCrossEntropy": 0.30450987815856934,
+          "outcomeCrossEntropy": 0.29702526330947876,
+          "outcomeBrier": 0.18531212210655212
+        },
+        "11": {
+          "teacherRMSE": 0.3561705946922302,
+          "teacherCrossEntropy": 0.5279240608215332,
+          "outcomeCrossEntropy": 0.5322869420051575,
+          "outcomeBrier": 0.3728345036506653
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.27822011709213257,
+          "teacherCrossEntropy": 0.3573562502861023,
+          "outcomeCrossEntropy": 0.3600425720214844,
+          "outcomeBrier": 0.23790457844734192
+        },
+        "7": {
+          "teacherRMSE": 0.22759856283664703,
+          "teacherCrossEntropy": 0.24604053795337677,
+          "outcomeCrossEntropy": 0.2553841471672058,
+          "outcomeBrier": 0.1597495675086975
+        },
+        "9": {
+          "teacherRMSE": 0.2368161827325821,
+          "teacherCrossEntropy": 0.30398738384246826,
+          "outcomeCrossEntropy": 0.2973584234714508,
+          "outcomeBrier": 0.18521025776863098
+        },
+        "11": {
+          "teacherRMSE": 0.35261350870132446,
+          "teacherCrossEntropy": 0.522040843963623,
+          "outcomeCrossEntropy": 0.5273852348327637,
+          "outcomeBrier": 0.36875391006469727
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.27508777379989624,
+          "teacherCrossEntropy": 0.3534175753593445,
+          "outcomeCrossEntropy": 0.3591139018535614,
+          "outcomeBrier": 0.23715965449810028
+        },
+        "7": {
+          "teacherRMSE": 0.22529958188533783,
+          "teacherCrossEntropy": 0.2434440702199936,
+          "outcomeCrossEntropy": 0.25780779123306274,
+          "outcomeBrier": 0.1621522307395935
+        },
+        "9": {
+          "teacherRMSE": 0.2359611690044403,
+          "teacherCrossEntropy": 0.3032646179199219,
+          "outcomeCrossEntropy": 0.2975831627845764,
+          "outcomeBrier": 0.18538197875022888
+        },
+        "11": {
+          "teacherRMSE": 0.3472495675086975,
+          "teacherCrossEntropy": 0.5135440230369568,
+          "outcomeCrossEntropy": 0.5219507813453674,
+          "outcomeBrier": 0.36394473910331726
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.27371713519096375,
+          "teacherCrossEntropy": 0.35161054134368896,
+          "outcomeCrossEntropy": 0.3579545319080353,
+          "outcomeBrier": 0.23623797297477722
+        },
+        "7": {
+          "teacherRMSE": 0.2236836701631546,
+          "teacherCrossEntropy": 0.24160011112689972,
+          "outcomeCrossEntropy": 0.25712499022483826,
+          "outcomeBrier": 0.16175007820129395
+        },
+        "9": {
+          "teacherRMSE": 0.23474468290805817,
+          "teacherCrossEntropy": 0.30192503333091736,
+          "outcomeCrossEntropy": 0.2963913679122925,
+          "outcomeBrier": 0.18437716364860535
+        },
+        "11": {
+          "teacherRMSE": 0.34586670994758606,
+          "teacherCrossEntropy": 0.5113064050674438,
+          "outcomeCrossEntropy": 0.5203472971916199,
+          "outcomeBrier": 0.36258670687675476
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.27278321981430054,
+          "teacherCrossEntropy": 0.3506167232990265,
+          "outcomeCrossEntropy": 0.3579515814781189,
+          "outcomeBrier": 0.23611080646514893
+        },
+        "7": {
+          "teacherRMSE": 0.22309713065624237,
+          "teacherCrossEntropy": 0.24123850464820862,
+          "outcomeCrossEntropy": 0.25807541608810425,
+          "outcomeBrier": 0.1622811257839203
+        },
+        "9": {
+          "teacherRMSE": 0.23492103815078735,
+          "teacherCrossEntropy": 0.3024757206439972,
+          "outcomeCrossEntropy": 0.29735830426216125,
+          "outcomeBrier": 0.1848945915699005
+        },
+        "11": {
+          "teacherRMSE": 0.3439066708087921,
+          "teacherCrossEntropy": 0.5081359148025513,
+          "outcomeCrossEntropy": 0.5184211134910583,
+          "outcomeBrier": 0.361156702041626
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.2711874544620514,
+          "teacherCrossEntropy": 0.3483339548110962,
+          "outcomeCrossEntropy": 0.3573562204837799,
+          "outcomeBrier": 0.23593169450759888
+        },
+        "7": {
+          "teacherRMSE": 0.22133687138557434,
+          "teacherCrossEntropy": 0.23871725797653198,
+          "outcomeCrossEntropy": 0.25820133090019226,
+          "outcomeBrier": 0.16309252381324768
+        },
+        "9": {
+          "teacherRMSE": 0.23417343199253082,
+          "teacherCrossEntropy": 0.3012263774871826,
+          "outcomeCrossEntropy": 0.29664433002471924,
+          "outcomeBrier": 0.18473705649375916
+        },
+        "11": {
+          "teacherRMSE": 0.34176120162010193,
+          "teacherCrossEntropy": 0.5050582885742188,
+          "outcomeCrossEntropy": 0.5172230005264282,
+          "outcomeBrier": 0.3599655032157898
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.270597904920578,
+          "teacherCrossEntropy": 0.34750717878341675,
+          "outcomeCrossEntropy": 0.3569362759590149,
+          "outcomeBrier": 0.23563694953918457
+        },
+        "7": {
+          "teacherRMSE": 0.22042912244796753,
+          "teacherCrossEntropy": 0.23753875494003296,
+          "outcomeCrossEntropy": 0.2575678825378418,
+          "outcomeBrier": 0.16276420652866364
+        },
+        "9": {
+          "teacherRMSE": 0.23375415802001953,
+          "teacherCrossEntropy": 0.3005979359149933,
+          "outcomeCrossEntropy": 0.29612022638320923,
+          "outcomeBrier": 0.18444423377513885
+        },
+        "11": {
+          "teacherRMSE": 0.341232568025589,
+          "teacherCrossEntropy": 0.5043848156929016,
+          "outcomeCrossEntropy": 0.5171207189559937,
+          "outcomeBrier": 0.3597024381160736
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.2698572874069214,
+          "teacherCrossEntropy": 0.3466091454029083,
+          "outcomeCrossEntropy": 0.3554258942604065,
+          "outcomeBrier": 0.23439209163188934
+        },
+        "7": {
+          "teacherRMSE": 0.21902622282505035,
+          "teacherCrossEntropy": 0.236222043633461,
+          "outcomeCrossEntropy": 0.2560110092163086,
+          "outcomeBrier": 0.16150909662246704
+        },
+        "9": {
+          "teacherRMSE": 0.2323068082332611,
+          "teacherCrossEntropy": 0.29907193779945374,
+          "outcomeCrossEntropy": 0.2942796051502228,
+          "outcomeBrier": 0.1827995330095291
+        },
+        "11": {
+          "teacherRMSE": 0.3413648307323456,
+          "teacherCrossEntropy": 0.5045334100723267,
+          "outcomeCrossEntropy": 0.5159870386123657,
+          "outcomeBrier": 0.3588676452636719
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.26958659291267395,
+          "teacherCrossEntropy": 0.34625598788261414,
+          "outcomeCrossEntropy": 0.35555922985076904,
+          "outcomeBrier": 0.23448887467384338
+        },
+        "7": {
+          "teacherRMSE": 0.2187650352716446,
+          "teacherCrossEntropy": 0.2358613908290863,
+          "outcomeCrossEntropy": 0.25604259967803955,
+          "outcomeBrier": 0.16155949234962463
+        },
+        "9": {
+          "teacherRMSE": 0.23236872255802155,
+          "teacherCrossEntropy": 0.29908138513565063,
+          "outcomeCrossEntropy": 0.2944362461566925,
+          "outcomeBrier": 0.18298879265785217
+        },
+        "11": {
+          "teacherRMSE": 0.34084808826446533,
+          "teacherCrossEntropy": 0.5038251876831055,
+          "outcomeCrossEntropy": 0.5161988139152527,
+          "outcomeBrier": 0.35891830921173096
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.2690896987915039,
+          "teacherCrossEntropy": 0.34558576345443726,
+          "outcomeCrossEntropy": 0.35407066345214844,
+          "outcomeBrier": 0.23327729105949402
+        },
+        "7": {
+          "teacherRMSE": 0.21769370138645172,
+          "teacherCrossEntropy": 0.23474663496017456,
+          "outcomeCrossEntropy": 0.2542857825756073,
+          "outcomeBrier": 0.1602395474910736
+        },
+        "9": {
+          "teacherRMSE": 0.23102685809135437,
+          "teacherCrossEntropy": 0.29755979776382446,
+          "outcomeCrossEntropy": 0.2924051284790039,
+          "outcomeBrier": 0.18128365278244019
+        },
+        "11": {
+          "teacherRMSE": 0.34126803278923035,
+          "teacherCrossEntropy": 0.504450798034668,
+          "outcomeCrossEntropy": 0.5155211091041565,
+          "outcomeBrier": 0.35830867290496826
+        }
+      },
+      {
+        "overall": {
+          "teacherRMSE": 0.26894909143447876,
+          "teacherCrossEntropy": 0.34539127349853516,
+          "outcomeCrossEntropy": 0.35423552989959717,
+          "outcomeBrier": 0.23342949151992798
+        },
+        "7": {
+          "teacherRMSE": 0.2176358997821808,
+          "teacherCrossEntropy": 0.23461861908435822,
+          "outcomeCrossEntropy": 0.25470656156539917,
+          "outcomeBrier": 0.16063746809959412
+        },
+        "9": {
+          "teacherRMSE": 0.23122186958789825,
+          "teacherCrossEntropy": 0.29776063561439514,
+          "outcomeCrossEntropy": 0.29278528690338135,
+          "outcomeBrier": 0.18163332343101501
+        },
+        "11": {
+          "teacherRMSE": 0.34084004163742065,
+          "teacherCrossEntropy": 0.5037944912910461,
+          "outcomeCrossEntropy": 0.5152148008346558,
+          "outcomeBrier": 0.3580176532268524
+        }
+      }
+    ]
+  },
+  "trainable": 4867,
+  "changedTensors": [
+    "value.0.weight",
+    "value.0.bias",
+    "value.2.weight",
+    "value.2.bias"
+  ],
+  "labelsRead": 9382,
+  "trainPositions": 6952,
+  "validationPositions": 2395,
+  "originOverlap": 0,
+  "seed": 1630131049,
+  "parameters": 120905
+}

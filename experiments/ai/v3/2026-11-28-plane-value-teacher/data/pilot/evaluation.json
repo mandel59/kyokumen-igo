@@ -1,0 +1,40 @@
+{
+  "base": "2386dfa95ab2da8babd21734bb6e93747f6a3bd1",
+  "variants": [
+    "current-plane",
+    "terminal-only",
+    "teacher-value"
+  ],
+  "candidate": {
+    "path": "experiments/ai/v3/2026-11-28-plane-value-teacher/data/run/model",
+    "sha256": "af44b3b26f352dce09e98d6c72457963fc6f0bbf6c37189c9cb1a52277875fdb"
+  },
+  "baseline": {
+    "path": "dist/models/v3/plane",
+    "sha256": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff"
+  },
+  "pilot": "experiments/ai/v3/2026-11-28-plane-value-teacher/data/pilot",
+  "boards": [
+    "plane7",
+    "plane9",
+    "plane11"
+  ],
+  "visits": 64,
+  "fpu": 1,
+  "wasmSha256": "3ed0381555c915c16a8bf3d83e3f03bd1c16dcc12edb2f7b41f3c9181be2e095",
+  "screen": {
+    "pairsPerBoard": 8,
+    "minOverall": 0.5416666666666666,
+    "minBoard": 0.375
+  },
+  "independent": {
+    "firstSeed": 1472000093,
+    "pairsPerBoard": 108,
+    "interimPairs": 16,
+    "chunkPairs": 4,
+    "minInterim": 0.475,
+    "minBoard": 0.45,
+    "bootstrapSeed": 191352434
+  },
+  "design": "Power target: 5 percentage point gain; approximate planning with 62.5% split pairs per board, common gain and independent openings. One futility-only look at 48 pairs. Final overall stratified paired bootstrap two-sided 95% lower bound strictly above 0.5; each board observed score at least 45%, all games complete. Development scores never enter confirmation. Passing qualifies for product validation, not release."
+}

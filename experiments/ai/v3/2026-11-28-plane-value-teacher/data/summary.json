@@ -1,0 +1,164 @@
+{
+  "baseline": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+  "candidate": "af44b3b26f352dce09e98d6c72457963fc6f0bbf6c37189c9cb1a52277875fdb",
+  "trainingPositions": 6952,
+  "validationPositions": 2395,
+  "originGameOverlap": 0,
+  "trainableParameters": 4867,
+  "totalParameters": 120905,
+  "validation": {
+    "baseline": {
+      "7": {
+        "teacherRMSE": 0.23549695312976837,
+        "teacherCrossEntropy": 0.2519102990627289,
+        "outcomeCrossEntropy": 0.24512404203414917,
+        "outcomeBrier": 0.15231531858444214
+      },
+      "9": {
+        "teacherRMSE": 0.2385319471359253,
+        "teacherCrossEntropy": 0.30289894342422485,
+        "outcomeCrossEntropy": 0.291420578956604,
+        "outcomeBrier": 0.18231169879436493
+      },
+      "11": {
+        "teacherRMSE": 0.37067151069641113,
+        "teacherCrossEntropy": 0.5519211292266846,
+        "outcomeCrossEntropy": 0.5494311451911926,
+        "outcomeBrier": 0.3871518671512604
+      },
+      "overall": {
+        "teacherRMSE": 0.28853288292884827,
+        "teacherCrossEntropy": 0.36891013383865356,
+        "outcomeCrossEntropy": 0.3619919419288635,
+        "outcomeBrier": 0.24059295654296875
+      }
+    },
+    "terminalOnly": {
+      "7": {
+        "teacherRMSE": 0.23895969986915588,
+        "teacherCrossEntropy": 0.2555442154407501,
+        "outcomeCrossEntropy": 0.24561312794685364,
+        "outcomeBrier": 0.15217740833759308
+      },
+      "9": {
+        "teacherRMSE": 0.23996828496456146,
+        "teacherCrossEntropy": 0.30516740679740906,
+        "outcomeCrossEntropy": 0.2917082905769348,
+        "outcomeBrier": 0.1817171573638916
+      },
+      "11": {
+        "teacherRMSE": 0.36539965867996216,
+        "teacherCrossEntropy": 0.5407503843307495,
+        "outcomeCrossEntropy": 0.5417338013648987,
+        "outcomeBrier": 0.38223037123680115
+      },
+      "overall": {
+        "teacherRMSE": 0.28763601183891296,
+        "teacherCrossEntropy": 0.36715400218963623,
+        "outcomeCrossEntropy": 0.35968509316444397,
+        "outcomeBrier": 0.23870830237865448
+      }
+    },
+    "teacherValue": {
+      "7": {
+        "teacherRMSE": 0.2176358997821808,
+        "teacherCrossEntropy": 0.23461861908435822,
+        "outcomeCrossEntropy": 0.25470656156539917,
+        "outcomeBrier": 0.16063746809959412
+      },
+      "9": {
+        "teacherRMSE": 0.23122186958789825,
+        "teacherCrossEntropy": 0.29776063561439514,
+        "outcomeCrossEntropy": 0.29278528690338135,
+        "outcomeBrier": 0.18163332343101501
+      },
+      "11": {
+        "teacherRMSE": 0.34084004163742065,
+        "teacherCrossEntropy": 0.5037944912910461,
+        "outcomeCrossEntropy": 0.5152148008346558,
+        "outcomeBrier": 0.3580176532268524
+      },
+      "overall": {
+        "teacherRMSE": 0.26894909143447876,
+        "teacherCrossEntropy": 0.34539127349853516,
+        "outcomeCrossEntropy": 0.35423552989959717,
+        "outcomeBrier": 0.23342949151992798
+      }
+    }
+  },
+  "pilot": {
+    "games": 48,
+    "completed": 48,
+    "capped": 0,
+    "wins": 23,
+    "draws": 0,
+    "losses": 25,
+    "score": 23,
+    "boards": [
+      {
+        "board": "plane7",
+        "games": 16,
+        "score": 7,
+        "pairScores": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0,
+          0.5
+        ]
+      },
+      {
+        "board": "plane9",
+        "games": 16,
+        "score": 9,
+        "pairScores": [
+          0,
+          0.5,
+          1,
+          0.5,
+          1,
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "board": "plane11",
+        "games": 16,
+        "score": 7,
+        "pairScores": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0,
+          0.5,
+          0.5
+        ]
+      }
+    ],
+    "scoreRate": 0.4791666666666667,
+    "pairedBootstrap": {
+      "seed": 191352434,
+      "iterations": 10000,
+      "unit": "colour-swapped opening pair",
+      "stratifiedByBoard": true,
+      "interval95": [
+        0.3958333333333333,
+        0.5625
+      ]
+    }
+  },
+  "decision": "stop-at-screen",
+  "confirmationGames": 0,
+  "replicatedFiles": [
+    "learning.json",
+    "model/model.onnx",
+    "model/compact.onnx",
+    "model/weights.f32"
+  ]
+}

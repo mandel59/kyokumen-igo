@@ -187,7 +187,14 @@ def dataset_summary(records):
         for source in sorted({r['record']['source'] for r in records})}
 
 
-def loss_terms(logits, wdl, score, ownership, legal, target, outcome, score_target, own_target, mask, policy_weight=None, anchor=None, anchor_weight=0.):
+def teacher_winrate_loss(wdl, winrate):
+    logp = F.log_softmax(wdl, dim=-1)
+    half_draw = logp[:, 1] - math.log(2)
+    return (-winrate * torch.logaddexp(logp[:, 0], half_draw)
+            - (1 - winrate) * torch.logaddexp(logp[:, 2], half_draw))
+
+
+def loss_terms(logits, wdl, score, ownership, legal, target, outcome, score_target, own_target, mask, policy_weight=None, anchor=None, anchor_weight=0., teacher_value=None):
     log_probability = F.log_softmax(logits.masked_fill(~legal,-1e9),-1)
     policy = -(target*log_probability).sum(-1)
     if policy_weight is not None:
@@ -195,6 +202,9 @@ def loss_terms(logits, wdl, score, ownership, legal, target, outcome, score_targ
     if anchor is not None:
         policy = policy+anchor_weight*F.kl_div(log_probability,anchor,reduction='none').sum(-1)
     value = F.cross_entropy(wdl,outcome,reduction='none')
+    if teacher_value is not None:
+        winrate, mix = teacher_value
+        value = torch.lerp(value, teacher_winrate_loss(wdl, winrate), mix)
     points = F.smooth_l1_loss(score,score_target,reduction='none')
     own = (F.cross_entropy(ownership.transpose(1,2),own_target,reduction='none')*mask).sum(1)/mask.sum(1)
     return policy+value+.5*points+.5*own
@@ -245,6 +255,7 @@ class Prepared:
     """Cache feature/target tensors on the training device once, rather than each step."""
     def __init__(self, items, adjacency, device, balance_generations=False):
         self.items, self.count = items, len(items)
+        self.teacher_value = None
         self.auxiliary_policy_weight = 0.
         self.curve_anchor_weight, self.curve_anchor = 0., None
         self.data = {k:torch.stack([r[k] for r in items]).to(device) for k in ('x','mask','global_features','legal','policy','own')}
@@ -275,7 +286,8 @@ class Prepared:
             output = model(*inputs)
         loss = loss_terms(*output,d['legal'],d['policy'],self.outcome[indices],self.score[indices],d['own'],d['mask'].squeeze(-1),
             self.policy_weight[indices],None if self.anchor is None else self.anchor[indices],
-            self.anchor_weight*self.policy_weight[indices] if self.policy_balanced else self.anchor_weight)
+            self.anchor_weight*self.policy_weight[indices] if self.policy_balanced else self.anchor_weight,
+            teacher_value=None if self.teacher_value is None else self.teacher_value[:, indices])
         if self.auxiliary_policy_weight:
             auxiliary_loss = -(d['soft_policy']*F.log_softmax(auxiliary.masked_fill(~d['legal'],-1e9),-1)).sum(-1)
             loss = loss+self.auxiliary_policy_weight*self.policy_weight[indices]*auxiliary_loss
@@ -283,6 +295,32 @@ class Prepared:
             target = {k:v[indices] for k,v in self.curve_anchor.items()}
             loss = loss+self.curve_anchor_weight*self.curve_mask[indices]*curve_retention_loss(output,target,d['legal'],d['mask'].squeeze(-1))
         return loss, output, d
+
+    def configure_teacher_value(self, fraction):
+        if not 0 <= fraction <= 1:
+            raise ValueError('Teacher value mix must be between 0 and 1')
+        self.teacher_value = None
+        if not fraction:
+            return 0
+        rates, mixes = [], []
+        labeled = 0
+        for item in self.items:
+            record = item['record']
+            if 'teacherValue' in record:
+                label = record['teacherValue']
+                rate = label.get('winrate') if isinstance(label, dict) else None
+                if type(rate) not in (int, float) or not 0 <= rate <= 1 or label.get('perspective') != 'side-to-move':
+                    raise ValueError(f"Invalid teacherValue for game {record['gameId']}")
+                rates.append(rate)
+                mixes.append(fraction)
+                labeled += 1
+            else:
+                rates.append(0.)
+                mixes.append(0.)
+        if not labeled:
+            raise ValueError('Teacher value mixing requires labeled training positions')
+        self.teacher_value = torch.tensor([rates, mixes], device=self.indices.device, dtype=torch.float32)
+        return labeled
 
     def configure_soft_policy(self, temperature, weight):
         if not math.isfinite(weight) or weight < 0:
@@ -510,6 +548,8 @@ def main():
     parser.add_argument('--policy-anchor', help='Trusted frozen policy checkpoint used to limit policy drift')
     parser.add_argument('--policy-anchor-weight', type=float, default=0.)
     parser.add_argument('--trainable', choices=('all','value','policy'), default='all', help='Freeze other tensors for value-only or policy/passing-only learning')
+    parser.add_argument('--teacher-value-mix', type=float, default=0.,
+                        help='Fraction of the WDL loss from searched side-to-move winrates on labeled training rows')
     parser.add_argument('--normal-training',action='store_true',help='Exclude certified-loss roots from all training heads')
     parser.add_argument('--normal-selection',action='store_true',help='Use common targets on normal positions, excluding policy anchor, for selection')
     parser.add_argument('--normalize-policy',action='store_true',help='Maintain source policy mass when only a subset is eligible')
@@ -601,6 +641,7 @@ def main():
     scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer,args.epochs,eta_min=args.minimum_learning_rate) if args.cosine else None
     ema = copy.deepcopy(model).eval().requires_grad_(False) if args.ema_decay else None
     prepared_train, prepared_validation = Prepared(train,adjacency,device,args.balance_generations), Prepared(validation,adjacency,device,args.balance_generations)
+    teacher_value_positions = prepared_train.configure_teacher_value(args.teacher_value_mix)
     if args.auxiliary_soft_policy:
         prepared_train.configure_soft_policy(args.auxiliary_policy_temperature,args.auxiliary_policy_weight)
     if args.policy_anchor:
@@ -735,6 +776,7 @@ def main():
             policyAnchorSha256=hashlib.sha256(Path(args.policy_anchor).read_bytes()).hexdigest() if args.policy_anchor else None,policyAnchorWeight=args.policy_anchor_weight,
             curveAnchorSha256=hashlib.sha256(Path(args.curve_anchor).read_bytes()).hexdigest() if args.curve_anchor else None,curveAnchorWeight=args.curve_anchor_weight,
             auxiliarySoftPolicy=auxiliary_metadata,
+            teacherValueMix=args.teacher_value_mix,teacherValuePositions=teacher_value_positions,
             trainable=args.trainable,trainableParameters=sum(p.numel() for p in trainable_parameters),
             normalTraining=args.normal_training,normalSelection=args.normal_selection,normalizePolicy=args.normalize_policy,checkpointEvery=args.checkpoint_every,
             balanceGenerations=args.balance_generations,policySurpriseFraction=args.policy_surprise_fraction,refreshPolicySurprise=args.refresh_policy_surprise,

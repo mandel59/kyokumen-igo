@@ -274,6 +274,8 @@ NodeのcreateNodeInference(directory,{kind:'plane'})も同じ経路とハッシ�
 
 `refresh-plane-targets.mjs PLAN SELFPLAY_PREFIX OUTPUT` は、学習専用の完了済み自己対局から指定数の局面を取り、ローカルのKataGoで再解析する。元の特徴量、合法手、終局から計算した教師ラベルを再生検証し、新しい方策とゲーム単位の分割を出力する。学習前に旧コーパスと照合した件数も記録する。[判定条件・新規データ・実行例](../../experiments/ai/v3/2026-11-28-plane-promotion/README.md)
 
+平面盤の再解析では各局面に手番側の探索勝率 `teacherValue.winrate` も保存する。`train.py --teacher-value-mix 0.75` を指定すると、ラベルのある学習局面の勝敗損失を探索勝率75%と終局結果25%で計算する。旧形式の局面と検証データでは終局結果を使う。既定値は0。[探索勝率を使った比較実験](../../experiments/ai/v3/2026-11-28-plane-value-teacher/README.md)
+
 ## 探索予算の指定
 
 自己対局の `--simulations N` は訪問上限、`--budget-ms N` は各手の考慮時間（ミリ秒）です。両方を指定できます。指定なしは64訪問、時間だけの場合はPUCTで探索します。固定訪問数は比較実験を再現したいときに使います。時間を指定した棋譜には実訪問数・経過時間・終了理由を記録します。再解析では `--low-visits N` と `--high-visits N` で教師の訪問上限（既定128・512）を個別に設定でき、`--budget-ms N` を併用できます。

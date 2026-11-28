@@ -20,7 +20,7 @@ assert.equal(digest(fs.readFileSync(provenance.engine.path)),provenance.engine.s
 assert.equal(digest(fs.readFileSync(join(plan.baseline,'model.onnx'))),plan.modelHash);
 const bytes=fs.readFileSync('dist/ai-v3.wasm'), wasm=digest(bytes);
 const engine=createKataGoAnalysis({exe:provenance.engine.path,model:provenance.model.path,config:plan.teacherConfig,
-  overrides:['forDeterministicTesting=true']});
+  overrides:['forDeterministicTesting=true','reportAnalysisWinratesAs=SIDETOMOVE']});
 async function label(board,seed) {
   const report=read(prefix+board+'.json');
   assert.equal(report.seed,seed);assert.equal(report.model,plan.modelHash);
@@ -48,11 +48,15 @@ async function label(board,seed) {
           assertSameFeatures(r,search.collect(1),size*size);
           const answer=await engine.query(analysisPosition(g),{maxVisits:plan.teacherVisits,analysisPVLen:1});
           assert.equal(answer.rootInfo.visits,plan.teacherVisits);
+          assert.equal(answer.rootInfo.currentPlayer,g.turn===1?'B':'W');
+          const winrate=answer.rootInfo.winrate;
+          assert.ok(Number.isFinite(winrate) && winrate>=0 && winrate<=1);
           const policy=Array.from(analysisPolicy(answer,g));
           labels.push({schemaVersion:1,kind:'plane',size,gameId:id,originGameId:id,positionId:r.positionId,ply:r.ply,toPlay:g.turn,
             x:r.x,global:r.global,legal:r.legal,policy,validationPolicy:policy,wdl:r.wdl,score:r.score,ownership:r.ownership,
             action:r.action,playedAction:r.playedAction,source:'selfplay',decisionReason:r.decisionReason,policyEligible:true,
             replayGeneration:1,teacherModel:plan.teacherHash,generatorModelHash:plan.modelHash,searchHash:wasm,
+            teacherValue:{perspective:'side-to-move',winrate},
             policyOrigin:'katago-edge-visits',targetSearch:{engine:'katago',requestedVisits:plan.teacherVisits,completedVisits:answer.rootInfo.visits}});
         }
         const move=r.action===160?-1:r.action;

@@ -1,0 +1,30 @@
+{
+  "base": "2386dfa95ab2da8babd21734bb6e93747f6a3bd1",
+  "variants": [
+    "current-plane",
+    "terminal-only",
+    "teacher-value"
+  ],
+  "baseline": "dist/models/v3/plane",
+  "baseModel": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+  "training": {
+    "seed": 1630131049,
+    "epochs": 12,
+    "batch": 64,
+    "samplesPerEpoch": 4096,
+    "learningRate": 0.0003,
+    "minimumLearningRate": 0.00003,
+    "emaDecay": 0.98,
+    "teacherFraction": 0.75,
+    "freshFraction": 0.3,
+    "selection": "Last epoch EMA. Freeze every tensor outside the WDL head. Paired hard-outcome control uses exactly the same parent and batches. Archived 512-visit root winrates from 2026-10-27/28 only. Preserve parent train/validation game split."
+  },
+  "evaluationReference": "experiments/ai/v3/2026-11-28-plane-promotion/plan.json",
+  "pilotSeeds": {
+    "plane7": 541680091,
+    "plane9": 2756410913,
+    "plane11": 1195883729
+  },
+  "independentFirstSeed": 1472000093,
+  "decision": "Only the teacher-value arm enters the preregistered three-board pilot and, if it passes, a disjoint confirmation. Terminal-only is a supervised ablation. Use the existing screen, futility and final thresholds; do not deploy based on this study alone."
+}

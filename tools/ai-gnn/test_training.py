@@ -16,6 +16,35 @@ def item(game, kind='torus', size=7, source='teacher', score=0., ply=0):
 
 
 class TrainingTests(unittest.TestCase):
+    def test_teacher_winrates_mix_only_labeled_training_positions(self):
+        torch.set_num_threads(2)
+        rows = [item('black', score=1.), item('white', score=-1.), item('legacy')]
+        rates = [0., 1.]
+        for row, rate in zip(rows, rates):
+            row['record']['teacherValue'] = {'perspective': 'side-to-move', 'winrate': rate}
+        prepared = Prepared(rows, {('torus', 7): torch.eye(160)}, 'cpu')
+        model = GraphNet().eval()
+        hard, output, _ = prepared.forward(model, prepared.indices)
+        self.assertEqual(prepared.configure_teacher_value(.75), 2)
+        mixed, _, _ = prepared.forward(model, prepared.indices)
+        prob = output[1].softmax(-1)
+        expected_score = prob[:, 0] + .5 * prob[:, 1]
+        expected_soft = torch.stack((-(1 - expected_score[0]).log(), -expected_score[1].log()))
+        outcome_loss = torch.nn.functional.cross_entropy(output[1], prepared.outcome, reduction='none')
+        torch.testing.assert_close(mixed[:2], hard[:2] + .75 * (expected_soft - outcome_loss[:2]))
+        self.assertEqual(mixed[2], hard[2])
+        mixed.sum().backward()
+        self.assertTrue(all(torch.isfinite(p.grad).all() for p in model.value.parameters()))
+        self.assertEqual(prepared.configure_teacher_value(0), 0)
+        torch.testing.assert_close(prepared.forward(model, prepared.indices)[0], hard)
+        for bad in (None, {'perspective': 'black', 'winrate': .5},
+                    {'perspective': 'side-to-move', 'winrate': float('nan')}):
+            rows[0]['record']['teacherValue'] = bad
+            with self.assertRaisesRegex(ValueError, 'Invalid teacherValue'):
+                prepared.configure_teacher_value(1)
+        with self.assertRaisesRegex(ValueError, 'labeled training'):
+            Prepared(rows[2:], {('torus', 7): torch.eye(160)}, 'cpu').configure_teacher_value(1)
+
     def test_archived_parent_replay_counts_use_the_parent_training_ids(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "manifest.json.gz"
