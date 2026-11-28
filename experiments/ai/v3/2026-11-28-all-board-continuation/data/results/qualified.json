@@ -1,0 +1,50 @@
+{
+  "visits": 64,
+  "boards": {
+    "sphere3": {
+      "hash": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+      "weights": "experiments/ai/v3/2026-11-28-all-board-continuation/data/results/models/curves/candidate/weights.pt",
+      "evidence": "sphere3/confirm.json"
+    },
+    "sphere4": {
+      "hash": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
+      "weights": "experiments/ai/v3/2026-11-28-sphere4-expert-iteration/data/results/r2/joint/weights.pt",
+      "evidence": "sphere4/screen.json"
+    },
+    "sphere5": {
+      "hash": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+      "weights": "experiments/ai/v3/2026-11-28-all-board-continuation/data/results/models/curves/candidate/weights.pt",
+      "evidence": "sphere5/confirm.json"
+    },
+    "torus7": {
+      "hash": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+      "weights": "experiments/ai/v3/2026-10-29-curve-retention/data/workspace/CompletedQ-r0-model/weights.pt",
+      "evidence": "torus7/confirm.json"
+    },
+    "torus9": {
+      "hash": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+      "weights": "experiments/ai/v3/2026-10-29-curve-retention/data/workspace/CompletedQ-r0-model/weights.pt",
+      "evidence": "torus9/screen.json"
+    },
+    "torus11": {
+      "hash": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+      "weights": "experiments/ai/v3/2026-11-28-all-board-continuation/data/results/models/curves/candidate/weights.pt",
+      "evidence": "torus11/confirm.json"
+    },
+    "plane7": {
+      "hash": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",
+      "weights": "experiments/ai/v3/2026-11-28-all-board-continuation/data/results/models/plane/candidate/weights.pt",
+      "evidence": "plane7/confirm.json"
+    },
+    "plane9": {
+      "hash": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+      "weights": "experiments/ai/v3/2026-10-28-fresh-data-study/data/workspace/NewData-r0-model/weights.pt",
+      "evidence": "plane9/screen.json"
+    },
+    "plane11": {
+      "hash": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",
+      "weights": "experiments/ai/v3/2026-11-28-all-board-continuation/data/results/models/plane/candidate/weights.pt",
+      "evidence": "plane11/confirm.json"
+    }
+  }
+}

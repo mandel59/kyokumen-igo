@@ -330,6 +330,12 @@
       "architecture": "v3",
       "title": "球面4で深い探索を教師にした2世代の学習と独立対局",
       "path": "v3/2026-11-28-sphere4-expert-iteration/"
+    },
+    {
+      "id": "v3/2026-11-28-all-board-continuation",
+      "architecture": "v3",
+      "title": "公開モデルから全9盤種の継続学習",
+      "path": "v3/2026-11-28-all-board-continuation/"
     }
   ]
 }

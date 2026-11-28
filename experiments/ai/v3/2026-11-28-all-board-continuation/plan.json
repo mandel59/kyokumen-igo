@@ -1,0 +1,72 @@
+{
+  "base": "8a78bb5de8c987638dd70aa60697416d4cb27ee0",
+  "variants": [
+    "public",
+    "joint"
+  ],
+  "boards": [
+    "sphere3",
+    "sphere4",
+    "sphere5",
+    "torus7",
+    "torus9",
+    "torus11",
+    "plane7",
+    "plane9",
+    "plane11"
+  ],
+  "groups": {
+    "plane": {
+      "parent": "experiments/ai/v3/2026-10-28-fresh-data-study/data/workspace/NewData-r0-model",
+      "model": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+      "boards": [
+        "plane7",
+        "plane9",
+        "plane11"
+      ]
+    },
+    "curves": {
+      "parent": "experiments/ai/v3/2026-10-29-curve-retention/data/workspace/CompletedQ-r0-model",
+      "model": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+      "boards": [
+        "sphere3",
+        "sphere5",
+        "torus7",
+        "torus9",
+        "torus11"
+      ]
+    },
+    "sphere4": {
+      "parent": "experiments/ai/v3/2026-11-28-sphere4-expert-iteration/data/results/r2/joint",
+      "model": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
+      "boards": [
+        "sphere4"
+      ]
+    }
+  },
+  "wasm": "3ed0381555c915c16a8bf3d83e3f03bd1c16dcc12edb2f7b41f3c9181be2e095",
+  "public": "dist/models/v3",
+  "topologies": "experiments/ai/v3/2026-10-29-curve-retention/data/workspace/topologies.json",
+  "priorReplay": "experiments/ai/v3/2026-11-28-sphere4-expert-iteration/data/results",
+  "games": 40,
+  "komi": 6.5,
+  "expert": 1024,
+  "student": 64,
+  "stride": 4,
+  "collectSeed": 794856113,
+  "trainingSeed": 6398357,
+  "gateSeed": 1625798723,
+  "bootstrapSeed": 42589013,
+  "screenPairs": 24,
+  "confirmPairs": 192,
+  "pairsPerChunk": 4,
+  "alpha": 0.005555555555555556,
+  "epochs": 8,
+  "samplesPerEpoch": 2048,
+  "batch": 64,
+  "lr": 0.00008,
+  "anchor": 0.2,
+  "teacherMix": 0.5,
+  "ema": 0.97,
+  "design": "One candidate per deployed parent. 40 fresh complete games per board; every fifth held out by entire game. Rotate deep roots (1024 visits) every fourth ply, others 64; sample T=.8 through ply 19 after 4 random opening moves. Keep full-budget non-certified decision roots. For sphere4 retain previous 80 games and pinned split, equal fresh vs historical sampling. Multi-board candidates sample boards equally. Last EMA checkpoint. Screen each board on 24 independent colour-swapped opening pairs at 64 visits vs its true production route. Strictly positive screen with no caps advances to a single fixed 192 fresh pairs. Research qualification board by board: all games complete, paired 95% bootstrap lower > .5 and exact one-sided sign p <= .05/9. No change to production."
+}

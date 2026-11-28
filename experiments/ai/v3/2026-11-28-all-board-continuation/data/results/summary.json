@@ -1,0 +1,539 @@
+{
+  "base": "8a78bb5de8c987638dd70aa60697416d4cb27ee0",
+  "games": 360,
+  "trainPositions": 6509,
+  "validationPositions": 1630,
+  "boards": {
+    "sphere3": {
+      "freshValidation": {
+        "policyKL": [
+          1.43562344058311,
+          1.2566501689372045
+        ],
+        "policyTop1": [
+          0.47760416666666666,
+          0.5021577380952381
+        ],
+        "wdlBrier": [
+          0.3658182521360916,
+          0.3724971100224025
+        ]
+      },
+      "games": 40,
+      "trainPositions": 466,
+      "validationPositions": 113,
+      "trainGames": 32,
+      "validationGames": 8,
+      "group": "curves",
+      "validation": {
+        "positions": 113,
+        "policyKL": [
+          1.4442994784464878,
+          1.2641439522262168
+        ],
+        "wdlBrier": [
+          0.35854062780869744,
+          0.36540141147849836
+        ]
+      },
+      "parent": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+      "candidate": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+      "screen": {
+        "games": 48,
+        "completed": 48,
+        "wins": 30,
+        "draws": 0,
+        "losses": 18,
+        "capped": 0,
+        "rate": 0.625,
+        "interval95": [
+          0.4791666666666667,
+          0.75
+        ]
+      },
+      "confirmation": {
+        "games": 384,
+        "completed": 384,
+        "wins": 230,
+        "draws": 0,
+        "losses": 154,
+        "capped": 0,
+        "rate": 0.5989583333333334,
+        "interval95": [
+          0.5520833333333334,
+          0.6458333333333334
+        ]
+      },
+      "oneSidedP": 0.000038285364655241695,
+      "qualified": true
+    },
+    "sphere4": {
+      "freshValidation": {
+        "policyKL": [
+          1.2045846238615312,
+          1.1354195626765753
+        ],
+        "policyTop1": [
+          0.5391589248110986,
+          0.5591948470209339
+        ],
+        "wdlBrier": [
+          0.3426918592105106,
+          0.34005155366872536
+        ]
+      },
+      "games": 40,
+      "trainPositions": 786,
+      "validationPositions": 203,
+      "trainGames": 32,
+      "validationGames": 8,
+      "group": "sphere4",
+      "validation": {
+        "positions": 711,
+        "policyKL": [
+          1.2323687375010988,
+          1.1689326934170623
+        ],
+        "wdlBrier": [
+          0.39956759467574277,
+          0.39466400790315137
+        ]
+      },
+      "parent": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
+      "candidate": "55cf363840a7135e9c0ba7908f7aca5beb461f4bfb1011a5045947fd30826942",
+      "screen": {
+        "games": 48,
+        "completed": 48,
+        "wins": 24,
+        "draws": 0,
+        "losses": 24,
+        "capped": 0,
+        "rate": 0.5,
+        "interval95": [
+          0.3541666666666667,
+          0.6458333333333334
+        ]
+      },
+      "confirmation": null,
+      "oneSidedP": null,
+      "qualified": false
+    },
+    "sphere5": {
+      "freshValidation": {
+        "policyKL": [
+          1.2670557012615549,
+          1.0304132904584669
+        ],
+        "policyTop1": [
+          0.5536170366080507,
+          0.5834160860306749
+        ],
+        "wdlBrier": [
+          0.31014487417358183,
+          0.283802795435258
+        ]
+      },
+      "games": 40,
+      "trainPositions": 1179,
+      "validationPositions": 300,
+      "trainGames": 32,
+      "validationGames": 8,
+      "group": "curves",
+      "validation": {
+        "positions": 300,
+        "policyKL": [
+          1.267998046875,
+          1.0312198893229167
+        ],
+        "wdlBrier": [
+          0.3063696543375651,
+          0.28083719889322917
+        ]
+      },
+      "parent": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+      "candidate": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+      "screen": {
+        "games": 48,
+        "completed": 48,
+        "wins": 31,
+        "draws": 0,
+        "losses": 17,
+        "capped": 0,
+        "rate": 0.6458333333333334,
+        "interval95": [
+          0.5,
+          0.7708333333333334
+        ]
+      },
+      "confirmation": {
+        "games": 384,
+        "completed": 384,
+        "wins": 229,
+        "draws": 0,
+        "losses": 155,
+        "capped": 0,
+        "rate": 0.5963541666666666,
+        "interval95": [
+          0.546875,
+          0.6432291666666666
+        ]
+      },
+      "oneSidedP": 0.00010945488150518314,
+      "qualified": true
+    },
+    "torus7": {
+      "freshValidation": {
+        "policyKL": [
+          1.4695396819155968,
+          1.2912339049500303
+        ],
+        "policyTop1": [
+          0.45616883116883117,
+          0.4967532467532467
+        ],
+        "wdlBrier": [
+          0.2710579267698965,
+          0.26667035703277175
+        ]
+      },
+      "games": 40,
+      "trainPositions": 438,
+      "validationPositions": 109,
+      "trainGames": 32,
+      "validationGames": 8,
+      "group": "curves",
+      "validation": {
+        "positions": 109,
+        "policyKL": [
+          1.4617911522541571,
+          1.2879116513313504
+        ],
+        "wdlBrier": [
+          0.2706536984224932,
+          0.2664182820451369
+        ]
+      },
+      "parent": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+      "candidate": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+      "screen": {
+        "games": 48,
+        "completed": 48,
+        "wins": 25,
+        "draws": 0,
+        "losses": 23,
+        "capped": 0,
+        "rate": 0.5208333333333334,
+        "interval95": [
+          0.4166666666666667,
+          0.625
+        ]
+      },
+      "confirmation": {
+        "games": 384,
+        "completed": 384,
+        "wins": 210,
+        "draws": 0,
+        "losses": 174,
+        "capped": 0,
+        "rate": 0.546875,
+        "interval95": [
+          0.5078125,
+          0.5885416666666666
+        ]
+      },
+      "oneSidedP": 0.016382879549411613,
+      "qualified": false
+    },
+    "torus9": {
+      "freshValidation": {
+        "policyKL": [
+          1.3833336541266608,
+          1.1708345119204797
+        ],
+        "policyTop1": [
+          0.47707353033439986,
+          0.5129627015496581
+        ],
+        "wdlBrier": [
+          0.27238185066343906,
+          0.2820280401924169
+        ]
+      },
+      "games": 40,
+      "trainPositions": 690,
+      "validationPositions": 169,
+      "trainGames": 32,
+      "validationGames": 8,
+      "group": "curves",
+      "validation": {
+        "positions": 169,
+        "policyKL": [
+          1.380907769739275,
+          1.1682422344501202
+        ],
+        "wdlBrier": [
+          0.2721857827090653,
+          0.2812397070890348
+        ]
+      },
+      "parent": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+      "candidate": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+      "screen": {
+        "games": 48,
+        "completed": 48,
+        "wins": 22,
+        "draws": 0,
+        "losses": 26,
+        "capped": 0,
+        "rate": 0.4583333333333333,
+        "interval95": [
+          0.3333333333333333,
+          0.5625
+        ]
+      },
+      "confirmation": null,
+      "oneSidedP": null,
+      "qualified": false
+    },
+    "torus11": {
+      "freshValidation": {
+        "policyKL": [
+          1.2533768551335056,
+          1.0388929296123306
+        ],
+        "policyTop1": [
+          0.5509116031701891,
+          0.5848381882647385
+        ],
+        "wdlBrier": [
+          0.2910680098901822,
+          0.26684394365257363
+        ]
+      },
+      "games": 40,
+      "trainPositions": 971,
+      "validationPositions": 241,
+      "trainGames": 32,
+      "validationGames": 8,
+      "group": "curves",
+      "validation": {
+        "positions": 241,
+        "policyKL": [
+          1.2537832932848159,
+          1.0392513037717195
+        ],
+        "wdlBrier": [
+          0.29309642364375327,
+          0.2676651824064769
+        ]
+      },
+      "parent": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+      "candidate": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+      "screen": {
+        "games": 48,
+        "completed": 48,
+        "wins": 33,
+        "draws": 0,
+        "losses": 15,
+        "capped": 0,
+        "rate": 0.6875,
+        "interval95": [
+          0.5625,
+          0.8125
+        ]
+      },
+      "confirmation": {
+        "games": 384,
+        "completed": 384,
+        "wins": 230,
+        "draws": 0,
+        "losses": 154,
+        "capped": 0,
+        "rate": 0.5989583333333334,
+        "interval95": [
+          0.5494791666666666,
+          0.6458333333333334
+        ]
+      },
+      "oneSidedP": 0.00006611109921373482,
+      "qualified": true
+    },
+    "plane7": {
+      "freshValidation": {
+        "policyKL": [
+          1.6981356885458367,
+          1.4666552662113868
+        ],
+        "policyTop1": [
+          0.3238893459481695,
+          0.41933360756890165
+        ],
+        "wdlBrier": [
+          0.6054895834021407,
+          0.581910344259526
+        ]
+      },
+      "games": 40,
+      "trainPositions": 364,
+      "validationPositions": 100,
+      "trainGames": 32,
+      "validationGames": 8,
+      "group": "plane",
+      "validation": {
+        "positions": 100,
+        "policyKL": [
+          1.6870661926269532,
+          1.4613645935058595
+        ],
+        "wdlBrier": [
+          0.569854736328125,
+          0.5591368865966797
+        ]
+      },
+      "parent": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+      "candidate": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",
+      "screen": {
+        "games": 48,
+        "completed": 48,
+        "wins": 25,
+        "draws": 0,
+        "losses": 23,
+        "capped": 0,
+        "rate": 0.5208333333333334,
+        "interval95": [
+          0.3958333333333333,
+          0.6458333333333334
+        ]
+      },
+      "confirmation": {
+        "games": 384,
+        "completed": 384,
+        "wins": 224,
+        "draws": 0,
+        "losses": 160,
+        "capped": 0,
+        "rate": 0.5833333333333334,
+        "interval95": [
+          0.5390625,
+          0.6276041666666666
+        ]
+      },
+      "oneSidedP": 0.0001564893004185251,
+      "qualified": true
+    },
+    "plane9": {
+      "freshValidation": {
+        "policyKL": [
+          1.8416198047930508,
+          1.475419799029548
+        ],
+        "policyTop1": [
+          0.32290349969125715,
+          0.4396523464458246
+        ],
+        "wdlBrier": [
+          0.37312448732683456,
+          0.3713069962378545
+        ]
+      },
+      "games": 40,
+      "trainPositions": 642,
+      "validationPositions": 159,
+      "trainGames": 32,
+      "validationGames": 8,
+      "group": "plane",
+      "validation": {
+        "positions": 159,
+        "policyKL": [
+          1.85256401397897,
+          1.4838254916592963
+        ],
+        "wdlBrier": [
+          0.3842356939735653,
+          0.38005373013094534
+        ]
+      },
+      "parent": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+      "candidate": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",
+      "screen": {
+        "games": 48,
+        "completed": 48,
+        "wins": 22,
+        "draws": 0,
+        "losses": 26,
+        "capped": 0,
+        "rate": 0.4583333333333333,
+        "interval95": [
+          0.3125,
+          0.6041666666666666
+        ]
+      },
+      "confirmation": null,
+      "oneSidedP": null,
+      "qualified": false
+    },
+    "plane11": {
+      "freshValidation": {
+        "policyKL": [
+          1.9861535632962086,
+          1.6257015928018455
+        ],
+        "policyTop1": [
+          0.3161919784616879,
+          0.4211536629414132
+        ],
+        "wdlBrier": [
+          0.41593842306849177,
+          0.38740681990407294
+        ]
+      },
+      "games": 40,
+      "trainPositions": 973,
+      "validationPositions": 236,
+      "trainGames": 32,
+      "validationGames": 8,
+      "group": "plane",
+      "validation": {
+        "positions": 236,
+        "policyKL": [
+          1.973989454366393,
+          1.6176565137960144
+        ],
+        "wdlBrier": [
+          0.404961440522792,
+          0.37797223107289457
+        ]
+      },
+      "parent": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+      "candidate": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",
+      "screen": {
+        "games": 48,
+        "completed": 48,
+        "wins": 28,
+        "draws": 0,
+        "losses": 20,
+        "capped": 0,
+        "rate": 0.5833333333333334,
+        "interval95": [
+          0.4375,
+          0.7291666666666666
+        ]
+      },
+      "confirmation": {
+        "games": 384,
+        "completed": 384,
+        "wins": 224,
+        "draws": 0,
+        "losses": 160,
+        "capped": 0,
+        "rate": 0.5833333333333334,
+        "interval95": [
+          0.5338541666666666,
+          0.6328125
+        ]
+      },
+      "oneSidedP": 0.0007122480473245592,
+      "qualified": true
+    }
+  }
+}
