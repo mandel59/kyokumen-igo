@@ -324,6 +324,12 @@
       "architecture": "v3",
       "title": "球面4で訪問数と探索のランダム性を増やす",
       "path": "v3/2026-11-28-sphere4-high-visits-noise/"
+    },
+    {
+      "id": "v3/2026-11-28-sphere4-expert-iteration",
+      "architecture": "v3",
+      "title": "球面4で深い探索を教師にした2世代の学習と独立対局",
+      "path": "v3/2026-11-28-sphere4-expert-iteration/"
     }
   ]
 }

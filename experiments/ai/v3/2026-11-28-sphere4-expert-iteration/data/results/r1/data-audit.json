@@ -1,0 +1,5 @@
+{
+  "games": 40,
+  "trainPositions": 1035,
+  "validationPositions": 255
+}

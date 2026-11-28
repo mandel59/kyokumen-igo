@@ -1,0 +1,21 @@
+{
+  "board": "sphere4",
+  "byVisits": {
+    "8": {
+      "model": {
+        "model": "experiments/ai/v3/2026-11-28-sphere4-expert-iteration/data/results/r2/joint",
+        "weights": "experiments/ai/v3/2026-11-28-sphere4-expert-iteration/data/results/r2/joint/weights.pt",
+        "hash": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b"
+      },
+      "evidence": "r2/low-budget.json"
+    },
+    "64": {
+      "model": {
+        "model": "experiments/ai/v3/2026-11-28-sphere4-expert-iteration/data/results/r2/joint",
+        "weights": "experiments/ai/v3/2026-11-28-sphere4-expert-iteration/data/results/r2/joint/weights.pt",
+        "hash": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b"
+      },
+      "evidence": "r2/replication.json"
+    }
+  }
+}

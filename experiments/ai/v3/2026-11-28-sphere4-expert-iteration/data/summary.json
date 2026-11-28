@@ -1,0 +1,294 @@
+{
+  "board": "sphere4",
+  "teacherVisits": 1024,
+  "matchVisits": 64,
+  "original": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+  "primaryChampion": {
+    "model": "dist/models/v3",
+    "weights": "experiments\\ai\\v3\\2026-10-29-curve-retention\\data\\workspace\\CompletedQ-r0-model\\weights.pt",
+    "hash": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af"
+  },
+  "lowBudget": {
+    "visits": 8,
+    "candidate": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
+    "opponent": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+    "independent": {
+      "games": 512,
+      "wins": 300,
+      "losses": 212,
+      "draws": 0,
+      "capped": 0,
+      "rate": 0.5859375,
+      "interval95": [
+        0.544921875,
+        0.626953125
+      ]
+    },
+    "decisive": 122,
+    "sweeps": 83,
+    "oneSidedP": 0.00004203695920387807,
+    "passed": true
+  },
+  "replication": {
+    "visits": 64,
+    "candidate": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
+    "opponent": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+    "independent": {
+      "games": 1536,
+      "wins": 857,
+      "losses": 679,
+      "draws": 0,
+      "capped": 0,
+      "rate": 0.5579427083333334,
+      "interval95": [
+        0.5338541666666666,
+        0.58203125
+      ]
+    },
+    "decisive": 361,
+    "sweeps": 225,
+    "oneSidedP": 0.0000016283458029842125,
+    "passed": true
+  },
+  "qualified": {
+    "board": "sphere4",
+    "byVisits": {
+      "8": {
+        "model": {
+          "model": "experiments/ai/v3/2026-11-28-sphere4-expert-iteration/data/results/r2/joint",
+          "weights": "experiments/ai/v3/2026-11-28-sphere4-expert-iteration/data/results/r2/joint/weights.pt",
+          "hash": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b"
+        },
+        "evidence": "r2/low-budget.json"
+      },
+      "64": {
+        "model": {
+          "model": "experiments/ai/v3/2026-11-28-sphere4-expert-iteration/data/results/r2/joint",
+          "weights": "experiments/ai/v3/2026-11-28-sphere4-expert-iteration/data/results/r2/joint/weights.pt",
+          "hash": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b"
+        },
+        "evidence": "r2/replication.json"
+      }
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "newPositions": {
+        "games": 40,
+        "trainPositions": 1035,
+        "validationPositions": 255
+      },
+      "trainingGames": 32,
+      "validationGames": 8,
+      "trainPositions": 1035,
+      "validationPositions": 255,
+      "arms": {
+        "policy": {
+          "hash": "f1c8724d37d2515311259e86b85917d6f3f046336bd391da9fed9f0c08504e38",
+          "trainableParameters": 4482,
+          "parameters": 120905,
+          "before": {
+            "policyKL": 1.4843582452512254,
+            "policyTop1": 0.4235294117647059,
+            "wdlBrier": 0.46404957490808824,
+            "scoreMAE": 18.771754365808825
+          },
+          "after": {
+            "policyKL": 1.359149050245098,
+            "policyTop1": 0.44313725490196076,
+            "wdlBrier": 0.46404957490808824,
+            "scoreMAE": 18.771754365808825
+          },
+          "screen": {
+            "games": 48,
+            "wins": 26,
+            "losses": 22,
+            "draws": 0,
+            "capped": 0,
+            "rate": 0.5416666666666666,
+            "interval95": [
+              0.3958333333333333,
+              0.6875
+            ]
+          }
+        },
+        "joint": {
+          "hash": "2093633503a15f6abf1c918c06e9db9151d6957eed164413905e9e802e3717e7",
+          "trainableParameters": 120905,
+          "parameters": 120905,
+          "before": {
+            "policyKL": 1.4843582452512254,
+            "policyTop1": 0.4235294117647059,
+            "wdlBrier": 0.46404957490808824,
+            "scoreMAE": 18.771754365808825
+          },
+          "after": {
+            "policyKL": 1.2350791781556372,
+            "policyTop1": 0.4745098039215686,
+            "wdlBrier": 0.444573974609375,
+            "scoreMAE": 18.311927466299018
+          },
+          "screen": {
+            "games": 48,
+            "wins": 24,
+            "losses": 24,
+            "draws": 0,
+            "capped": 0,
+            "rate": 0.5,
+            "interval95": [
+              0.3541666666666667,
+              0.6458333333333334
+            ]
+          }
+        }
+      },
+      "selected": "policy",
+      "interim": {
+        "games": 96,
+        "wins": 49,
+        "losses": 47,
+        "draws": 0,
+        "capped": 0,
+        "rate": 0.5104166666666666,
+        "interval95": [
+          0.4166666666666667,
+          0.6041666666666666
+        ]
+      },
+      "independent": {
+        "games": 384,
+        "wins": 183,
+        "losses": 201,
+        "draws": 0,
+        "capped": 0,
+        "rate": 0.4765625,
+        "interval95": [
+          0.4270833333333333,
+          0.5260416666666666
+        ]
+      },
+      "searchAgreement": {
+        "roots": 255,
+        "parentMatches": 143,
+        "candidateMatches": 143,
+        "changed": 50,
+        "towardExpert": 17,
+        "awayFromExpert": 17
+      },
+      "futility": false,
+      "promoted": false,
+      "champion": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+      "headToOriginal": null
+    },
+    {
+      "round": 2,
+      "newPositions": {
+        "games": 40,
+        "trainPositions": 1045,
+        "validationPositions": 253
+      },
+      "trainingGames": 64,
+      "validationGames": 16,
+      "trainPositions": 2080,
+      "validationPositions": 508,
+      "arms": {
+        "policy": {
+          "hash": "5595effb574ca7a1b5904693616ebe2e0cc382e55bd920b82dfb6b918ffe0fc3",
+          "trainableParameters": 4482,
+          "parameters": 120905,
+          "before": {
+            "policyKL": 1.4862765815314345,
+            "policyTop1": 0.421259842519685,
+            "wdlBrier": 0.44311262115718814,
+            "scoreMAE": 17.634160079355315
+          },
+          "after": {
+            "policyKL": 1.3604390302042322,
+            "policyTop1": 0.44291338582677164,
+            "wdlBrier": 0.44311262115718814,
+            "scoreMAE": 17.634160079355315
+          },
+          "screen": {
+            "games": 48,
+            "wins": 21,
+            "losses": 27,
+            "draws": 0,
+            "capped": 0,
+            "rate": 0.4375,
+            "interval95": [
+              0.2916666666666667,
+              0.5833333333333334
+            ]
+          }
+        },
+        "joint": {
+          "hash": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
+          "trainableParameters": 120905,
+          "parameters": 120905,
+          "before": {
+            "policyKL": 1.4862765815314345,
+            "policyTop1": 0.421259842519685,
+            "wdlBrier": 0.44311262115718814,
+            "scoreMAE": 17.634160079355315
+          },
+          "after": {
+            "policyKL": 1.2461713655727116,
+            "policyTop1": 0.47244094488188976,
+            "wdlBrier": 0.4228937344288263,
+            "scoreMAE": 16.923318697711615
+          },
+          "screen": {
+            "games": 48,
+            "wins": 27,
+            "losses": 21,
+            "draws": 0,
+            "capped": 0,
+            "rate": 0.5625,
+            "interval95": [
+              0.4375,
+              0.6875
+            ]
+          }
+        }
+      },
+      "selected": "joint",
+      "interim": {
+        "games": 96,
+        "wins": 57,
+        "losses": 39,
+        "draws": 0,
+        "capped": 0,
+        "rate": 0.59375,
+        "interval95": [
+          0.5,
+          0.6875
+        ]
+      },
+      "independent": {
+        "games": 384,
+        "wins": 209,
+        "losses": 175,
+        "draws": 0,
+        "capped": 0,
+        "rate": 0.5442708333333334,
+        "interval95": [
+          0.5,
+          0.5885416666666666
+        ]
+      },
+      "searchAgreement": {
+        "roots": 508,
+        "parentMatches": 268,
+        "candidateMatches": 295,
+        "changed": 154,
+        "towardExpert": 69,
+        "awayFromExpert": 42
+      },
+      "futility": false,
+      "promoted": false,
+      "champion": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+      "headToOriginal": null
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "base": "5fe236c99837bfe408ccf3845d7eb6f404cd7a10",
+  "variants": [
+    "champion",
+    "policy",
+    "joint"
+  ],
+  "baseline": "dist/models/v3",
+  "baseModel": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+  "parent": "experiments/ai/v3/2026-10-29-curve-retention/data/workspace/CompletedQ-r0-model",
+  "wasm": "3ed0381555c915c16a8bf3d83e3f03bd1c16dcc12edb2f7b41f3c9181be2e095",
+  "board": "sphere4",
+  "komi": 6.5,
+  "rounds": 2,
+  "games": 40,
+  "expert": 1024,
+  "student": 64,
+  "jobs": 8,
+  "trainingSeed": 231493099,
+  "collectSeed": 172847421,
+  "gateSeed": 176138593,
+  "gatePairsPerChunk": 4,
+  "screenChunks": 6,
+  "confirmChunks": 48,
+  "interimChunks": 12,
+  "minInterim": 0.45,
+  "bootstrapSeed": 129317043,
+  "train": {
+    "epochs": 8,
+    "samples": 2048,
+    "batch": 64,
+    "ema": 0.97,
+    "policyLR": 0.0004,
+    "jointLR": 0.00008,
+    "teacherMix": 0.5,
+    "anchor": 0.2
+  },
+  "design": "Two cumulative expert-iteration rounds. Generate 40 new komi-6.5 sphere4 games per round from four random legal opening moves. Every third ply (rotated offset per game) uses the fixed 1024-visit expert; remaining plies use the current champion at 64. No injected prior noise; sample the search policy at temperature .8 before ply 20 for selfplay only. Train only on completed full-budget, non-certified roots. Mix 80% teacher search policy and 20% clean prior, weighted search Q for a soft value target. Pin every fifth whole game to validation. Two same-size candidates per round initialized from champion: policy heads and joint with output retention. Last EMA, no validation checkpoint hunting. Screen both against champion on identical 24 pairs; highest score then lower held-out policy KL then policy wins tie. Independently test winner even on a weak screen, up to 192 fresh pairs (384 games), futility only below 45% after 48 pairs. Promote within sphere4 research lineage only if independent paired bootstrap two-sided 95% lower bound exceeds 50%. Preserve all fresh data in round 2 even after rejection, never inherit rejected weights. If both promote, test round 2 vs original on another independent 192 pairs with same rules. No release or claim about other boards."
+}

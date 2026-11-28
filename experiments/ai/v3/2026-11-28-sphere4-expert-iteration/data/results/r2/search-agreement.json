@@ -1,0 +1,157 @@
+{
+  "selected": "joint",
+  "counts": {
+    "roots": 508,
+    "parentMatches": 268,
+    "candidateMatches": 295,
+    "changed": 154,
+    "towardExpert": 69,
+    "awayFromExpert": 42
+  },
+  "byGame": [
+    {
+      "game": "sphere4-expert-172847421-1-4",
+      "roots": 34,
+      "parentMatches": 16,
+      "candidateMatches": 13,
+      "changed": 13,
+      "towardExpert": 3,
+      "awayFromExpert": 6
+    },
+    {
+      "game": "sphere4-expert-172847421-1-9",
+      "roots": 29,
+      "parentMatches": 12,
+      "candidateMatches": 15,
+      "changed": 12,
+      "towardExpert": 7,
+      "awayFromExpert": 4
+    },
+    {
+      "game": "sphere4-expert-172847421-1-14",
+      "roots": 32,
+      "parentMatches": 22,
+      "candidateMatches": 23,
+      "changed": 8,
+      "towardExpert": 4,
+      "awayFromExpert": 3
+    },
+    {
+      "game": "sphere4-expert-172847421-1-19",
+      "roots": 31,
+      "parentMatches": 17,
+      "candidateMatches": 17,
+      "changed": 10,
+      "towardExpert": 4,
+      "awayFromExpert": 4
+    },
+    {
+      "game": "sphere4-expert-172847421-1-24",
+      "roots": 32,
+      "parentMatches": 24,
+      "candidateMatches": 24,
+      "changed": 10,
+      "towardExpert": 5,
+      "awayFromExpert": 5
+    },
+    {
+      "game": "sphere4-expert-172847421-1-29",
+      "roots": 34,
+      "parentMatches": 19,
+      "candidateMatches": 20,
+      "changed": 7,
+      "towardExpert": 3,
+      "awayFromExpert": 2
+    },
+    {
+      "game": "sphere4-expert-172847421-1-34",
+      "roots": 32,
+      "parentMatches": 19,
+      "candidateMatches": 22,
+      "changed": 10,
+      "towardExpert": 6,
+      "awayFromExpert": 3
+    },
+    {
+      "game": "sphere4-expert-172847421-1-39",
+      "roots": 31,
+      "parentMatches": 14,
+      "candidateMatches": 15,
+      "changed": 9,
+      "towardExpert": 4,
+      "awayFromExpert": 3
+    },
+    {
+      "game": "sphere4-expert-172847421-2-4",
+      "roots": 31,
+      "parentMatches": 13,
+      "candidateMatches": 18,
+      "changed": 9,
+      "towardExpert": 5,
+      "awayFromExpert": 0
+    },
+    {
+      "game": "sphere4-expert-172847421-2-9",
+      "roots": 30,
+      "parentMatches": 21,
+      "candidateMatches": 24,
+      "changed": 7,
+      "towardExpert": 4,
+      "awayFromExpert": 1
+    },
+    {
+      "game": "sphere4-expert-172847421-2-14",
+      "roots": 32,
+      "parentMatches": 11,
+      "candidateMatches": 18,
+      "changed": 10,
+      "towardExpert": 7,
+      "awayFromExpert": 0
+    },
+    {
+      "game": "sphere4-expert-172847421-2-19",
+      "roots": 34,
+      "parentMatches": 13,
+      "candidateMatches": 15,
+      "changed": 10,
+      "towardExpert": 4,
+      "awayFromExpert": 2
+    },
+    {
+      "game": "sphere4-expert-172847421-2-24",
+      "roots": 31,
+      "parentMatches": 13,
+      "candidateMatches": 13,
+      "changed": 9,
+      "towardExpert": 2,
+      "awayFromExpert": 2
+    },
+    {
+      "game": "sphere4-expert-172847421-2-29",
+      "roots": 32,
+      "parentMatches": 19,
+      "candidateMatches": 21,
+      "changed": 9,
+      "towardExpert": 4,
+      "awayFromExpert": 2
+    },
+    {
+      "game": "sphere4-expert-172847421-2-34",
+      "roots": 30,
+      "parentMatches": 21,
+      "candidateMatches": 21,
+      "changed": 8,
+      "towardExpert": 3,
+      "awayFromExpert": 3
+    },
+    {
+      "game": "sphere4-expert-172847421-2-39",
+      "roots": 33,
+      "parentMatches": 14,
+      "candidateMatches": 16,
+      "changed": 13,
+      "towardExpert": 4,
+      "awayFromExpert": 2
+    }
+  ]
+}

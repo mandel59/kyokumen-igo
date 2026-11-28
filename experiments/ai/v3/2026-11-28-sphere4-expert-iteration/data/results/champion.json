@@ -1,0 +1,10 @@
+{
+  "board": "sphere4",
+  "visits": 64,
+  "champion": {
+    "model": "dist/models/v3",
+    "weights": "experiments\\ai\\v3\\2026-10-29-curve-retention\\data\\workspace\\CompletedQ-r0-model\\weights.pt",
+    "hash": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af"
+  },
+  "original": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af"
+}

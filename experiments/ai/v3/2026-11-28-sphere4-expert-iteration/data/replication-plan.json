@@ -1,0 +1,10 @@
+{
+  "round": 2,
+  "arm": "joint",
+  "model": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
+  "visits": 64,
+  "gateSeed": 301985427,
+  "chunks": 192,
+  "alpha": 0.01,
+  "design": "One independent fixed 768-pair replication motivated by the first 384 games reaching a 50.0% lower bound. Freeze selected weights, comparator, board and budget. New independent seed and openings disjoint from training, model selection, primary match and the 8-visit diagnostic. No interim decisions and no pooling for qualification. Qualify as new sphere4/64 research parent only with complete 1536 games, two-sided paired bootstrap lower bound strictly above 50% and exact one-sided paired sign-test p <= .01. No additional attempts under this plan."
+}

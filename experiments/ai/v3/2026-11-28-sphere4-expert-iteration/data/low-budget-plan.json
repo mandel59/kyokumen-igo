@@ -1,0 +1,9 @@
+{
+  "round": 2,
+  "arm": "joint",
+  "visits": 8,
+  "gateSeed": 91466781,
+  "chunks": 64,
+  "alpha": 0.01,
+  "design": "Supplemental low-compute endpoint fixed before running any 8-visit games. Compare cumulative round-2 joint weights against the original model at 8 visits each using 256 entirely fresh colour-swapped openings. No screening or interim stops. Report two-sided 95% paired bootstrap interval and exact one-sided sign test of swept pairs. Qualify only for sphere4 at 8 visits if complete, lower interval bound > 0.5 and exact p <= 0.01. Separate from the original 64-visit lineage; no phone timing claim."
+}
