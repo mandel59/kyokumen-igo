@@ -1,0 +1,363 @@
+{
+  "baseline": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+  "candidate": "9adf702cba4194a002fb54b58d7c7d270983faa3190c0009564eb2f9a7d395cb",
+  "replicatedModelFiles": [
+    "model.onnx",
+    "compact.onnx",
+    "weights.f32"
+  ],
+  "trainPositions": 288,
+  "validationPositions": 96,
+  "changedParameters": 4482,
+  "initialValidation": {
+    "loss": 2.8019304275512695,
+    "unweightedLoss": 2.8019304275512695,
+    "policyTop1": 0.6145833333333334,
+    "policyTop5": 0.9270833333333334,
+    "policyKL": 1.3092624346415203,
+    "wdlAccuracy": 0.4895833333333333,
+    "wdlBrier": 0.47315557797749835,
+    "wdlCE": 0.6478212277094523,
+    "scoreMAE": 28.614402770996094,
+    "ownershipAccuracy": 0.747449000676473,
+    "passRecall": 0.5,
+    "passPrecision": 0.5,
+    "positions": 96,
+    "policyPositions": 96
+  },
+  "validation": {
+    "loss": 2.726106882095337,
+    "unweightedLoss": 2.7261069615681968,
+    "policyTop1": 0.6041666666666666,
+    "policyTop5": 0.9375,
+    "policyKL": 1.233439048131307,
+    "wdlAccuracy": 0.4895833333333333,
+    "wdlBrier": 0.47315557797749835,
+    "wdlCE": 0.6478212277094523,
+    "scoreMAE": 28.614402770996094,
+    "ownershipAccuracy": 0.747449000676473,
+    "passRecall": 0.5,
+    "passPrecision": 0.25,
+    "positions": 96,
+    "policyPositions": 96
+  },
+  "diagnostic": {
+    "total": {
+      "positions": 384,
+      "changed": 126,
+      "unvisited": 0
+    },
+    "thirds": [
+      {
+        "positions": 128,
+        "changed": 58,
+        "unvisited": 0
+      },
+      {
+        "positions": 128,
+        "changed": 33,
+        "unvisited": 0
+      },
+      {
+        "positions": 128,
+        "changed": 35,
+        "unvisited": 0
+      }
+    ],
+    "wide": {
+      "positions": 96,
+      "differentFromDeep": 35,
+      "notVisitedAt64": 4,
+      "priorBelowTop8": 5
+    }
+  },
+  "equalBudget": {
+    "pilot": {
+      "fresh-policy": {
+        "games": 48,
+        "completed": 48,
+        "capped": 0,
+        "wins": 21,
+        "draws": 0,
+        "losses": 27,
+        "score": 21,
+        "boards": [
+          {
+            "board": "sphere4",
+            "games": 48,
+            "score": 21,
+            "pairScores": [
+              0,
+              0.5,
+              0,
+              0,
+              0,
+              0,
+              0.5,
+              0.5,
+              0,
+              0.5,
+              0.5,
+              1,
+              0,
+              0.5,
+              0.5,
+              0.5,
+              0.5,
+              1,
+              0,
+              1,
+              1,
+              0.5,
+              0.5,
+              1
+            ]
+          }
+        ],
+        "scoreRate": 0.4375,
+        "pairedBootstrap": {
+          "seed": 95213823,
+          "iterations": 10000,
+          "unit": "colour-swapped opening pair",
+          "stratifiedByBoard": true,
+          "interval95": [
+            0.2916666666666667,
+            0.5833333333333334
+          ]
+        }
+      },
+      "reduced-fpu": {
+        "games": 48,
+        "completed": 48,
+        "capped": 0,
+        "wins": 30,
+        "draws": 0,
+        "losses": 18,
+        "score": 30,
+        "boards": [
+          {
+            "board": "sphere4",
+            "games": 48,
+            "score": 30,
+            "pairScores": [
+              1,
+              1,
+              0.5,
+              0.5,
+              0.5,
+              0.5,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5,
+              0.5,
+              0,
+              0.5,
+              1,
+              0.5,
+              1,
+              0.5,
+              1,
+              1,
+              0.5,
+              1,
+              1
+            ]
+          }
+        ],
+        "scoreRate": 0.625,
+        "pairedBootstrap": {
+          "seed": 95213823,
+          "iterations": 10000,
+          "unit": "colour-swapped opening pair",
+          "stratifiedByBoard": true,
+          "interval95": [
+            0.4791666666666667,
+            0.7708333333333334
+          ]
+        }
+      }
+    },
+    "selected": "reduced-fpu",
+    "independent": {
+      "games": 128,
+      "completed": 128,
+      "capped": 0,
+      "wins": 61,
+      "draws": 0,
+      "losses": 67,
+      "score": 61,
+      "boards": [
+        {
+          "board": "sphere4",
+          "games": 128,
+          "score": 61,
+          "pairScores": [
+            0,
+            1,
+            0,
+            0.5,
+            0.5,
+            0,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            1,
+            0,
+            0,
+            0.5,
+            1,
+            0,
+            1,
+            0.5,
+            0.5,
+            0.5,
+            1,
+            0,
+            0.5,
+            1,
+            0,
+            0,
+            1,
+            0.5,
+            0.5,
+            0.5,
+            0,
+            0.5,
+            1,
+            0.5,
+            0.5,
+            0,
+            0,
+            0.5,
+            0.5,
+            0.5,
+            1,
+            0.5,
+            0.5,
+            0.5,
+            0,
+            1,
+            1,
+            0,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0,
+            0.5,
+            0.5,
+            1,
+            0,
+            0.5,
+            1,
+            1,
+            0.5,
+            0.5,
+            0
+          ]
+        }
+      ],
+      "scoreRate": 0.4765625,
+      "pairedBootstrap": {
+        "seed": 95213823,
+        "iterations": 10000,
+        "unit": "colour-swapped opening pair",
+        "stratifiedByBoard": true,
+        "interval95": [
+          0.390625,
+          0.5625
+        ]
+      }
+    },
+    "eligibleForProductValidation": false
+  },
+  "doubleBudget": {
+    "games": 64,
+    "completed": 64,
+    "capped": 0,
+    "wins": 31,
+    "draws": 0,
+    "losses": 33,
+    "score": 31,
+    "boards": [
+      {
+        "board": "sphere4",
+        "games": 64,
+        "score": 31,
+        "pairScores": [
+          0,
+          0.5,
+          0.5,
+          1,
+          1,
+          0.5,
+          0,
+          0.5,
+          0.5,
+          0,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0.5,
+          0,
+          0.5,
+          0.5,
+          0,
+          0.5,
+          0.5,
+          0,
+          0.5,
+          1,
+          0.5,
+          1,
+          0.5,
+          0.5,
+          0,
+          0.5,
+          1
+        ]
+      }
+    ],
+    "scoreRate": 0.484375,
+    "pairedBootstrap": {
+      "seed": 95213823,
+      "iterations": 10000,
+      "unit": "colour-swapped opening pair",
+      "stratifiedByBoard": true,
+      "interval95": [
+        0.375,
+        0.59375
+      ]
+    }
+  },
+  "latency": {
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor",
+    "threads": 1,
+    "positions": 24,
+    "stats": {
+      "current": {
+        "calls": 72,
+        "p50": 27.84979999999996,
+        "p95": 31.38810000000001
+      },
+      "reduced-fpu": {
+        "calls": 72,
+        "p50": 27.68040000000019,
+        "p95": 31.1841000000004
+      },
+      "double-budget": {
+        "calls": 72,
+        "p50": 54.947799999999916,
+        "p95": 63.088500000000295
+      }
+    }
+  },
+  "decision": "retain-current-settings"
+}

@@ -1,0 +1,22 @@
+{
+  "trainGames": [
+    "selfplay-b0d6a8fc3b98-160021431-sphere4-0",
+    "selfplay-b0d6a8fc3b98-160021431-sphere4-1",
+    "selfplay-b0d6a8fc3b98-160021431-sphere4-2",
+    "selfplay-b0d6a8fc3b98-160021431-sphere4-3",
+    "selfplay-b0d6a8fc3b98-160021431-sphere4-5",
+    "selfplay-b0d6a8fc3b98-160021431-sphere4-6",
+    "selfplay-b0d6a8fc3b98-317034761-sphere4-0",
+    "selfplay-b0d6a8fc3b98-317034761-sphere4-1",
+    "selfplay-b0d6a8fc3b98-317034761-sphere4-2",
+    "selfplay-b0d6a8fc3b98-317034761-sphere4-3",
+    "selfplay-b0d6a8fc3b98-317034761-sphere4-5",
+    "selfplay-b0d6a8fc3b98-317034761-sphere4-6"
+  ],
+  "validationGames": [
+    "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+    "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+    "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+    "selfplay-b0d6a8fc3b98-317034761-sphere4-7"
+  ]
+}

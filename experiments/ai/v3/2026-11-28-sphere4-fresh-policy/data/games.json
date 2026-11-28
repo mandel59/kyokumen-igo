@@ -1,0 +1,4144 @@
+[
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-160021431-sphere4-0",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 0
+    },
+    "moves": [
+      63,
+      37,
+      67,
+      93,
+      81,
+      53,
+      62,
+      52,
+      61,
+      36,
+      72,
+      94,
+      77,
+      38,
+      84,
+      51,
+      10,
+      74,
+      11,
+      56,
+      47,
+      35,
+      87,
+      40,
+      88,
+      55,
+      60,
+      83,
+      64,
+      73,
+      68,
+      69,
+      23,
+      86,
+      42,
+      43,
+      41,
+      45,
+      75,
+      46,
+      76,
+      3,
+      95,
+      92,
+      96,
+      97,
+      39,
+      44,
+      6,
+      33,
+      1,
+      8,
+      59,
+      54,
+      18,
+      13,
+      19,
+      14,
+      78,
+      30,
+      91,
+      28,
+      27,
+      80,
+      90,
+      89,
+      32,
+      34,
+      31,
+      25,
+      79,
+      26,
+      0,
+      58,
+      50,
+      57,
+      2,
+      12,
+      17,
+      48,
+      49,
+      5,
+      7,
+      21,
+      66,
+      20,
+      65,
+      15,
+      82,
+      29,
+      16,
+      24,
+      22,
+      9,
+      70,
+      62,
+      20,
+      96,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": -16,
+    "validation": false,
+    "selected": [
+      {
+        "ply": 2,
+        "seed": 1206617558,
+        "features": "b51f173f2dc3b686e25f015466d0add7ce3cf940ce4efc2c87704348d4469022",
+        "phase": 0
+      },
+      {
+        "ply": 6,
+        "seed": 1634426546,
+        "features": "ae22ac8862be9a30cdbde00fd209e87a0cc77243fb6a9e509c7d6d61781ade0f",
+        "phase": 0
+      },
+      {
+        "ply": 10,
+        "seed": 2752979061,
+        "features": "7cb106e94f905937727a6a0ad1e352e3a26a5c5d8cc96df1cf7a45cceea53a08",
+        "phase": 0
+      },
+      {
+        "ply": 14,
+        "seed": 2324288335,
+        "features": "4f2f8858f01bb45ef226316c7b9b81bbfe1ce09dd8e2e737aeffd1a12ff54c4b",
+        "phase": 0
+      },
+      {
+        "ply": 19,
+        "seed": 2827084913,
+        "features": "8b9253752bfcaa8c67178becb87c7b15e1ef8e1ea210a16c23b2871b3f6bada3",
+        "phase": 0
+      },
+      {
+        "ply": 23,
+        "seed": 491512782,
+        "features": "fec6d6605973064edb51fa93e280e1dc8848f672a9e89ebfcd0792606dbf8904",
+        "phase": 0
+      },
+      {
+        "ply": 27,
+        "seed": 442526882,
+        "features": "495420f311f7d6e35a5887b59461b4448c34ae23d2e9867d9880fd5cdd4fe693",
+        "phase": 0
+      },
+      {
+        "ply": 31,
+        "seed": 1506385031,
+        "features": "12e75411a62c9a70a9ddf43a109715526ecf5c6def74a34fed5a4c3b4ad2a00f",
+        "phase": 0
+      },
+      {
+        "ply": 36,
+        "seed": 1967296391,
+        "features": "60743d104218c3f9f11501b41a194199f4d8cecccfea6a148b823caaa330ea27",
+        "phase": 1
+      },
+      {
+        "ply": 40,
+        "seed": 105421000,
+        "features": "505b4d1a4cb58f6febc45b48bec81db463020344a1f808af46e231e817533044",
+        "phase": 1
+      },
+      {
+        "ply": 44,
+        "seed": 4147846272,
+        "features": "6fd2c620b673878e9355ba00b9fefa486c62291614e6643fca6917318311525c",
+        "phase": 1
+      },
+      {
+        "ply": 48,
+        "seed": 23174633,
+        "features": "01bb7a54f33a8be4c3818019823215937105e42307eb4a06e58f4afa9770a791",
+        "phase": 1
+      },
+      {
+        "ply": 52,
+        "seed": 467649034,
+        "features": "7d49ebea98b27415350ae1e24825f35b8e8ddd9955d38935d59483124e6ab625",
+        "phase": 1
+      },
+      {
+        "ply": 56,
+        "seed": 3776310813,
+        "features": "f9df0f0d7e53c0179d745be912cb789b1ad606dddc3ebe2f0577ad7433b8aff3",
+        "phase": 1
+      },
+      {
+        "ply": 60,
+        "seed": 1735444434,
+        "features": "c3e6d2345bc86afa8bacc9437e84881d96e7b6dde7c0b4ec716184630d26c439",
+        "phase": 1
+      },
+      {
+        "ply": 64,
+        "seed": 92622553,
+        "features": "f4e0151620de4e35e3cf929f4beb19b8b4bf03cb12504b1e23967cf52d515385",
+        "phase": 1
+      },
+      {
+        "ply": 69,
+        "seed": 2331606709,
+        "features": "3724146163b6f1b0ee441811cd9b3630eb2826b3cc7ec229ff968bc4cd745746",
+        "phase": 2
+      },
+      {
+        "ply": 73,
+        "seed": 537591721,
+        "features": "f9f7a9919832c3272dbd82f6e3d0af647d1d9506df517a82f46576a9405c0276",
+        "phase": 2
+      },
+      {
+        "ply": 77,
+        "seed": 62911665,
+        "features": "ccc9987478567ad0646b4f88b521733a47798ae438a3b5d5bf7887787c9cefe1",
+        "phase": 2
+      },
+      {
+        "ply": 81,
+        "seed": 1087584337,
+        "features": "111eb3d43c27586874e26bd9833760649249f6e610d511fafe257fc64b5a02a3",
+        "phase": 2
+      },
+      {
+        "ply": 85,
+        "seed": 133725267,
+        "features": "032ccb76b84985306f47a77635985de13dc065a33d64f9a9e5763ec9e9c016b0",
+        "phase": 2
+      },
+      {
+        "ply": 89,
+        "seed": 2597033910,
+        "features": "fc9ceaac2cf0d78733d79fabc566fb25b5c056005c404d5c562dd2a9359107c1",
+        "phase": 2
+      },
+      {
+        "ply": 93,
+        "seed": 3779437657,
+        "features": "8b7889158bbb1b5f0df3a2f430085007db76a9a588456c4764531ea474b17c94",
+        "phase": 2
+      },
+      {
+        "ply": 97,
+        "seed": 2601900407,
+        "features": "f9e67f1bd74bda33b4edb955740db3c0c3a40e84b1b7164f38dc17142f04502e",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-160021431-sphere4-1",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 3.5
+    },
+    "moves": [
+      96,
+      72,
+      84,
+      12,
+      62,
+      37,
+      93,
+      32,
+      85,
+      11,
+      57,
+      73,
+      90,
+      10,
+      52,
+      27,
+      83,
+      74,
+      39,
+      42,
+      38,
+      43,
+      44,
+      28,
+      63,
+      13,
+      14,
+      8,
+      70,
+      9,
+      71,
+      89,
+      19,
+      92,
+      18,
+      17,
+      23,
+      22,
+      68,
+      67,
+      66,
+      94,
+      2,
+      95,
+      64,
+      59,
+      21,
+      41,
+      76,
+      40,
+      77,
+      78,
+      3,
+      88,
+      87,
+      35,
+      47,
+      48,
+      61,
+      26,
+      60,
+      81,
+      80,
+      82,
+      5,
+      6,
+      1,
+      69,
+      34,
+      58,
+      16,
+      53,
+      15,
+      65,
+      30,
+      97,
+      86,
+      75,
+      29,
+      46,
+      31,
+      4,
+      49,
+      33,
+      79,
+      50,
+      51,
+      20,
+      36,
+      25,
+      7,
+      55,
+      24,
+      91,
+      0,
+      56,
+      86,
+      83,
+      2,
+      87,
+      52,
+      60,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": -64.5,
+    "validation": false,
+    "selected": [
+      {
+        "ply": 2,
+        "seed": 3689551643,
+        "features": "35152bae77f8c152b265cd84574e06d2fb62e06c5a7dfaf81812b214f38995de",
+        "phase": 0
+      },
+      {
+        "ply": 6,
+        "seed": 2499749292,
+        "features": "dd8921358206ef36ac641b78de5f02b05a25eb34270750cde259c942919eb8d1",
+        "phase": 0
+      },
+      {
+        "ply": 10,
+        "seed": 2059750807,
+        "features": "549554c3ace5a76058af670c405de7d83ed3b549e931f3992b3efe667f5f92a5",
+        "phase": 0
+      },
+      {
+        "ply": 15,
+        "seed": 1302078236,
+        "features": "d7ae375bb02e8c2cffa0c2e369b11eb96499b38729be5d9bbade06652db2e143",
+        "phase": 0
+      },
+      {
+        "ply": 19,
+        "seed": 2075603649,
+        "features": "48208d7acdd0c18a54fbd3adc207f62a0993d96037f9c7a7da9595baf1ae9a98",
+        "phase": 0
+      },
+      {
+        "ply": 24,
+        "seed": 1635306155,
+        "features": "5342200512ab8aea3dbc7500336333db117e1f6410040bc619c4090a68af9418",
+        "phase": 0
+      },
+      {
+        "ply": 28,
+        "seed": 1533742974,
+        "features": "fdb4fe7983ad245a5fc0acc8ec9b4056cf8352dc62b1d7f094aa74a27a8a5829",
+        "phase": 0
+      },
+      {
+        "ply": 32,
+        "seed": 3619808636,
+        "features": "c54498d6da872b8a648691e1e56498727fdc1d5b96ba5a769078a597c2c9da3c",
+        "phase": 0
+      },
+      {
+        "ply": 37,
+        "seed": 318111818,
+        "features": "2dfa1bfba867f26203a060ee7b8610abd433a5d3bb50018402daf9d4eb6072b4",
+        "phase": 1
+      },
+      {
+        "ply": 41,
+        "seed": 1635837723,
+        "features": "2c5250d599212612b8c87360b0b64bdce6edbaf609bec0f7de781553717e04eb",
+        "phase": 1
+      },
+      {
+        "ply": 45,
+        "seed": 3713394150,
+        "features": "18468465e921bdce8650ef5aff6916f677bfb07495d924d164ddccc1a6765fbd",
+        "phase": 1
+      },
+      {
+        "ply": 50,
+        "seed": 139965880,
+        "features": "b8c78696088da952e99f901ebbde4e257e4a52b353ae40f0c810755e673bb3c0",
+        "phase": 1
+      },
+      {
+        "ply": 54,
+        "seed": 412277809,
+        "features": "0fefa0551d6a412991b15679d426981dcac022dcf46b10585e9e965f2e6e5991",
+        "phase": 1
+      },
+      {
+        "ply": 59,
+        "seed": 2952915568,
+        "features": "b1fbf7d44f2f072ece1a31313f802c96f84fa0de89f7e19c0bfa836010f939a0",
+        "phase": 1
+      },
+      {
+        "ply": 63,
+        "seed": 1115561351,
+        "features": "280107c79066bd6598dd9902610457d79a739cc4b4043b98cb36cbce1745d1fe",
+        "phase": 1
+      },
+      {
+        "ply": 67,
+        "seed": 4055543947,
+        "features": "1751ef2333edbf0d6687207628f118949738fcff52bff56037e17a0163dc573c",
+        "phase": 1
+      },
+      {
+        "ply": 72,
+        "seed": 3167764943,
+        "features": "f8e32d1b38ae55782544f19f2691301475e8b2820dcd16e3a96aec054fa0c895",
+        "phase": 2
+      },
+      {
+        "ply": 76,
+        "seed": 2126523428,
+        "features": "ec24eecd7c46cf663bcd7e80f95e08cd02900c352416c4a0aca49a3f0c7b5573",
+        "phase": 2
+      },
+      {
+        "ply": 80,
+        "seed": 145134746,
+        "features": "bd47e45a1a0df9ffa9d4cb96e38ed154dc5181bc74e56a94bd18043d1f118a88",
+        "phase": 2
+      },
+      {
+        "ply": 84,
+        "seed": 4084962417,
+        "features": "c0eed1bb3ae93fc90f1fc85442484a5cad9c6d7ff2cb218b00795ec77be5b91d",
+        "phase": 2
+      },
+      {
+        "ply": 88,
+        "seed": 807644790,
+        "features": "fbfde0b25b4af266b0abf29c435018cd66b1dea523817206268c200350ac6b11",
+        "phase": 2
+      },
+      {
+        "ply": 92,
+        "seed": 3291499163,
+        "features": "abf75b7b90f454a4478db98e4fcb039b1539cfa2997567800598f4c598b0a634",
+        "phase": 2
+      },
+      {
+        "ply": 96,
+        "seed": 3811917321,
+        "features": "8b34dbea01d1139f01ddf19eed4a529255d5a84bfa365dbbc3503a549f8134a2",
+        "phase": 2
+      },
+      {
+        "ply": 100,
+        "seed": 699277556,
+        "features": "cf3d0b6e5bea57e7bbae08136458cac874f66e4dd5aabb054dfe2646e0f98008",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-160021431-sphere4-2",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 6.5
+    },
+    "moves": [
+      72,
+      89,
+      56,
+      37,
+      12,
+      81,
+      71,
+      84,
+      57,
+      92,
+      13,
+      42,
+      14,
+      90,
+      70,
+      85,
+      58,
+      91,
+      73,
+      19,
+      11,
+      10,
+      74,
+      18,
+      94,
+      32,
+      55,
+      27,
+      83,
+      9,
+      8,
+      17,
+      16,
+      5,
+      6,
+      22,
+      21,
+      67,
+      66,
+      47,
+      59,
+      95,
+      64,
+      77,
+      78,
+      48,
+      97,
+      62,
+      44,
+      61,
+      60,
+      87,
+      86,
+      35,
+      30,
+      54,
+      53,
+      34,
+      75,
+      15,
+      39,
+      40,
+      68,
+      31,
+      23,
+      63,
+      29,
+      38,
+      3,
+      0,
+      1,
+      50,
+      28,
+      33,
+      88,
+      51,
+      52,
+      49,
+      93,
+      96,
+      65,
+      41,
+      76,
+      69,
+      82,
+      79,
+      46,
+      20,
+      80,
+      26,
+      24,
+      43,
+      25,
+      4,
+      45,
+      -1,
+      36,
+      32,
+      31,
+      37,
+      38,
+      42,
+      33,
+      47,
+      48,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": 62.5,
+    "validation": false,
+    "selected": [
+      {
+        "ply": 2,
+        "seed": 39092649,
+        "features": "f06c43cf5d9748e7922f3b17d6606c26c56938f3fe920d8d1e72eed848ab8211",
+        "phase": 0
+      },
+      {
+        "ply": 6,
+        "seed": 2348406006,
+        "features": "9aadb86893a0569b7f14e6cc19216bb07af3f12ecd03f863ebeff6e8734f59f8",
+        "phase": 0
+      },
+      {
+        "ply": 11,
+        "seed": 1058936939,
+        "features": "fb2f50be343f4451c1952abe24ad6afc2da9dfbf121ca72b2e554a765d064945",
+        "phase": 0
+      },
+      {
+        "ply": 15,
+        "seed": 116475816,
+        "features": "c76189037b9aa11a5325f8bae2ad68b18df0f404ead15f741fb7af74741cedee",
+        "phase": 0
+      },
+      {
+        "ply": 20,
+        "seed": 2140400929,
+        "features": "b9bf2b5074b8161332dda25f95845943f665b45bdf5a7f0977eb6d2b814629f2",
+        "phase": 0
+      },
+      {
+        "ply": 24,
+        "seed": 2283666048,
+        "features": "439c0607c42a6e4d39b3da32798997fbb5b494a4f902cea4d365a589df81d4c9",
+        "phase": 0
+      },
+      {
+        "ply": 29,
+        "seed": 467297749,
+        "features": "672d0aafc6f9da0f9719e9c76d0e552998890b4e531e2b2c8229a7f90b290690",
+        "phase": 0
+      },
+      {
+        "ply": 33,
+        "seed": 3444963038,
+        "features": "d5771d59065f68ec5e3a1fcb4fdef0b8464439a6c6fe5de61b3e7e956b2b62a1",
+        "phase": 0
+      },
+      {
+        "ply": 38,
+        "seed": 858404910,
+        "features": "ba55526bf2b887ed191552f161297a08ca48a41faf7fcf8aef5ca8eb9b313077",
+        "phase": 1
+      },
+      {
+        "ply": 42,
+        "seed": 22066444,
+        "features": "38e2f31215a78d0a78e71dfa4d8350aa79a2c494dd5c213ea9bf732d11b90c0d",
+        "phase": 1
+      },
+      {
+        "ply": 47,
+        "seed": 1098296148,
+        "features": "d825f6d757cf340ba28f11f3668771278ea17bfad13a7d2fb37aecd6da864889",
+        "phase": 1
+      },
+      {
+        "ply": 51,
+        "seed": 2274655246,
+        "features": "cf00d9100e8256ca2fe86150799a597f2bbc4237f4331ba1fb9063d0ad2f5506",
+        "phase": 1
+      },
+      {
+        "ply": 56,
+        "seed": 2963616231,
+        "features": "fa5f9057620636b726c376543862bb0a93301786d0ce7e1de6eb6ff64a3f435b",
+        "phase": 1
+      },
+      {
+        "ply": 60,
+        "seed": 939151560,
+        "features": "4dcb1cdce9ff08f280f00f1f042d924130d3eceb84fc7be2686c57d72991f858",
+        "phase": 1
+      },
+      {
+        "ply": 65,
+        "seed": 1095169955,
+        "features": "6865d46793c5f484c5a573f5b857b99a3b0e6430390dc1d9640a2d6c0bdd739d",
+        "phase": 1
+      },
+      {
+        "ply": 69,
+        "seed": 3694602495,
+        "features": "6f88e9cca3a2cb962743db1148de0737503b31fa490ae68ab6c3e766870e6206",
+        "phase": 1
+      },
+      {
+        "ply": 74,
+        "seed": 1439965190,
+        "features": "5499dd33ba38dabda54080cf29c7cd5c2a0b6d41e4332ad7df1f1d2fb8bb4622",
+        "phase": 2
+      },
+      {
+        "ply": 78,
+        "seed": 3734798100,
+        "features": "e96c1f87f34e201333e5ef25f0271979e6b62e1f95d03e1e8c33f45e64fd2906",
+        "phase": 2
+      },
+      {
+        "ply": 82,
+        "seed": 2319668756,
+        "features": "1da3af7db502af857214a17172af95fd9edaec0b30270edbf842176788f0e6f1",
+        "phase": 2
+      },
+      {
+        "ply": 86,
+        "seed": 1325048199,
+        "features": "8ced5fa1d5073473b4a17c0cb383791dce1853dec467f559700d7e76656ab040",
+        "phase": 2
+      },
+      {
+        "ply": 91,
+        "seed": 3764885965,
+        "features": "12c66f7db0d09f5f64c1e7ee2b24b100fed1f521ff2076b35a20c2a55fe035a4",
+        "phase": 2
+      },
+      {
+        "ply": 95,
+        "seed": 3923107823,
+        "features": "a93cca5353120da24a6f64f5bbfd7e1188818170eeff0090f317687406495f7b",
+        "phase": 2
+      },
+      {
+        "ply": 99,
+        "seed": 1354352482,
+        "features": "147f9ab2ae90cf94fa6c7ec105a9c6214b5f918b07a6b1fa4168b2d76147ca08",
+        "phase": 2
+      },
+      {
+        "ply": 103,
+        "seed": 267431163,
+        "features": "f6da94ff07c1c65e323a8eede0af9103a634cb6219b4e54b2bc225e1b924d8df",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-160021431-sphere4-3",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 9.5
+    },
+    "moves": [
+      84,
+      12,
+      42,
+      72,
+      92,
+      62,
+      93,
+      57,
+      83,
+      71,
+      47,
+      13,
+      94,
+      27,
+      55,
+      5,
+      56,
+      73,
+      74,
+      78,
+      85,
+      70,
+      82,
+      79,
+      97,
+      14,
+      65,
+      66,
+      69,
+      32,
+      37,
+      33,
+      38,
+      34,
+      68,
+      39,
+      44,
+      21,
+      23,
+      75,
+      88,
+      48,
+      43,
+      52,
+      51,
+      53,
+      1,
+      6,
+      2,
+      3,
+      7,
+      11,
+      8,
+      9,
+      89,
+      54,
+      59,
+      31,
+      18,
+      36,
+      17,
+      16,
+      15,
+      19,
+      64,
+      80,
+      61,
+      30,
+      86,
+      41,
+      40,
+      46,
+      63,
+      50,
+      77,
+      76,
+      28,
+      35,
+      26,
+      96,
+      25,
+      90,
+      10,
+      22,
+      67,
+      81,
+      49,
+      87,
+      95,
+      91,
+      29,
+      24,
+      0,
+      20,
+      45,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": -8.5,
+    "validation": false,
+    "selected": [
+      {
+        "ply": 2,
+        "seed": 1860669934,
+        "features": "015ff1bcd97568c072c2520de1ed20d8b032413cc4d0c294d9d4833d2b1345e7",
+        "phase": 0
+      },
+      {
+        "ply": 6,
+        "seed": 2006963118,
+        "features": "5f23327216e2246081ce0162282a53b8fc67be31a5ca2c32cb6c8ed0bf7cc546",
+        "phase": 0
+      },
+      {
+        "ply": 10,
+        "seed": 3542332533,
+        "features": "c0f4d7e5c60f4b711e3d34c6cf5800e60f0cad5d20282ddad4b7860c6da8ecfd",
+        "phase": 0
+      },
+      {
+        "ply": 14,
+        "seed": 3818677986,
+        "features": "ccfcc92dfe8d1f1a845705cc99b0e305f0b3f40ec63355e4c936549b83249586",
+        "phase": 0
+      },
+      {
+        "ply": 18,
+        "seed": 1186798816,
+        "features": "90680685213a85a06e01b38790bbcad0b1a074670a2b58b89246c2c5a53cafe8",
+        "phase": 0
+      },
+      {
+        "ply": 22,
+        "seed": 886314048,
+        "features": "7206f33072f22f3e00d71204eb90da6fdf82b8346cf00bf37db3b224e1cdc6bb",
+        "phase": 0
+      },
+      {
+        "ply": 26,
+        "seed": 1525490830,
+        "features": "f6674ced6ab3aaa468efe6f3dd62705ac93781fcafdb1fb384ecb0aed2809d46",
+        "phase": 0
+      },
+      {
+        "ply": 30,
+        "seed": 3261569021,
+        "features": "c814b05bb27652c48ae586a5fcc5d445bb96ec3fc816a639b4025544998f40a9",
+        "phase": 0
+      },
+      {
+        "ply": 35,
+        "seed": 3530030854,
+        "features": "9d72241546e1614c045b603a883c24d773f05636806808d807c5d36054da7d6f",
+        "phase": 1
+      },
+      {
+        "ply": 39,
+        "seed": 4276856644,
+        "features": "507fcaeea54115525cf598553b88675d4408ea1d0cc2bef586eb8112f6e43178",
+        "phase": 1
+      },
+      {
+        "ply": 43,
+        "seed": 1720385452,
+        "features": "22c1a714d151a0a1112cf63dd0f3e3465abf2ec677b4d660a609c4be8888a716",
+        "phase": 1
+      },
+      {
+        "ply": 47,
+        "seed": 2577577957,
+        "features": "83a8a97c5bb088d17950e1f238fd3ca37d241165e63802a3138f118cb243286f",
+        "phase": 1
+      },
+      {
+        "ply": 51,
+        "seed": 647478221,
+        "features": "c098a52d28a5fae95b4a8985c494afecc6e6d4de69639f38348ea1cf7f870c4f",
+        "phase": 1
+      },
+      {
+        "ply": 55,
+        "seed": 3242962933,
+        "features": "b97722c6e5c5909c4b7c2cc80f68fe7ff134298e99a5a7562b484f93f851a45b",
+        "phase": 1
+      },
+      {
+        "ply": 59,
+        "seed": 1817867232,
+        "features": "6fcbc67baf8dd176b76824eeae6da288807696de489d6ca99b12e932dc25aa13",
+        "phase": 1
+      },
+      {
+        "ply": 63,
+        "seed": 609086556,
+        "features": "78c3c17db0d8a8d1efc6dadd7b48dea224038df2e002c4df1b2b9a2930cbaee7",
+        "phase": 1
+      },
+      {
+        "ply": 67,
+        "seed": 1906602850,
+        "features": "e0bddead22bf92f419d4739d3110e43dbaa4d2dff04fd7dc8605d305ddd91da2",
+        "phase": 2
+      },
+      {
+        "ply": 71,
+        "seed": 1553538873,
+        "features": "5d0d2d72519b10fa1ab82875e4686a4a2867b0698b581ab82d21b51008cc1988",
+        "phase": 2
+      },
+      {
+        "ply": 75,
+        "seed": 2600919213,
+        "features": "75d659e67d576069cd6b701dc6af26d834edb14fd87ee26fdfd742b7e80ca58c",
+        "phase": 2
+      },
+      {
+        "ply": 79,
+        "seed": 2015426493,
+        "features": "06e93d4fc8715943302fa8e0c2e447336ee4b9fbff424261dadc77389807b502",
+        "phase": 2
+      },
+      {
+        "ply": 83,
+        "seed": 1887709871,
+        "features": "0b650d0b2ab769583e06286f3e815ceb6dea0a5901b922bf72fec949dd7f9226",
+        "phase": 2
+      },
+      {
+        "ply": 87,
+        "seed": 3222834603,
+        "features": "53a7a086a904b04e0ace228c05ef11459a08ec8c8748b069f705b762586a8aaf",
+        "phase": 2
+      },
+      {
+        "ply": 91,
+        "seed": 2524304406,
+        "features": "40bba0d3b52467396c56d9509f27c0f703d3fb324a379cc4250816fd7a233b98",
+        "phase": 2
+      },
+      {
+        "ply": 95,
+        "seed": 3165223022,
+        "features": "62c9b7d31e929f419beeb89121be4d5da8827a69e89c56044b6d60c1b7c7ec9c",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 0
+    },
+    "moves": [
+      17,
+      93,
+      37,
+      84,
+      52,
+      72,
+      42,
+      67,
+      16,
+      83,
+      51,
+      92,
+      18,
+      55,
+      32,
+      77,
+      53,
+      47,
+      43,
+      56,
+      48,
+      94,
+      78,
+      57,
+      58,
+      59,
+      63,
+      62,
+      27,
+      64,
+      50,
+      80,
+      73,
+      68,
+      74,
+      69,
+      19,
+      91,
+      14,
+      5,
+      15,
+      6,
+      82,
+      85,
+      65,
+      70,
+      66,
+      71,
+      28,
+      7,
+      54,
+      8,
+      9,
+      97,
+      41,
+      3,
+      46,
+      79,
+      26,
+      22,
+      40,
+      88,
+      35,
+      21,
+      76,
+      44,
+      61,
+      60,
+      87,
+      39,
+      75,
+      38,
+      86,
+      11,
+      1,
+      89,
+      23,
+      33,
+      4,
+      25,
+      30,
+      13,
+      10,
+      29,
+      12,
+      2,
+      90,
+      81,
+      0,
+      20,
+      49,
+      24,
+      95,
+      96,
+      34,
+      97,
+      94,
+      96,
+      39,
+      92,
+      93,
+      59,
+      64,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": 87,
+    "validation": true,
+    "selected": [
+      {
+        "ply": 2,
+        "seed": 3689292599,
+        "features": "03a0a50fc8109a50bdeb7a75dc16ef50a64a46643f6a35abcf5d14b4ac5384fc",
+        "phase": 0
+      },
+      {
+        "ply": 6,
+        "seed": 900295498,
+        "features": "4ecbf5d5f5a361c7f47e439014cf7f338a9f2263037532a89dfc7026f38815ad",
+        "phase": 0
+      },
+      {
+        "ply": 10,
+        "seed": 756306336,
+        "features": "8f8d9cef656a17dff09abc5817ae06cac9fd102b6c0c7cc81490136380179cbf",
+        "phase": 0
+      },
+      {
+        "ply": 15,
+        "seed": 473317360,
+        "features": "fcddfec774bf88d8d1225b49090361e4a00c4ba5369d7408ff08e265da10634e",
+        "phase": 0
+      },
+      {
+        "ply": 19,
+        "seed": 30557974,
+        "features": "b22fb8b5022e7c5aa056990d9c53a9eac648369595a756b2e75f482a35cfe812",
+        "phase": 0
+      },
+      {
+        "ply": 24,
+        "seed": 2807684165,
+        "features": "467719ff7094874894837283e2179bc9996c2aec1dccce578c7ef3216454969a",
+        "phase": 0
+      },
+      {
+        "ply": 28,
+        "seed": 1333931021,
+        "features": "37e7f432e72adfc07a321b796fc41f63bab147c1abdbced16c3c946226f69a1e",
+        "phase": 0
+      },
+      {
+        "ply": 32,
+        "seed": 1878610797,
+        "features": "8be58baa49c285dca3218c4563e7c572193517f6ff2c2655392fd8de250c4a45",
+        "phase": 0
+      },
+      {
+        "ply": 37,
+        "seed": 347551010,
+        "features": "45a1bf82b0858b799531a011a2fb34c62e44df218a99c0e17bfa73a3f64e16c2",
+        "phase": 1
+      },
+      {
+        "ply": 41,
+        "seed": 3063040000,
+        "features": "22ff2cc4ff35f5613e7fa8586f45321cb020c57b64ce37c602150cdb8a55ae8f",
+        "phase": 1
+      },
+      {
+        "ply": 45,
+        "seed": 1885487875,
+        "features": "93b82ca55a8e2abe6c5990e12b35a2cf6613e80e0afd92d075466738506e3e34",
+        "phase": 1
+      },
+      {
+        "ply": 50,
+        "seed": 3680003247,
+        "features": "13c483ee3c673255bb83d85c15d129b32e396c5674f57a77fcfa37bbf12d5214",
+        "phase": 1
+      },
+      {
+        "ply": 54,
+        "seed": 969824960,
+        "features": "764b29b13923bb989655b89334548c413bea9dc4382abc9eaef293e98e5f99eb",
+        "phase": 1
+      },
+      {
+        "ply": 59,
+        "seed": 3777093201,
+        "features": "f9e28cb8da21b3ab045cef9da10cd4d1e69b7845bafcb10321fa2a4acb4496e4",
+        "phase": 1
+      },
+      {
+        "ply": 63,
+        "seed": 2375019882,
+        "features": "28b58e186be68d004b8bd65d78167eaf3a90554d565fdf930f3e067c7608c7c6",
+        "phase": 1
+      },
+      {
+        "ply": 67,
+        "seed": 2785615703,
+        "features": "5ca3d33f2f8f10ac9ab6da152f2f119ef297d3e144ecbafeda9be8f8224396bf",
+        "phase": 1
+      },
+      {
+        "ply": 72,
+        "seed": 154660039,
+        "features": "90df1f146ae5a02a2fa02c81d05e4c8e3dd1d8cb5ba35b1ffbaf577b390ad8a7",
+        "phase": 2
+      },
+      {
+        "ply": 76,
+        "seed": 3952808793,
+        "features": "18b8d7cbe9ed35fe299fb7fe55e74001868c735866b4178b803977d1c6405577",
+        "phase": 2
+      },
+      {
+        "ply": 80,
+        "seed": 2942569857,
+        "features": "0c6e95459a9f3c3717abbd9c338065d907ab923fa71637376644cdc5b20f9595",
+        "phase": 2
+      },
+      {
+        "ply": 84,
+        "seed": 4183368008,
+        "features": "dc446c0f71fd2e3638f95dcb2c1d4b3915c3fd4e50f0d0e139e9cc9200e6b260",
+        "phase": 2
+      },
+      {
+        "ply": 89,
+        "seed": 3029234413,
+        "features": "14f9a4be7eb7a05e6a2192d1d6027d6a0e7592f9d82e5a36b615f83803a698d4",
+        "phase": 2
+      },
+      {
+        "ply": 93,
+        "seed": 3086430175,
+        "features": "0a7e22d92d76c06bf30a5d508bc85906da7eaadc405dc5d9c951f44d43361ade",
+        "phase": 2
+      },
+      {
+        "ply": 97,
+        "seed": 1055935263,
+        "features": "b02719eb22b3b12243b4d8927245b3514dd9709b5022e7eafc779bf269a6b19e",
+        "phase": 2
+      },
+      {
+        "ply": 101,
+        "seed": 232672148,
+        "features": "30178ef7b713bdff712cd6cf839afd950c757a247e612509d30787173a2050ac",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-160021431-sphere4-5",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 3.5
+    },
+    "moves": [
+      12,
+      73,
+      37,
+      84,
+      57,
+      92,
+      13,
+      81,
+      38,
+      59,
+      56,
+      58,
+      55,
+      72,
+      14,
+      87,
+      39,
+      35,
+      36,
+      1,
+      11,
+      10,
+      52,
+      53,
+      90,
+      93,
+      96,
+      94,
+      91,
+      97,
+      44,
+      2,
+      16,
+      71,
+      15,
+      82,
+      41,
+      30,
+      31,
+      3,
+      40,
+      88,
+      69,
+      68,
+      74,
+      79,
+      83,
+      23,
+      80,
+      5,
+      21,
+      63,
+      66,
+      62,
+      65,
+      70,
+      26,
+      27,
+      61,
+      18,
+      95,
+      78,
+      46,
+      48,
+      89,
+      47,
+      76,
+      75,
+      8,
+      51,
+      50,
+      19,
+      33,
+      7,
+      28,
+      22,
+      54,
+      4,
+      64,
+      9,
+      86,
+      25,
+      60,
+      42,
+      77,
+      32,
+      43,
+      17,
+      49,
+      6,
+      0,
+      29,
+      34,
+      45,
+      24,
+      29,
+      39,
+      67,
+      38,
+      33,
+      37,
+      34,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": -34.5,
+    "validation": false,
+    "selected": [
+      {
+        "ply": 2,
+        "seed": 699879221,
+        "features": "a59958e3fe79dab1ccfc51149d199cd39d909064500c4597dc44291a8c69d160",
+        "phase": 0
+      },
+      {
+        "ply": 6,
+        "seed": 634533747,
+        "features": "29b7fb3c5cb0b1c00abed5588905a7055866941a2c55da206d4585994f7eab5d",
+        "phase": 0
+      },
+      {
+        "ply": 10,
+        "seed": 532596730,
+        "features": "c508916ddc1d611bd10e88653f66ced081c192221b441e4550acb2629f1df48a",
+        "phase": 0
+      },
+      {
+        "ply": 15,
+        "seed": 2348562626,
+        "features": "e1ba1b597739a754e718f4dcfc8eec0897f11b6af7aee24a365eeb27c44f3d59",
+        "phase": 0
+      },
+      {
+        "ply": 19,
+        "seed": 4006325502,
+        "features": "dd229e7f25880eefc83a027ca3dec9810872d3f246b83ec7d9fea4cd575ba448",
+        "phase": 0
+      },
+      {
+        "ply": 24,
+        "seed": 2071324272,
+        "features": "bf4279cd8832514c90a8820c768999ffb9a802b1c19945ad4fddf6777e7b6acb",
+        "phase": 0
+      },
+      {
+        "ply": 28,
+        "seed": 705825722,
+        "features": "420b2469dec5c0dd2a6980b69ddf78f66e7296d2fe669bf090a602934b3d089e",
+        "phase": 0
+      },
+      {
+        "ply": 32,
+        "seed": 3535982327,
+        "features": "6a41601f9fd1a2ea1054f55b74ad9ff888b8f0427c102ac5c083008a7dfd7ddb",
+        "phase": 0
+      },
+      {
+        "ply": 37,
+        "seed": 3460420185,
+        "features": "68e50566018d28afa740cf20e0bd6ef34468fd7e5b4209f26068904efcc32450",
+        "phase": 1
+      },
+      {
+        "ply": 41,
+        "seed": 2436106910,
+        "features": "913aab3de5654f77202738ac4ea01247f4d612c8901eacef28cd2ad638a9aac9",
+        "phase": 1
+      },
+      {
+        "ply": 45,
+        "seed": 1154427964,
+        "features": "9b3f0a7779d5978dd50e28a37d94f345f98b7ce399961f8b097d1abc05e3eb82",
+        "phase": 1
+      },
+      {
+        "ply": 50,
+        "seed": 109027623,
+        "features": "a3187127c3820574762dd3645b8e34fd538cf5312038e76cf80f513f3cd4c12e",
+        "phase": 1
+      },
+      {
+        "ply": 54,
+        "seed": 1258950499,
+        "features": "daf99c53ab5c403f52206f2bfb466b94f8d6cf114dda386ee8f997e83bff79bf",
+        "phase": 1
+      },
+      {
+        "ply": 59,
+        "seed": 3572619878,
+        "features": "42b4f43f3b41ab559eed631fcd763209d6ea7546a7ccf546b1bcf930367faf94",
+        "phase": 1
+      },
+      {
+        "ply": 63,
+        "seed": 1474774471,
+        "features": "f3299934895abe6eaa77ab98fecbdd54a133cb219e5099247994ab0f3a47872a",
+        "phase": 1
+      },
+      {
+        "ply": 67,
+        "seed": 3267988202,
+        "features": "a9dc05ff1c116e79ed08dfd399fe1499327a8ec8db92dba4371f1ac328dfbf55",
+        "phase": 1
+      },
+      {
+        "ply": 72,
+        "seed": 3149855128,
+        "features": "946bb3901ad0a0b556c9f620d95b20ca9b8a4aafb5ca6624a497098b06f4e7d6",
+        "phase": 2
+      },
+      {
+        "ply": 76,
+        "seed": 502581794,
+        "features": "1c4a8077fa908f8474e4447657e276f0dc997731db6d2631416a1cbcb70bb11a",
+        "phase": 2
+      },
+      {
+        "ply": 80,
+        "seed": 2151312747,
+        "features": "01651fdfa5d4f0eff483e2cb5378faec342d81f5926073e46aa97cd1699397de",
+        "phase": 2
+      },
+      {
+        "ply": 84,
+        "seed": 876982862,
+        "features": "62466c7155de61c5a8b0a86317ea864fa7f769a25f80d0a941f0eb618247ca7d",
+        "phase": 2
+      },
+      {
+        "ply": 88,
+        "seed": 3462716878,
+        "features": "0b18ddf3d3a4aa1d63216825a5d499de800bb26aca5d10149bf01740909bc59d",
+        "phase": 2
+      },
+      {
+        "ply": 92,
+        "seed": 2367532667,
+        "features": "98f79516b050d38eca241e857ce50274ba942933cd37429ac5261dcf2f65ecd7",
+        "phase": 2
+      },
+      {
+        "ply": 96,
+        "seed": 3822334802,
+        "features": "1a7db627390646f74618979629b4f59fdfe951a9f0190370e0ae381209fc3012",
+        "phase": 2
+      },
+      {
+        "ply": 100,
+        "seed": 2362070574,
+        "features": "e1b22dff9456447e4ab76e6582a27f513f8720165ccd42f1e955085e8836fd7a",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-160021431-sphere4-6",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 6.5
+    },
+    "moves": [
+      72,
+      93,
+      86,
+      37,
+      7,
+      57,
+      71,
+      15,
+      83,
+      16,
+      73,
+      52,
+      2,
+      42,
+      12,
+      17,
+      74,
+      94,
+      13,
+      88,
+      87,
+      85,
+      18,
+      62,
+      35,
+      40,
+      36,
+      41,
+      80,
+      91,
+      19,
+      69,
+      79,
+      68,
+      97,
+      96,
+      44,
+      39,
+      70,
+      51,
+      43,
+      38,
+      65,
+      82,
+      1,
+      50,
+      55,
+      61,
+      31,
+      67,
+      32,
+      33,
+      27,
+      28,
+      23,
+      47,
+      22,
+      48,
+      21,
+      11,
+      5,
+      53,
+      3,
+      54,
+      76,
+      60,
+      46,
+      66,
+      81,
+      78,
+      6,
+      75,
+      9,
+      89,
+      14,
+      20,
+      25,
+      26,
+      30,
+      77,
+      56,
+      49,
+      64,
+      59,
+      95,
+      63,
+      90,
+      92,
+      10,
+      34,
+      4,
+      84,
+      0,
+      24,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": -6.5,
+    "validation": false,
+    "selected": [
+      {
+        "ply": 2,
+        "seed": 1784489586,
+        "features": "02301949b7e447ce55be4f29dc84b5bb730e19bb87618449fc705044339d7a8b",
+        "phase": 0
+      },
+      {
+        "ply": 6,
+        "seed": 1318108555,
+        "features": "c5d849a6b09fb02a9eb24840570b26548584dfcbb2600631e4e52e73727d860e",
+        "phase": 0
+      },
+      {
+        "ply": 10,
+        "seed": 1190616121,
+        "features": "910888719f473f7e5f57918e05eb45512554db8c2138a012a9973ce484bbf62e",
+        "phase": 0
+      },
+      {
+        "ply": 14,
+        "seed": 2578188962,
+        "features": "0cb1ebae3100d5747e36da33fc46f8f025255dbbf4ef15cb6312bf0d2a53661a",
+        "phase": 0
+      },
+      {
+        "ply": 18,
+        "seed": 2321665158,
+        "features": "026fab3a35803ddeaffbdad2ea0f50f3a96c7c49653f7d8e8ce0c1f091cf5d09",
+        "phase": 0
+      },
+      {
+        "ply": 22,
+        "seed": 712399114,
+        "features": "fa22ed8beb2ae05110f7b5ae05287d5f2ad27fe55e8f0e5879fd78ea3dd1cc0b",
+        "phase": 0
+      },
+      {
+        "ply": 26,
+        "seed": 3522133622,
+        "features": "fde1e4ca63e3ab4c99672a6c366e53ad182b4842c64262062d8eee48b5e37c4b",
+        "phase": 0
+      },
+      {
+        "ply": 30,
+        "seed": 2417125593,
+        "features": "ea4e48834df59d15decc68d498e61226e6b19af1243055b6f54cd7ca190f07a2",
+        "phase": 0
+      },
+      {
+        "ply": 34,
+        "seed": 1889355853,
+        "features": "155e166462b89d42f0016d2a7fbf348dc7cef8c92b19e265c46ef021cf60c82d",
+        "phase": 1
+      },
+      {
+        "ply": 38,
+        "seed": 2592077259,
+        "features": "38af56e615020edb1fc46ce8a55a1d01d6aeb65524fd37d778462b2c4b22b387",
+        "phase": 1
+      },
+      {
+        "ply": 42,
+        "seed": 2916346294,
+        "features": "11ad40e071fc85f34f4e2a99478a1be932a7d5b31bb8326f3393ab88d4c0732c",
+        "phase": 1
+      },
+      {
+        "ply": 46,
+        "seed": 448619,
+        "features": "e292fe167ba2c8839a4d947cafad8ab112e51effbcd33e68ad80dd299935d8de",
+        "phase": 1
+      },
+      {
+        "ply": 50,
+        "seed": 2911773980,
+        "features": "a9488e55ef8f0139aa64151c6697f3b12b2d0054d9df01c1a6f5eb04b23f27d1",
+        "phase": 1
+      },
+      {
+        "ply": 54,
+        "seed": 942365518,
+        "features": "0c73594ea356f14e380385436a513063bd39b9d6876e6c834840fdfd0f45819e",
+        "phase": 1
+      },
+      {
+        "ply": 58,
+        "seed": 3716116836,
+        "features": "a0ce305a7452e2cfa6559998723b84cdb0a5befb7f40390b0ca8c5c71ad5ccb5",
+        "phase": 1
+      },
+      {
+        "ply": 62,
+        "seed": 4112743092,
+        "features": "ef02cb978b57ad781bc422d1fc560c87a54a6bf67ad27016a44be3976dcc9eda",
+        "phase": 1
+      },
+      {
+        "ply": 66,
+        "seed": 191353643,
+        "features": "6d7b989dcac06c6bb0606b813e897ac84eda3e3b8d163c518d2bb762219ab739",
+        "phase": 2
+      },
+      {
+        "ply": 70,
+        "seed": 1338815960,
+        "features": "e35746a44f6f8d1eb4f5a9fb16cd64b2e9242801983f7379421af006134e0f01",
+        "phase": 2
+      },
+      {
+        "ply": 74,
+        "seed": 3358019653,
+        "features": "ccf9914a1ccadde9effccd3f675a8e2db233ec9db61d9f6d9e032b84e59eacf7",
+        "phase": 2
+      },
+      {
+        "ply": 78,
+        "seed": 2750922852,
+        "features": "52156c2832306b807853d1e18d61e32110347fd428e478a29af3e1362c7609a8",
+        "phase": 2
+      },
+      {
+        "ply": 82,
+        "seed": 4194412206,
+        "features": "bdc6489fccd1f8ba3f55b9ab1d6d45583cc1ad976549dc6ad387554ad9eee7ca",
+        "phase": 2
+      },
+      {
+        "ply": 86,
+        "seed": 3506657206,
+        "features": "262ee8ac1d25769c13ea56f499ea30910ca172ef0ef120267f914e2c4ebb9ead",
+        "phase": 2
+      },
+      {
+        "ply": 90,
+        "seed": 499435669,
+        "features": "2d9d122625ef95f203e866cd6629d641252e36593b6d1d1090a53420e6df7100",
+        "phase": 2
+      },
+      {
+        "ply": 94,
+        "seed": 3909915750,
+        "features": "ab81c38bbfa37eaeacb48ae87034fb8955413e1bc0414ca5c2df2b3ed072a01b",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 9.5
+    },
+    "moves": [
+      72,
+      37,
+      12,
+      93,
+      83,
+      52,
+      13,
+      57,
+      77,
+      94,
+      86,
+      30,
+      60,
+      35,
+      14,
+      62,
+      61,
+      2,
+      47,
+      42,
+      11,
+      74,
+      73,
+      69,
+      68,
+      92,
+      26,
+      27,
+      31,
+      32,
+      90,
+      89,
+      9,
+      36,
+      80,
+      87,
+      84,
+      7,
+      6,
+      88,
+      85,
+      75,
+      70,
+      76,
+      71,
+      46,
+      48,
+      43,
+      49,
+      44,
+      79,
+      97,
+      1,
+      51,
+      50,
+      8,
+      4,
+      54,
+      3,
+      24,
+      23,
+      19,
+      18,
+      53,
+      56,
+      28,
+      65,
+      95,
+      91,
+      39,
+      22,
+      15,
+      10,
+      16,
+      21,
+      25,
+      82,
+      64,
+      20,
+      40,
+      17,
+      58,
+      0,
+      33,
+      66,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": -7.5,
+    "validation": true,
+    "selected": [
+      {
+        "ply": 1,
+        "seed": 4011186284,
+        "features": "b279bea54b8f63d1c376c4b0390f8422ae233eeaa36eda91f48490a5e3ef9ed5",
+        "phase": 0
+      },
+      {
+        "ply": 5,
+        "seed": 3356545823,
+        "features": "7685954bb38cff7cad28b3a479774bbfd8c1dd7456ff0e659adcbe40de80d214",
+        "phase": 0
+      },
+      {
+        "ply": 9,
+        "seed": 3647123674,
+        "features": "22c355e2ffd7c892e9a0145d57caf307aa486fff7038a39c224d655856e754fc",
+        "phase": 0
+      },
+      {
+        "ply": 12,
+        "seed": 864211547,
+        "features": "7644675efa7a8bf85c7669759d97031328a256b6c82f0fc507db69fef86e912f",
+        "phase": 0
+      },
+      {
+        "ply": 16,
+        "seed": 2730425512,
+        "features": "a97c626f67b4cf7c61cd02167dfa6ec3ad1cd9d9a96113dc0872506ab846f7ae",
+        "phase": 0
+      },
+      {
+        "ply": 19,
+        "seed": 677916526,
+        "features": "f51f555c6802f9acb37a0cf43a12a9c1ef635c02b24e549a628382f42448d243",
+        "phase": 0
+      },
+      {
+        "ply": 23,
+        "seed": 1454223963,
+        "features": "cdc227c65ce7dd5d33338288a0a38d92b629141b1fed72b5c0ebcec6fa141c51",
+        "phase": 0
+      },
+      {
+        "ply": 27,
+        "seed": 3463123311,
+        "features": "1d6d14ce465b17c7536d052235b63fa6d9eeaed0647486cf53583cb3f4dcb7ec",
+        "phase": 0
+      },
+      {
+        "ply": 30,
+        "seed": 2180647986,
+        "features": "debaa9a7cc685efcc148296d1b65af1287cffd95dc87b3501da82b70199f819e",
+        "phase": 1
+      },
+      {
+        "ply": 34,
+        "seed": 252047813,
+        "features": "79b13f0fb0f44527f3b26cabd8177da7bfaeeaab24e0d8226ef8b1c5e72d6b79",
+        "phase": 1
+      },
+      {
+        "ply": 38,
+        "seed": 4005205332,
+        "features": "b786e1b36409f4c82ab06321ec730998a918ec18f8ab75385c312e010eea8f0e",
+        "phase": 1
+      },
+      {
+        "ply": 41,
+        "seed": 4229578290,
+        "features": "01cc64b74eb5307362c0a7ec28d8092b9216ec181254eceda841624b4cfdf27a",
+        "phase": 1
+      },
+      {
+        "ply": 45,
+        "seed": 379417241,
+        "features": "b334c1cc5bee1a527ef397686e43f7545c4a5897f3e945b4774d897d28990c2d",
+        "phase": 1
+      },
+      {
+        "ply": 48,
+        "seed": 552852758,
+        "features": "7bbf7c693894b31be2b82e94832ec71042e6f659830458d477cd4485fbb882ad",
+        "phase": 1
+      },
+      {
+        "ply": 52,
+        "seed": 3011873749,
+        "features": "25cc86d1817d8cc40e5795005e5055d8d4bfae19f0e5fa3d3ae10d4ec0758c03",
+        "phase": 1
+      },
+      {
+        "ply": 56,
+        "seed": 131708700,
+        "features": "be35077be41fba632218031f0da39355f1f47683128285b637d5ffed6ac908f1",
+        "phase": 1
+      },
+      {
+        "ply": 59,
+        "seed": 8526119,
+        "features": "c9facb701fd3919c2eaa17e75a1439c8e971e7b0cb02e22d5e706724f84c8653",
+        "phase": 2
+      },
+      {
+        "ply": 63,
+        "seed": 3561251222,
+        "features": "cc5b9f5bc6e361d1b00481e0964ad5af089a110309f3a6c68f640f9007d32cf4",
+        "phase": 2
+      },
+      {
+        "ply": 67,
+        "seed": 2218898988,
+        "features": "77e02c7d04ada726590adb87af752fc8bae7a94a9014b0af307b07131758bebb",
+        "phase": 2
+      },
+      {
+        "ply": 70,
+        "seed": 3884537940,
+        "features": "6799e84d485a973ba1d072c854259ff66b17bf925d6e4e86c02a68b0581e48a6",
+        "phase": 2
+      },
+      {
+        "ply": 74,
+        "seed": 499277236,
+        "features": "7bd6dbc9fffa583f0107e082d8fe482641eba7411672de5e39332a659cdfcf92",
+        "phase": 2
+      },
+      {
+        "ply": 77,
+        "seed": 76535580,
+        "features": "f4a73281fd58a10e98409b647566853330f19776031c91a6301ddc4c842faf6a",
+        "phase": 2
+      },
+      {
+        "ply": 81,
+        "seed": 425338473,
+        "features": "01495e010c69574d81a3332b00619f5b8dccc8758a80a9ae10261e467accdc07",
+        "phase": 2
+      },
+      {
+        "ply": 85,
+        "seed": 1515139644,
+        "features": "04d76708001343187f070a6a0c086065395ea5cc7f79ac8fb444c88a55ca2bcf",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-317034761-sphere4-0",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 0
+    },
+    "moves": [
+      73,
+      12,
+      84,
+      57,
+      6,
+      11,
+      7,
+      37,
+      28,
+      90,
+      8,
+      10,
+      44,
+      38,
+      13,
+      81,
+      85,
+      58,
+      83,
+      36,
+      18,
+      39,
+      17,
+      91,
+      27,
+      69,
+      72,
+      43,
+      74,
+      94,
+      79,
+      97,
+      49,
+      48,
+      82,
+      68,
+      67,
+      56,
+      55,
+      51,
+      5,
+      50,
+      80,
+      61,
+      16,
+      26,
+      63,
+      59,
+      64,
+      35,
+      95,
+      92,
+      96,
+      34,
+      60,
+      78,
+      77,
+      47,
+      76,
+      46,
+      23,
+      89,
+      9,
+      87,
+      88,
+      40,
+      75,
+      86,
+      25,
+      31,
+      1,
+      53,
+      3,
+      19,
+      30,
+      29,
+      4,
+      33,
+      54,
+      62,
+      45,
+      93,
+      21,
+      14,
+      0,
+      52,
+      2,
+      65,
+      20,
+      24,
+      41,
+      32,
+      70,
+      42,
+      15,
+      95,
+      10,
+      -1,
+      66,
+      28,
+      12,
+      64,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": 0,
+    "validation": false,
+    "selected": [
+      {
+        "ply": 2,
+        "seed": 3955234519,
+        "features": "3ae76cc3c48b21165ecc915265e6fbadd56a2e644d94f303e7308c9e845e11f0",
+        "phase": 0
+      },
+      {
+        "ply": 6,
+        "seed": 266468407,
+        "features": "52dd35bdea6cfee418642b90a305d6af28e284ac8001c300a147b17c8550d4f4",
+        "phase": 0
+      },
+      {
+        "ply": 10,
+        "seed": 4154378563,
+        "features": "343a17df9e936e1d592ee2b0c158b9be1d2727dfc98cbe778f7ec344dcb06bd1",
+        "phase": 0
+      },
+      {
+        "ply": 15,
+        "seed": 378682356,
+        "features": "736630bc7025bf3560f4ef4c33bd84d40ee236bf58d04f6cb15ad301f5872159",
+        "phase": 0
+      },
+      {
+        "ply": 19,
+        "seed": 1035765070,
+        "features": "97d98d30b2f64e318a240971cfea8ad48b1cc35de12f30d8b6d4cac748ad896b",
+        "phase": 0
+      },
+      {
+        "ply": 24,
+        "seed": 1552826267,
+        "features": "9d0bb57801708bc2c44e4d5bc26baea5fd09d5f4ae2e6e577bb41ac223d1da03",
+        "phase": 0
+      },
+      {
+        "ply": 28,
+        "seed": 4211906495,
+        "features": "9440d2cf3debaa22192ea5cfc5c8dce8c989f092ca48d2a7c1e17fce091e8d37",
+        "phase": 0
+      },
+      {
+        "ply": 32,
+        "seed": 4251181873,
+        "features": "50ce80290ba408bb220d07f3e69dcd07a19104c4f0ad3c855002efa7bd2633b4",
+        "phase": 0
+      },
+      {
+        "ply": 37,
+        "seed": 1200418445,
+        "features": "7b03470ef8c6e90d9fc484fd3b7277d55df901519d96141acb57f95fb228e9db",
+        "phase": 1
+      },
+      {
+        "ply": 41,
+        "seed": 2843968745,
+        "features": "13c8818e769c5b783209396ccf9e1d16bf05730846f6ad38af813224bae1f72a",
+        "phase": 1
+      },
+      {
+        "ply": 45,
+        "seed": 1402768640,
+        "features": "933ca86d3fa30e9d22bf482b3b9ed237ce5a8eaf8a04216332fbde661e07db65",
+        "phase": 1
+      },
+      {
+        "ply": 50,
+        "seed": 4143140805,
+        "features": "0c9241004b4a3faa1d75ef5c78c7f3fd9e30a9670bae4d3def6e94d8dde8cca0",
+        "phase": 1
+      },
+      {
+        "ply": 54,
+        "seed": 1567422420,
+        "features": "a4e54314e888723627789e92a2a1800fcb34689ffd5c1752a27e72e9af8fbbb7",
+        "phase": 1
+      },
+      {
+        "ply": 59,
+        "seed": 3398678257,
+        "features": "54ff4e8f711e603f44154b9d2507ef952989bcf8c1042d921c9a812ebc556ba5",
+        "phase": 1
+      },
+      {
+        "ply": 63,
+        "seed": 2906203080,
+        "features": "e9ede6f41d7801f08580e57e449fa1a03d466509245abda756a20f76aa1eb761",
+        "phase": 1
+      },
+      {
+        "ply": 67,
+        "seed": 2900644065,
+        "features": "75ac5c531f1b87f229f4f682b763df0abce4fbc49ea1ba199f9f3eb6e3c533a7",
+        "phase": 1
+      },
+      {
+        "ply": 72,
+        "seed": 3925377476,
+        "features": "7ad6faf2cbc5f1ea0d3852504b020bbc5d43bac44c30cec8b51e406421805860",
+        "phase": 2
+      },
+      {
+        "ply": 76,
+        "seed": 1413383876,
+        "features": "741a959e261a7ab1acc6b3381506e7370249f7f13f361d28503580fa36227e35",
+        "phase": 2
+      },
+      {
+        "ply": 80,
+        "seed": 1670869638,
+        "features": "d4b976889189e7396b6c108cb8e74c81fdd2a58af4867ba0d101e187c2663594",
+        "phase": 2
+      },
+      {
+        "ply": 84,
+        "seed": 435455614,
+        "features": "595105d074ed374c0c63a200ea80ac97ca5f91a4b9abe06eeb8de31864dac69f",
+        "phase": 2
+      },
+      {
+        "ply": 89,
+        "seed": 895481776,
+        "features": "6d2ae5cae1150a8c54c5886db73fac06ee9fda7983571e36887ae636e179fe1e",
+        "phase": 2
+      },
+      {
+        "ply": 93,
+        "seed": 3107217832,
+        "features": "e84dfd92e4c865cfd215d8e0e4e97f17137b1ed8a0aabece43d15bf7a582e08c",
+        "phase": 2
+      },
+      {
+        "ply": 97,
+        "seed": 1586257306,
+        "features": "7a83f33fc48dd81d6d0d0e0b8dbeff1b00b363ac786dc0163dab482f2aa0a885",
+        "phase": 2
+      },
+      {
+        "ply": 101,
+        "seed": 654207600,
+        "features": "3d34fd08e5d768b5495346ae5ed003a743ad36710d21583a3c05e07ad66581db",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-317034761-sphere4-1",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 3.5
+    },
+    "moves": [
+      57,
+      81,
+      17,
+      32,
+      94,
+      72,
+      62,
+      27,
+      16,
+      67,
+      97,
+      84,
+      52,
+      77,
+      15,
+      10,
+      7,
+      37,
+      44,
+      22,
+      21,
+      11,
+      12,
+      6,
+      61,
+      1,
+      26,
+      31,
+      66,
+      71,
+      43,
+      42,
+      2,
+      23,
+      18,
+      51,
+      38,
+      33,
+      82,
+      85,
+      63,
+      34,
+      93,
+      95,
+      92,
+      64,
+      59,
+      47,
+      60,
+      70,
+      86,
+      87,
+      83,
+      80,
+      30,
+      35,
+      74,
+      24,
+      19,
+      69,
+      91,
+      65,
+      73,
+      78,
+      28,
+      79,
+      68,
+      39,
+      48,
+      56,
+      55,
+      50,
+      54,
+      40,
+      8,
+      49,
+      96,
+      29,
+      20,
+      75,
+      14,
+      46,
+      3,
+      36,
+      9,
+      0,
+      58,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": -1.5,
+    "validation": false,
+    "selected": [
+      {
+        "ply": 1,
+        "seed": 3970252251,
+        "features": "2124d943e0ba9619257ea993012792fd609399bad2e33b4d0b2c8b34e3b8684e",
+        "phase": 0
+      },
+      {
+        "ply": 5,
+        "seed": 2388286763,
+        "features": "0f93280d94764f10a95c4a1697b0a6cfedbdb0d8ef5c54ce7b272eb54b980dba",
+        "phase": 0
+      },
+      {
+        "ply": 9,
+        "seed": 2628694785,
+        "features": "9d72002a8e5757cf335639a84bfbab273d09cfb3f695e996336140f678e38b0a",
+        "phase": 0
+      },
+      {
+        "ply": 13,
+        "seed": 4003376050,
+        "features": "daceb7efce92ddf7b15094d79f6288c9e3986db7c99f5e5d5aa7051b9a2b3b72",
+        "phase": 0
+      },
+      {
+        "ply": 16,
+        "seed": 2868764321,
+        "features": "f66277a6a388e3f89d4939b05cf19f066e32da613ff71d216382f95863236caa",
+        "phase": 0
+      },
+      {
+        "ply": 20,
+        "seed": 4069704325,
+        "features": "121a8bd6a171a0faadb6f42729d4b02b8e0b771ae62befff6bad7106046e19a3",
+        "phase": 0
+      },
+      {
+        "ply": 24,
+        "seed": 1381260632,
+        "features": "5a1f273586507f900b1a0e964515580035ea76bfb65c871175e08c228762c83f",
+        "phase": 0
+      },
+      {
+        "ply": 28,
+        "seed": 3442776187,
+        "features": "24283a3cb658dd2628592474c3903b7db9fcd0c9d522694766ee1c342ec91619",
+        "phase": 0
+      },
+      {
+        "ply": 31,
+        "seed": 2419886543,
+        "features": "f2dcc24b49213a3fc9261e5a83a27699ccdfb38fd3baea469111bcfe82f26679",
+        "phase": 1
+      },
+      {
+        "ply": 35,
+        "seed": 3152390195,
+        "features": "8cf61dec3f96b89c882f7a53bcaa10f3db879b81a38cd6efc74029bab474b5e0",
+        "phase": 1
+      },
+      {
+        "ply": 39,
+        "seed": 3754585419,
+        "features": "98fd40a782cf4bd12a14ea2cd3dbb3fb751cfd39217ed964c8d4ea360e1c510d",
+        "phase": 1
+      },
+      {
+        "ply": 43,
+        "seed": 68416104,
+        "features": "3b6c53a7a8cd08826b3e0b92bc865c89d89931e37a0594d5a03a9732ed3db444",
+        "phase": 1
+      },
+      {
+        "ply": 46,
+        "seed": 4167273361,
+        "features": "dd1095219defe0032ea918dea81c95298503ce095ca4fb4b2144a377fa716699",
+        "phase": 1
+      },
+      {
+        "ply": 50,
+        "seed": 2333969631,
+        "features": "04d4824a8cb8dc17908b40334178552b8a44a827b7d88ff22bffb6cea6936bb2",
+        "phase": 1
+      },
+      {
+        "ply": 54,
+        "seed": 1166072414,
+        "features": "fb7b8eb0ccf9a7b433c740fbbe80485415e825578ae27dee0c0f5f09822cb636",
+        "phase": 1
+      },
+      {
+        "ply": 58,
+        "seed": 1808166672,
+        "features": "8c648c092724de5d16d92f7933ece6a3180d7485d452438fb7d05085b798d3b4",
+        "phase": 1
+      },
+      {
+        "ply": 61,
+        "seed": 2947226910,
+        "features": "6e2168ab50acd573e945d7eb9943e79e45dffd953bdd30d9ceb6360741760399",
+        "phase": 2
+      },
+      {
+        "ply": 65,
+        "seed": 1618347427,
+        "features": "491f31db3a849332d943e4439434b052b16bba5446e47783133be45f055851cd",
+        "phase": 2
+      },
+      {
+        "ply": 69,
+        "seed": 3853486250,
+        "features": "e180be49a5804e0ffb1ddb5c1fd85cf14d4a526ad233a27cde1dcaf6b2e8ffdf",
+        "phase": 2
+      },
+      {
+        "ply": 72,
+        "seed": 1094502586,
+        "features": "d535c711afe3d6ade47b59508f7a85aac63d7567cfbd1a0d5636cf89aa6ea637",
+        "phase": 2
+      },
+      {
+        "ply": 76,
+        "seed": 3041540960,
+        "features": "55fb9b3a91bcdfffbfc5f9d352f36152e394cc980634e79c9ba1354d07f1213e",
+        "phase": 2
+      },
+      {
+        "ply": 79,
+        "seed": 2655169670,
+        "features": "74ddc182bbd69eeabd381183640f962fee92a64f77f26fd31dff39c886a6ea1e",
+        "phase": 2
+      },
+      {
+        "ply": 83,
+        "seed": 870202987,
+        "features": "f4eee1cffefce44d4431662b463a5bb7eadc5374646c6723d86facf7176a2cb7",
+        "phase": 2
+      },
+      {
+        "ply": 87,
+        "seed": 2398199478,
+        "features": "d513382d51705270df2a529b39c3724e22b8c8d40e8f7607b8cae82d4e02f201",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-317034761-sphere4-2",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 6.5
+    },
+    "moves": [
+      39,
+      72,
+      84,
+      62,
+      7,
+      93,
+      38,
+      90,
+      87,
+      71,
+      12,
+      96,
+      17,
+      57,
+      37,
+      73,
+      83,
+      70,
+      22,
+      27,
+      32,
+      26,
+      31,
+      14,
+      44,
+      97,
+      67,
+      68,
+      23,
+      85,
+      88,
+      82,
+      75,
+      81,
+      80,
+      10,
+      5,
+      11,
+      6,
+      52,
+      76,
+      77,
+      66,
+      47,
+      46,
+      42,
+      41,
+      2,
+      8,
+      3,
+      9,
+      89,
+      16,
+      28,
+      34,
+      95,
+      1,
+      51,
+      50,
+      19,
+      4,
+      54,
+      65,
+      60,
+      30,
+      25,
+      86,
+      79,
+      55,
+      43,
+      56,
+      53,
+      15,
+      49,
+      24,
+      69,
+      29,
+      64,
+      61,
+      48,
+      18,
+      33,
+      13,
+      59,
+      35,
+      94,
+      45,
+      63,
+      20,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": -6.5,
+    "validation": false,
+    "selected": [
+      {
+        "ply": 1,
+        "seed": 305946382,
+        "features": "60348b17c529539e004060b97750df24a4a0f69882792afeeb19da8f9bdde183",
+        "phase": 0
+      },
+      {
+        "ply": 5,
+        "seed": 722009060,
+        "features": "a6401f779553725025550394441fe57fd24cd5d68755dc18407c5eda2dc6c5bd",
+        "phase": 0
+      },
+      {
+        "ply": 9,
+        "seed": 598951823,
+        "features": "47242453b82400620ad3187328716f1e4f1778d3336ee55b79e6707226f5985d",
+        "phase": 0
+      },
+      {
+        "ply": 13,
+        "seed": 2814356951,
+        "features": "695f44c0c124b70a41cf3f08066559cff6f514009005caf63dd21e8692cd7e8d",
+        "phase": 0
+      },
+      {
+        "ply": 17,
+        "seed": 3491971800,
+        "features": "d9e29ac60223fc33548e67aaa8ee699ea7d9b9daa61a35ece91acf9b3dad1d41",
+        "phase": 0
+      },
+      {
+        "ply": 21,
+        "seed": 351391915,
+        "features": "657753d497dd151ab849d4a298d1f5a375b5c01eac053990ebce7fb3224abbb0",
+        "phase": 0
+      },
+      {
+        "ply": 25,
+        "seed": 3012649942,
+        "features": "79b16606cd468fec87e37125eebb045c5ed330ff50b4f56a450b873c740492ab",
+        "phase": 0
+      },
+      {
+        "ply": 29,
+        "seed": 1479665688,
+        "features": "5ba031b2536f75b953b79ed2d8395ec1243c36106d975774930b2b4d3d61582b",
+        "phase": 0
+      },
+      {
+        "ply": 32,
+        "seed": 3970397193,
+        "features": "6993624eb86b8c0f18118d2ed19a7c98073ea563e551093a499a1a6b78d288de",
+        "phase": 1
+      },
+      {
+        "ply": 36,
+        "seed": 3092840514,
+        "features": "060837ed017d8dcff833a18849ddc0ebc1c71bef221ab221fc97da89c4ef8285",
+        "phase": 1
+      },
+      {
+        "ply": 40,
+        "seed": 2065564204,
+        "features": "ae0d766cc13acb2f4d7653d1c130c1ce86454d1ab8d5075570bd35922f56df0c",
+        "phase": 1
+      },
+      {
+        "ply": 44,
+        "seed": 181408596,
+        "features": "9c93b1599d19e6adbead0730ee0fdb44137dc5ad2b5add0c0bdb9a8dbdb17c3a",
+        "phase": 1
+      },
+      {
+        "ply": 47,
+        "seed": 1716056297,
+        "features": "dfc20ddff35bd131fd7131d958b559a8e14de472027151f115d7c146623ddc1f",
+        "phase": 1
+      },
+      {
+        "ply": 51,
+        "seed": 293392079,
+        "features": "4f9b8324defe0616062879def83c38d41fed0de1e99aac12367002914aea1517",
+        "phase": 1
+      },
+      {
+        "ply": 55,
+        "seed": 3155414173,
+        "features": "fa5678e4b9ed9b852b7ff641a93ee1870f95ed40fd5b0134e9cd8b27a30a7600",
+        "phase": 1
+      },
+      {
+        "ply": 59,
+        "seed": 2086898329,
+        "features": "c55daf14bc25c19cf2568fbdfd7af5b4630e10f0b0e3cf9a783a00d79900cef3",
+        "phase": 1
+      },
+      {
+        "ply": 62,
+        "seed": 326100676,
+        "features": "a565a7e4c22f68fca430b1911ea6d8058120858f93ff788c7e63964bf1ceccf1",
+        "phase": 2
+      },
+      {
+        "ply": 66,
+        "seed": 1577484326,
+        "features": "9ce21e5eb499c013f24d17e4fe5a60d13d311ad44d61f5f38092995e8af5d4ef",
+        "phase": 2
+      },
+      {
+        "ply": 70,
+        "seed": 28948197,
+        "features": "09834a7cff57ec10e8ab18c7b818008de6da358dd4f0451463b82b2370b52be8",
+        "phase": 2
+      },
+      {
+        "ply": 74,
+        "seed": 2666595449,
+        "features": "e692263e30eafa7781a5e8a78bdebdc2a2409782cd3baa731ec4e1d6095c53c8",
+        "phase": 2
+      },
+      {
+        "ply": 77,
+        "seed": 1483411027,
+        "features": "f522c7e909f6e8b4fabef3f4ee3e1b016756dfc3ee5376de4f31a4b3c0e31eb8",
+        "phase": 2
+      },
+      {
+        "ply": 81,
+        "seed": 2103619412,
+        "features": "86e2f85b98b43fbbffd32ec545ac231fe03b8811227c4af98fb1c32ccb7cfd8f",
+        "phase": 2
+      },
+      {
+        "ply": 85,
+        "seed": 3131283904,
+        "features": "70de5083a16ae0cb1b9b38b4eefd039355ccecb49d41d169bdfc6c27fea963d6",
+        "phase": 2
+      },
+      {
+        "ply": 89,
+        "seed": 1313198667,
+        "features": "d30daec2942946d9d900dca30297bd608bfdc2c07dc3029e011a708cb9cf6758",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-317034761-sphere4-3",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 9.5
+    },
+    "moves": [
+      57,
+      12,
+      72,
+      37,
+      35,
+      93,
+      58,
+      36,
+      33,
+      85,
+      87,
+      38,
+      84,
+      82,
+      81,
+      92,
+      21,
+      17,
+      22,
+      7,
+      88,
+      59,
+      53,
+      56,
+      54,
+      61,
+      10,
+      51,
+      15,
+      94,
+      89,
+      74,
+      73,
+      32,
+      90,
+      69,
+      78,
+      68,
+      67,
+      41,
+      79,
+      97,
+      63,
+      46,
+      64,
+      76,
+      75,
+      71,
+      70,
+      66,
+      65,
+      8,
+      95,
+      50,
+      23,
+      18,
+      91,
+      39,
+      34,
+      96,
+      19,
+      9,
+      14,
+      27,
+      30,
+      60,
+      48,
+      28,
+      43,
+      80,
+      5,
+      6,
+      83,
+      16,
+      3,
+      1,
+      44,
+      77,
+      13,
+      86,
+      11,
+      40,
+      2,
+      26,
+      24,
+      52,
+      47,
+      4,
+      55,
+      62,
+      45,
+      29,
+      31,
+      42,
+      25,
+      -1,
+      0,
+      37,
+      32,
+      61,
+      42,
+      56,
+      36,
+      51,
+      62,
+      50,
+      60,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": 51.5,
+    "validation": false,
+    "selected": [
+      {
+        "ply": 2,
+        "seed": 125950327,
+        "features": "a78122ef77cc496a7ffb7f13fc78a06c105940a599bde2d9306109195994f823",
+        "phase": 0
+      },
+      {
+        "ply": 6,
+        "seed": 2167131111,
+        "features": "e9239a8c20cd0d5b75c56cd32226cee4d348a44ed92a6c03f6651cba88f65296",
+        "phase": 0
+      },
+      {
+        "ply": 11,
+        "seed": 3476534211,
+        "features": "bd6666b718f4dce9828a53e8b982854f64023a0c1691f40d5df4fa713330ef8e",
+        "phase": 0
+      },
+      {
+        "ply": 16,
+        "seed": 4060334926,
+        "features": "6ac821f6b73cea15adaa3708e240213d019304fccf7456cdfceb200ed12fdb5f",
+        "phase": 0
+      },
+      {
+        "ply": 20,
+        "seed": 3356406468,
+        "features": "2ea41d9ca5ad0b957d0ab2d63f06843ef7aa07efbdc44aa547d83cccca19cf75",
+        "phase": 0
+      },
+      {
+        "ply": 25,
+        "seed": 1771144564,
+        "features": "261bb78985c6247108c045a515ad313699a78d11c0b7e4e8fb3ad3cc476d1f05",
+        "phase": 0
+      },
+      {
+        "ply": 30,
+        "seed": 209208332,
+        "features": "637fe860e5a07a71396f02099745861e525ea50ef484a889433b7c3a338795a0",
+        "phase": 0
+      },
+      {
+        "ply": 34,
+        "seed": 3780297456,
+        "features": "b50dc25ff0dd9bad073130cfe882638345a8d876566005bad1ae9dcc5e6b6733",
+        "phase": 0
+      },
+      {
+        "ply": 39,
+        "seed": 1746560135,
+        "features": "50ffc465e766d05a3652e2f47dd8e4b8eb32f38fa5da0455093290237efc69a2",
+        "phase": 1
+      },
+      {
+        "ply": 43,
+        "seed": 2565848430,
+        "features": "472a5172eddf57365568a568b36ede0ccb8924b51c0e800cf6ff41d2b6c5d089",
+        "phase": 1
+      },
+      {
+        "ply": 48,
+        "seed": 3517209377,
+        "features": "b54b8cc9d7f040406d551b4869b97f7c5f96aa97ea7c11e37b7c66d34dc99487",
+        "phase": 1
+      },
+      {
+        "ply": 52,
+        "seed": 788709335,
+        "features": "4d071e5e8ad390d481bade7e5c3f37f8160fb8f4a5c72d4e81127e77d145cfdf",
+        "phase": 1
+      },
+      {
+        "ply": 57,
+        "seed": 282149843,
+        "features": "69fb97a5cc262387c64f7d328e5e1fffcb27c2279e1a3b8f5760399e4233554f",
+        "phase": 1
+      },
+      {
+        "ply": 61,
+        "seed": 24129743,
+        "features": "7145354435cb4a8a5823ed0cc8a6badfd03ad7efc90d74d0852ebebbd220bb81",
+        "phase": 1
+      },
+      {
+        "ply": 66,
+        "seed": 3935123937,
+        "features": "e8ae478fafa9885f65a03c4e8b52d1842ffd47877e9d68384ce8b06da398ee08",
+        "phase": 1
+      },
+      {
+        "ply": 70,
+        "seed": 3298584386,
+        "features": "8bcc921036239e15d72b9b468eb05ac0c35bbb25ffd132dd852fbf8418c0487c",
+        "phase": 1
+      },
+      {
+        "ply": 75,
+        "seed": 3191098424,
+        "features": "460ef22e2b7dea0b3ed9d0fc04e48018f7f0500193317c633b1b34b52bfd8cb6",
+        "phase": 2
+      },
+      {
+        "ply": 79,
+        "seed": 3912167261,
+        "features": "3f0456e4154c23a5c95cbfb16d672a3a988091c59e68eb81d1381f83693a8f8b",
+        "phase": 2
+      },
+      {
+        "ply": 83,
+        "seed": 2097941404,
+        "features": "0fb4abb4a6db8e64b01f520a0f9df968af957df2be963084f2b44dce93883ef0",
+        "phase": 2
+      },
+      {
+        "ply": 88,
+        "seed": 708346004,
+        "features": "10a9a8f6efcb1a51fdc92d44dc8b253cc62ae88ed1d802a84c696755f8a04cb3",
+        "phase": 2
+      },
+      {
+        "ply": 92,
+        "seed": 3705059552,
+        "features": "548a701457a363b13c0030a4adc3a05ec22bba521efdd565a25e443abfa9dfad",
+        "phase": 2
+      },
+      {
+        "ply": 97,
+        "seed": 2120041403,
+        "features": "47b434e6c4577ddbd9f6de6071799230badc7f2be97844773b1369ef3e303491",
+        "phase": 2
+      },
+      {
+        "ply": 101,
+        "seed": 3957953876,
+        "features": "e73bf38185eadffc13a67088750c1538f64565fdb63dcf9a288a0fce047b25a0",
+        "phase": 2
+      },
+      {
+        "ply": 105,
+        "seed": 3448745451,
+        "features": "4eebe6bad8e04d665295fbb90a61edf882208b6ab1f8dd2e93883bf2d8038a89",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 0
+    },
+    "moves": [
+      72,
+      93,
+      57,
+      61,
+      56,
+      62,
+      12,
+      42,
+      55,
+      90,
+      60,
+      63,
+      58,
+      47,
+      77,
+      14,
+      59,
+      13,
+      11,
+      37,
+      67,
+      8,
+      64,
+      7,
+      6,
+      32,
+      78,
+      27,
+      48,
+      43,
+      95,
+      96,
+      34,
+      2,
+      39,
+      1,
+      44,
+      97,
+      79,
+      51,
+      50,
+      46,
+      76,
+      18,
+      22,
+      23,
+      75,
+      68,
+      88,
+      17,
+      16,
+      0,
+      5,
+      35,
+      87,
+      30,
+      86,
+      40,
+      74,
+      69,
+      21,
+      94,
+      53,
+      3,
+      33,
+      81,
+      84,
+      82,
+      65,
+      15,
+      20,
+      89,
+      80,
+      54,
+      85,
+      28,
+      25,
+      26,
+      38,
+      73,
+      45,
+      52,
+      10,
+      36,
+      29,
+      92,
+      71,
+      4,
+      82,
+      19,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": 4,
+    "validation": true,
+    "selected": [
+      {
+        "ply": 1,
+        "seed": 2330556225,
+        "features": "11528b4a8b9982d667bbe3782cf59cc10b3bc4fd09f4d4163ac8def8ec7dbb13",
+        "phase": 0
+      },
+      {
+        "ply": 5,
+        "seed": 3279227578,
+        "features": "aed94d06f57b6493aa3fe8f804e4964fcd6661930af9c7802b9a34fc096c683b",
+        "phase": 0
+      },
+      {
+        "ply": 9,
+        "seed": 3014089372,
+        "features": "5490d69da5e7586e39f7994de99afa0db328b23f52057bd08136c3a65ab2fddb",
+        "phase": 0
+      },
+      {
+        "ply": 13,
+        "seed": 275743428,
+        "features": "fb3fbe21ec7396c9a22c4ba199ef2339b95af17b210863b25a814851874fa763",
+        "phase": 0
+      },
+      {
+        "ply": 17,
+        "seed": 3912046223,
+        "features": "2f53bc5bd34d2d78d59c48f48129dc504bd9d52756c526e25a9fde8abe5ec1ce",
+        "phase": 0
+      },
+      {
+        "ply": 21,
+        "seed": 1849133825,
+        "features": "55c212d8d1e1b9c1e4c519477ab7fe19c1988c64803a3532101057bde8e47ecb",
+        "phase": 0
+      },
+      {
+        "ply": 25,
+        "seed": 2133907135,
+        "features": "f5bb9a2393670cdbac7e027169981c19bd879a12ae0b25be45febddc95840cd1",
+        "phase": 0
+      },
+      {
+        "ply": 29,
+        "seed": 3270406538,
+        "features": "5a63ea093d6e8de99437d52052695095d3460704d711759151a05fafa7298f13",
+        "phase": 0
+      },
+      {
+        "ply": 32,
+        "seed": 1203319223,
+        "features": "5501be8077c080dff7791754be5db769c31721b0a5757e488f11a6a2fc48776e",
+        "phase": 1
+      },
+      {
+        "ply": 36,
+        "seed": 2501527839,
+        "features": "1396f9f439dd208213ca552f3e06ed7f74bdc661c9d1899c269c60b09de2be11",
+        "phase": 1
+      },
+      {
+        "ply": 40,
+        "seed": 1741701464,
+        "features": "c4980846e6ef3a92b89cb4fd0b1af7c3897310cbb31cf6e2410e2e541725ba2c",
+        "phase": 1
+      },
+      {
+        "ply": 44,
+        "seed": 779551570,
+        "features": "dbb858cf4d4c400d0154155ad0db72b29346a02391f01a083961c8911bf5a2e6",
+        "phase": 1
+      },
+      {
+        "ply": 48,
+        "seed": 1430699831,
+        "features": "6b0fb3a839a5f092ef4d49734e8df9ec371f22c5269b152bcf7fa21b8d6c16c2",
+        "phase": 1
+      },
+      {
+        "ply": 52,
+        "seed": 622779444,
+        "features": "f592fec95821d54e4201d75a0301bd70bdde17e5afd1325462a6e5de7e540f5b",
+        "phase": 1
+      },
+      {
+        "ply": 56,
+        "seed": 3154870369,
+        "features": "ea15eaa1aab8a1ba9b068f227264d2e6abb5f47d932174295c6c9284a4eddb08",
+        "phase": 1
+      },
+      {
+        "ply": 60,
+        "seed": 2866871081,
+        "features": "baac34b40a9adc88cdc01a3e3801ac1e0d4870f3a978e8b7dd34aacc628d3e99",
+        "phase": 1
+      },
+      {
+        "ply": 63,
+        "seed": 1552871308,
+        "features": "560c53c2d60314935e490d3b840377f9872fb0aa8d9a2f3b0c50712bbbc3264f",
+        "phase": 2
+      },
+      {
+        "ply": 67,
+        "seed": 2005954759,
+        "features": "3fc280aa6806ca852afefd83806be0bc1804a0cb372d6718f43f5e31e217b9fa",
+        "phase": 2
+      },
+      {
+        "ply": 71,
+        "seed": 1108559721,
+        "features": "34998f7cb66ee44453e118a2390751588456746ca60d75105236d1802a6f5ba0",
+        "phase": 2
+      },
+      {
+        "ply": 75,
+        "seed": 3322345224,
+        "features": "e4cbfa3f3d9024f159997b229e985d8ac4fa88314b354dc93fd4da834c72685c",
+        "phase": 2
+      },
+      {
+        "ply": 78,
+        "seed": 2911383965,
+        "features": "6d64a592907b4d92181f07e0341b33b8807acb354a6ebe29aa5fa1667069ba74",
+        "phase": 2
+      },
+      {
+        "ply": 82,
+        "seed": 4112021111,
+        "features": "cbb3afb112e1bca33277b984efc8354fc07f0d08d01fe90b87057ad526b2afde",
+        "phase": 2
+      },
+      {
+        "ply": 86,
+        "seed": 272817024,
+        "features": "87585d7fadc85fe4bbebbf7cdb6a396c77d2c9bb135d99bcd9c076a220ee515e",
+        "phase": 2
+      },
+      {
+        "ply": 90,
+        "seed": 3592478758,
+        "features": "4146c580d12dbf72b2171edda4298812948ed1e1d897fe487f83f53da59ac67f",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-317034761-sphere4-5",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 3.5
+    },
+    "moves": [
+      93,
+      57,
+      11,
+      72,
+      36,
+      84,
+      94,
+      77,
+      16,
+      58,
+      35,
+      87,
+      37,
+      67,
+      6,
+      56,
+      74,
+      81,
+      21,
+      22,
+      66,
+      17,
+      12,
+      47,
+      71,
+      42,
+      41,
+      46,
+      38,
+      43,
+      33,
+      44,
+      73,
+      68,
+      69,
+      39,
+      34,
+      96,
+      95,
+      59,
+      92,
+      54,
+      89,
+      18,
+      13,
+      19,
+      70,
+      14,
+      9,
+      82,
+      8,
+      88,
+      78,
+      61,
+      30,
+      26,
+      86,
+      83,
+      75,
+      64,
+      5,
+      15,
+      80,
+      51,
+      50,
+      55,
+      1,
+      27,
+      28,
+      40,
+      63,
+      97,
+      48,
+      90,
+      3,
+      53,
+      24,
+      65,
+      23,
+      32,
+      45,
+      2,
+      76,
+      52,
+      49,
+      7,
+      60,
+      31,
+      91,
+      29,
+      62,
+      25,
+      20,
+      4,
+      79,
+      10,
+      85,
+      52,
+      51,
+      53,
+      57,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": 82.5,
+    "validation": false,
+    "selected": [
+      {
+        "ply": 2,
+        "seed": 2563520088,
+        "features": "cf75a31579086a0c7867c347f1ab1349cd15666d2deeed50bc17c27b14771d8f",
+        "phase": 0
+      },
+      {
+        "ply": 6,
+        "seed": 3469653011,
+        "features": "7d7f3cd0f856e4b045f4a693475d80996993dc1df92ffe840ab72ed6b345e8c1",
+        "phase": 0
+      },
+      {
+        "ply": 10,
+        "seed": 1122515431,
+        "features": "0b0d7684e9162ec4e447bb1391822e188dd106780de8516525d5bb5c353c0841",
+        "phase": 0
+      },
+      {
+        "ply": 15,
+        "seed": 3891455032,
+        "features": "068ab13c900a0cdc8b3e3b954b67e882e7c5bdc8663b86d759ccd3b177cd2c26",
+        "phase": 0
+      },
+      {
+        "ply": 19,
+        "seed": 1420823357,
+        "features": "fff0b5b99660958e32c481c5ca49b4aa9ad74b0c7dfdd6aa7d7273937faa753d",
+        "phase": 0
+      },
+      {
+        "ply": 24,
+        "seed": 980731300,
+        "features": "23780d3b4f02825eaaaeb8198364841436c216babea88c66d5c3650787ce8e03",
+        "phase": 0
+      },
+      {
+        "ply": 28,
+        "seed": 949049490,
+        "features": "507c5be541e0ac786d3dbde6d319f71807bbeaaefbd9ba82fa33364d2f734a83",
+        "phase": 0
+      },
+      {
+        "ply": 32,
+        "seed": 1617316860,
+        "features": "63456f3d7142f481c979216ad05e09e997536416ca3d1cb8d21017e4b23344c0",
+        "phase": 0
+      },
+      {
+        "ply": 37,
+        "seed": 462821711,
+        "features": "5db105d96999b22c223ba28966f4bff6699ac574592530c9b5e3c8c63222d21c",
+        "phase": 1
+      },
+      {
+        "ply": 41,
+        "seed": 1792180442,
+        "features": "622340c463a6385d5ae1a7531ea8ce27c1eed095fd69bca4b5ecf54ee77105da",
+        "phase": 1
+      },
+      {
+        "ply": 45,
+        "seed": 1176967416,
+        "features": "bc38cea85a6257031112f0a76839da8fff2f825f6adb95ea4fb80e6352c7595e",
+        "phase": 1
+      },
+      {
+        "ply": 49,
+        "seed": 2640663453,
+        "features": "4c832e455978ab8f542f735fd524647ed10458a3862f869c38579d7393487c8a",
+        "phase": 1
+      },
+      {
+        "ply": 54,
+        "seed": 1290828010,
+        "features": "2167b723d7c41adf5ec2d672b4bfa8847c4f925ef6a455abbca2c268836c036a",
+        "phase": 1
+      },
+      {
+        "ply": 58,
+        "seed": 2321647739,
+        "features": "83a00583172086d737b416c014701733e8e133d1a2baf11c1cf2faac8359584a",
+        "phase": 1
+      },
+      {
+        "ply": 62,
+        "seed": 4109488743,
+        "features": "eadf98ce7077779c7734bcf78bab8c63dd402f0ff421539266a642eb8c7abc58",
+        "phase": 1
+      },
+      {
+        "ply": 66,
+        "seed": 2362852900,
+        "features": "dd1ccf920fd870e4a752ad882a7e0b473d24d5b4c905bd4446ba59887fe14168",
+        "phase": 1
+      },
+      {
+        "ply": 71,
+        "seed": 3888000261,
+        "features": "9f1684717f61c46e96521c6dad941c47ed2241db644580007e419f8da56dc77a",
+        "phase": 2
+      },
+      {
+        "ply": 75,
+        "seed": 3444773275,
+        "features": "661a53e6c0d230a231f61d5aa1d84fb2d25b03f08ac87089fd599634abfa1c8f",
+        "phase": 2
+      },
+      {
+        "ply": 79,
+        "seed": 1326417633,
+        "features": "a6add2d4ce74bb3e96e485e904d4fd00b43fe55d16c388025839d0015cdf2911",
+        "phase": 2
+      },
+      {
+        "ply": 83,
+        "seed": 984455565,
+        "features": "a9786acdda487b5a3943b2b68a1fa581468f153affd1921cc2750ba6413024b4",
+        "phase": 2
+      },
+      {
+        "ply": 87,
+        "seed": 1145446593,
+        "features": "61ed39fde5a95f20d075938713480a6fdc04d3abaede482056d9a4ed28ac5b78",
+        "phase": 2
+      },
+      {
+        "ply": 91,
+        "seed": 1216322938,
+        "features": "9d01445e145f5d8cc1c53f975f5ae8eac0e86409c96e5cbab27cdbb94488f45d",
+        "phase": 2
+      },
+      {
+        "ply": 95,
+        "seed": 2662064705,
+        "features": "63f1967ebd468579b559908603f3908a0877149c726672e1ceb911d264b35dd2",
+        "phase": 2
+      },
+      {
+        "ply": 99,
+        "seed": 2341147095,
+        "features": "382ccf9d7e8a1efead8c3cc7bbe2aa0e357f983b43429c09fabf1e211f8e2604",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-317034761-sphere4-6",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 6.5
+    },
+    "moves": [
+      84,
+      36,
+      93,
+      72,
+      12,
+      58,
+      83,
+      57,
+      92,
+      67,
+      59,
+      56,
+      55,
+      94,
+      97,
+      91,
+      17,
+      22,
+      7,
+      37,
+      96,
+      53,
+      79,
+      54,
+      74,
+      69,
+      85,
+      38,
+      73,
+      77,
+      2,
+      35,
+      70,
+      87,
+      86,
+      88,
+      75,
+      76,
+      30,
+      31,
+      68,
+      23,
+      18,
+      24,
+      89,
+      51,
+      50,
+      1,
+      6,
+      39,
+      44,
+      34,
+      43,
+      3,
+      42,
+      8,
+      9,
+      21,
+      16,
+      20,
+      15,
+      65,
+      82,
+      47,
+      41,
+      26,
+      64,
+      63,
+      71,
+      48,
+      40,
+      61,
+      19,
+      0,
+      5,
+      90,
+      14,
+      46,
+      66,
+      95,
+      78,
+      13,
+      45,
+      60,
+      25,
+      29,
+      52,
+      4,
+      27,
+      28,
+      32,
+      -1,
+      33,
+      62,
+      32,
+      27,
+      33,
+      27,
+      28,
+      62,
+      26,
+      57,
+      58,
+      61,
+      56,
+      34,
+      63,
+      36,
+      37,
+      39,
+      38,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": 35.5,
+    "validation": false,
+    "selected": [
+      {
+        "ply": 2,
+        "seed": 3038444113,
+        "features": "55c47d9f2cd69cc810b60c4b0de3e5a3cef93a8571bcb2e26cff705bc89690d7",
+        "phase": 0
+      },
+      {
+        "ply": 7,
+        "seed": 4262036482,
+        "features": "a0b2c2bf4d87f139ac9176a8cd96787873c9772c30eaa7875d6be7d2a010e096",
+        "phase": 0
+      },
+      {
+        "ply": 11,
+        "seed": 2470772638,
+        "features": "c957e3931a89b9ce92e96a5e3eb6869aa604e11cbf1057f231854857dea54942",
+        "phase": 0
+      },
+      {
+        "ply": 16,
+        "seed": 1713858068,
+        "features": "df55be8d3afea376e97bde8485f63b58e2923188042ac8add781e67d383fa83d",
+        "phase": 0
+      },
+      {
+        "ply": 21,
+        "seed": 457182939,
+        "features": "90fc6de47ce0bc79f4c44e8be1fa6c8782e5ccd0dc210bdef65edc8bd6857bb8",
+        "phase": 0
+      },
+      {
+        "ply": 26,
+        "seed": 762649668,
+        "features": "97daa21dc54ecc46ca31fec31532fc0fa0d586fb6c9bb1acf3815f97cc1f902e",
+        "phase": 0
+      },
+      {
+        "ply": 30,
+        "seed": 932054823,
+        "features": "a1d96af222b10aa5ee4bc9c154181b3e0c425ab05d1a8e56ba0cb392c9160b14",
+        "phase": 0
+      },
+      {
+        "ply": 35,
+        "seed": 212061047,
+        "features": "4de08e2098788d21de80e2ab68ba58cf2433ce8d77b46b096dad1078bd00277c",
+        "phase": 0
+      },
+      {
+        "ply": 40,
+        "seed": 4043717509,
+        "features": "fa547d7212a22ffb4b121d81f13de08fbc8f545617caa8954f6ef8b5171ce20f",
+        "phase": 1
+      },
+      {
+        "ply": 45,
+        "seed": 940661322,
+        "features": "e8b1f54565ba17098f92a53dc1b7f161ace4adeb0271852c09db0a98f5cb05ce",
+        "phase": 1
+      },
+      {
+        "ply": 49,
+        "seed": 4280246470,
+        "features": "a7689266281690681d3edca5e611849fbcb61325c9b391e73c8070c94b907e41",
+        "phase": 1
+      },
+      {
+        "ply": 54,
+        "seed": 1130552514,
+        "features": "c27854a39564c97745e60cfff417df639311fb4db2cbf3635701ac0c335807ee",
+        "phase": 1
+      },
+      {
+        "ply": 59,
+        "seed": 1137689602,
+        "features": "dc0c6a28fcc1853ef511b448a911b4bb9ee875fa55614fcddd3d0afc096bf3a9",
+        "phase": 1
+      },
+      {
+        "ply": 64,
+        "seed": 1653753349,
+        "features": "becbe3c757b68d2a3a9e3978b2002259199ddff433c7ea11792fcf1172b0fd4e",
+        "phase": 1
+      },
+      {
+        "ply": 68,
+        "seed": 3143831520,
+        "features": "dd114356011505bfef36e3a3a6e656c0e8d052b8ef14eef9b2835ad08a68314e",
+        "phase": 1
+      },
+      {
+        "ply": 73,
+        "seed": 2699998967,
+        "features": "6833b40e4b8fff9ea75fe1d43880c6a7262127f668540a11de0c65a923eba271",
+        "phase": 1
+      },
+      {
+        "ply": 78,
+        "seed": 1182710943,
+        "features": "942b2844cedc511a40957b68efcc6ed536c97aca96da2827cd0d3ef977ba4f6b",
+        "phase": 2
+      },
+      {
+        "ply": 82,
+        "seed": 701107218,
+        "features": "3cc7b56d3212d6fd7dc56343523be5b095b7885f1e92db3200cd92581604a1e9",
+        "phase": 2
+      },
+      {
+        "ply": 87,
+        "seed": 1644723693,
+        "features": "f2ea0c880de9e7c27a3c046c56563ce209e50fd7ef692b216079f426e34be4f4",
+        "phase": 2
+      },
+      {
+        "ply": 91,
+        "seed": 2417525416,
+        "features": "0ddda145b0f4c8f0c75029d02f6c3efb4e4c67f1c79eb09ac25aaa6849157c35",
+        "phase": 2
+      },
+      {
+        "ply": 96,
+        "seed": 1074333285,
+        "features": "7035a1f2752e69ad2f7284e1d855c2467fad4ae261e2ab93ed40e73e72f088d5",
+        "phase": 2
+      },
+      {
+        "ply": 100,
+        "seed": 3784795730,
+        "features": "5a4358f8e9d508ab7b4dfc5bf1e626889ce02a42ab56d93099b4028e9d084fbd",
+        "phase": 2
+      },
+      {
+        "ply": 105,
+        "seed": 1248108817,
+        "features": "6592156c319640ef47e17e2b096435e6f912e4194b73c259cdea5235776bf291",
+        "phase": 2
+      },
+      {
+        "ply": 109,
+        "seed": 1772196997,
+        "features": "a12566ba9641a1d3783e9547299a4da818341dc378dc42dd17e71d44c2d1519a",
+        "phase": 2
+      }
+    ]
+  },
+  {
+    "spec": {
+      "gameId": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "kind": "sphere",
+      "size": 4,
+      "komi": 9.5
+    },
+    "moves": [
+      11,
+      72,
+      37,
+      57,
+      90,
+      83,
+      36,
+      77,
+      96,
+      58,
+      16,
+      84,
+      35,
+      85,
+      6,
+      59,
+      87,
+      88,
+      86,
+      67,
+      91,
+      80,
+      60,
+      5,
+      1,
+      62,
+      51,
+      27,
+      32,
+      47,
+      89,
+      54,
+      21,
+      66,
+      22,
+      26,
+      33,
+      92,
+      93,
+      68,
+      23,
+      69,
+      95,
+      42,
+      41,
+      43,
+      46,
+      44,
+      97,
+      39,
+      34,
+      10,
+      15,
+      82,
+      76,
+      75,
+      79,
+      74,
+      78,
+      31,
+      52,
+      53,
+      71,
+      65,
+      9,
+      3,
+      8,
+      2,
+      7,
+      28,
+      64,
+      55,
+      56,
+      94,
+      48,
+      30,
+      50,
+      19,
+      24,
+      18,
+      13,
+      40,
+      17,
+      38,
+      63,
+      0,
+      61,
+      49,
+      25,
+      20,
+      4,
+      45,
+      29,
+      70,
+      73,
+      -1,
+      -1
+    ],
+    "ended": true,
+    "margin": 19.5,
+    "validation": true,
+    "selected": [
+      {
+        "ply": 2,
+        "seed": 3786843089,
+        "features": "e264d72d6dc688299e4495fd2604712672e5f59daa013d893b9c6059a5f6e5ec",
+        "phase": 0
+      },
+      {
+        "ply": 6,
+        "seed": 342742918,
+        "features": "c48af0e61784607252ba7c3c620b1213ddfd36797805496a0bc97df5e9bdd5ca",
+        "phase": 0
+      },
+      {
+        "ply": 10,
+        "seed": 3610286169,
+        "features": "41c18426f8d5a1f55262b764fc6ad15306226820fc5153e4a756cbf3340548c9",
+        "phase": 0
+      },
+      {
+        "ply": 14,
+        "seed": 3082461272,
+        "features": "0d46ffb03af6d25118d694ac69574e643d5f5e81bc802964b0a651df0f2f6f43",
+        "phase": 0
+      },
+      {
+        "ply": 18,
+        "seed": 450607861,
+        "features": "bce1916f04bafd2cee66d28080cd2fa1b06f0ed976940d91e7a8237bef568f52",
+        "phase": 0
+      },
+      {
+        "ply": 22,
+        "seed": 867415702,
+        "features": "3ef40f856904f59e806f9b6c6fed2be15145a1f6ff53118fead014160302f5d4",
+        "phase": 0
+      },
+      {
+        "ply": 26,
+        "seed": 1689008964,
+        "features": "01f697df63687aba48a72c0552f290a0f842b30a29e28dea43ebfa41cf8260e6",
+        "phase": 0
+      },
+      {
+        "ply": 30,
+        "seed": 4168830710,
+        "features": "4b5392573495628a9b64c43f86a8aa669e1dc1a607b20460315cf43f0bcaa267",
+        "phase": 0
+      },
+      {
+        "ply": 35,
+        "seed": 3918025593,
+        "features": "64ffa5093adbd05b79769d1c293531ebd536de54133941d5dab495cc2ac4d9ed",
+        "phase": 1
+      },
+      {
+        "ply": 39,
+        "seed": 1315253336,
+        "features": "4e5faf933b4e7b2ca2d05036d004195ba05791a62304ec67a52a833754430593",
+        "phase": 1
+      },
+      {
+        "ply": 43,
+        "seed": 715906634,
+        "features": "d34c9a8706980d98423823e260d3cc344814eac0acc9d9ee90d1e819cc498353",
+        "phase": 1
+      },
+      {
+        "ply": 47,
+        "seed": 881401235,
+        "features": "aec0b01fc1fab9ab7f900e242b525ad322d80aa3e71bc163253967d858c7a07e",
+        "phase": 1
+      },
+      {
+        "ply": 51,
+        "seed": 980368687,
+        "features": "b0f1e54bc02eb8f5620453e5ffeb5311dd89ae1f116325b39136a16f3e36f020",
+        "phase": 1
+      },
+      {
+        "ply": 55,
+        "seed": 3908326448,
+        "features": "0facacad7b40477daaaa5146c70dee7dbb934cb82fef02f1da1dd1d323c76602",
+        "phase": 1
+      },
+      {
+        "ply": 59,
+        "seed": 3779365029,
+        "features": "2efd552171e78ae244432cd9ce7d7d6f83953bba87918a35a8f5230416a919a0",
+        "phase": 1
+      },
+      {
+        "ply": 63,
+        "seed": 4247631355,
+        "features": "f1720d8ea7eea99827064ad42c6364f9ad378ee62393208c836d030226f2d2d8",
+        "phase": 1
+      },
+      {
+        "ply": 67,
+        "seed": 1894642150,
+        "features": "fa441b8aa91e318c27310b3b18870a65459ca4019e3acddfd87e99f1c8aa648b",
+        "phase": 2
+      },
+      {
+        "ply": 71,
+        "seed": 1946391892,
+        "features": "624ab5d94a472b3568f2f75616b70f8f8681bb127309aa87685228bc862dbfeb",
+        "phase": 2
+      },
+      {
+        "ply": 75,
+        "seed": 3417771698,
+        "features": "ed388ba832bde97379fa11119f2c50d0111e29c145e45510f9c498783312708d",
+        "phase": 2
+      },
+      {
+        "ply": 79,
+        "seed": 2228124412,
+        "features": "174b5cb91b9155788a5ff9e9bac1654a10568fbf90f95126a96eed066685f130",
+        "phase": 2
+      },
+      {
+        "ply": 83,
+        "seed": 4174351054,
+        "features": "af777bfa16df79221fb62017dcbf9fe16b2a3a891e32614d5c48a13e9461b20f",
+        "phase": 2
+      },
+      {
+        "ply": 87,
+        "seed": 3638257933,
+        "features": "52ebb54d546b395ad8b058dbe7d4f55e6138818561184bbbc198e96e399dc06f",
+        "phase": 2
+      },
+      {
+        "ply": 91,
+        "seed": 2165149154,
+        "features": "160f8bd637951e02495ccf3921f7efecc9ada0114c93b7b81684ff459100763c",
+        "phase": 2
+      },
+      {
+        "ply": 95,
+        "seed": 3019212563,
+        "features": "2acbfe681e3e18a73d5bc61dffa7cc4fffca00c6b0e9706e694f1b170879b1d1",
+        "phase": 2
+      }
+    ]
+  }
+]

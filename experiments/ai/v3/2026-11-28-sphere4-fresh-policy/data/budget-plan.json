@@ -1,0 +1,11 @@
+{
+  "visits": 128,
+  "seeds": [
+    952351023,
+    1188877771,
+    1423721059,
+    171377273
+  ],
+  "pairsPerSeed": 8,
+  "decision": "Standalone fixed 64-game comparison against 64 visits at FPU 1 on fresh openings. No interim or selection. Report colour-paired bootstrap uncertainty. Not part of the equal-budget candidate screen."
+}

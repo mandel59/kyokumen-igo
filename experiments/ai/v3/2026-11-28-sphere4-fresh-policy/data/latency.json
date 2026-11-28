@@ -1,0 +1,1537 @@
+{
+  "cpu": "AMD Ryzen 7 3700X 8-Core Processor             ",
+  "node": "v26.13.0",
+  "threads": 1,
+  "positions": 24,
+  "stats": {
+    "current": {
+      "calls": 72,
+      "p50": 27.84979999999996,
+      "p95": 31.38810000000001
+    },
+    "reduced-fpu": {
+      "calls": 72,
+      "p50": 27.68040000000019,
+      "p95": 31.1841000000004
+    },
+    "double-budget": {
+      "calls": 72,
+      "p50": 54.947799999999916,
+      "p95": 63.088500000000295
+    }
+  },
+  "measurements": [
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 10,
+      "rep": 0,
+      "arm": "current",
+      "ms": 26.645599999999945
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 10,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 27.754099999999994
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 10,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 53.399400000000014
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 10,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 26.711400000000026
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 10,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 58.295600000000036
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 10,
+      "rep": 1,
+      "arm": "current",
+      "ms": 31.38810000000001
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 10,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 56.05970000000002
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 10,
+      "rep": 2,
+      "arm": "current",
+      "ms": 28.04060000000004
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 10,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 27.10820000000001
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 28,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 26.91420000000005
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 28,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 54.1640000000001
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 28,
+      "rep": 0,
+      "arm": "current",
+      "ms": 28.511999999999944
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 28,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 55.33580000000006
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 28,
+      "rep": 1,
+      "arm": "current",
+      "ms": 27.394399999999905
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 28,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 27.30230000000006
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 28,
+      "rep": 2,
+      "arm": "current",
+      "ms": 27.853799999999865
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 28,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 27.4683
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 28,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 54.77350000000001
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 45,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 56.17659999999978
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 45,
+      "rep": 0,
+      "arm": "current",
+      "ms": 31.67710000000011
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 45,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 31.458399999999983
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 45,
+      "rep": 1,
+      "arm": "current",
+      "ms": 28.25890000000004
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 45,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 27.963600000000042
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 45,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 55.33239999999978
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 45,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 29.417999999999893
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 45,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 56.613000000000056
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 45,
+      "rep": 2,
+      "arm": "current",
+      "ms": 28.143699999999853
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 63,
+      "rep": 0,
+      "arm": "current",
+      "ms": 29.77669999999989
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 63,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 29.529700000000048
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 63,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 57.21309999999994
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 63,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 28.779399999999896
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 63,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 63.118799999999965
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 63,
+      "rep": 1,
+      "arm": "current",
+      "ms": 31.379000000000133
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 63,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 57.302700000000186
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 63,
+      "rep": 2,
+      "arm": "current",
+      "ms": 27.83270000000016
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 63,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 27.846000000000004
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 80,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 27.646099999999933
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 80,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 56.06320000000005
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 80,
+      "rep": 0,
+      "arm": "current",
+      "ms": 28.981900000000223
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 80,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 54.947799999999916
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 80,
+      "rep": 1,
+      "arm": "current",
+      "ms": 28.304099999999835
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 80,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 27.614199999999983
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 80,
+      "rep": 2,
+      "arm": "current",
+      "ms": 28.172900000000027
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 80,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 27.80069999999978
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 80,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 55.40480000000025
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 97,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 57.55759999999964
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 97,
+      "rep": 0,
+      "arm": "current",
+      "ms": 29.55670000000009
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 97,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 29.851199999999608
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 97,
+      "rep": 1,
+      "arm": "current",
+      "ms": 28.728999999999814
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 97,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 29.659000000000106
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 97,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 56.738200000000234
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 97,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 28.86999999999989
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 97,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 57.01680000000033
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-4",
+      "ply": 97,
+      "rep": 2,
+      "arm": "current",
+      "ms": 28.840299999999843
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 9,
+      "rep": 0,
+      "arm": "current",
+      "ms": 26.563700000000154
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 9,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 26.444299999999657
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 9,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 54.33360000000039
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 9,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 27.916999999999916
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 9,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 59.3748999999998
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 9,
+      "rep": 1,
+      "arm": "current",
+      "ms": 30.919900000000325
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 9,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 59.64949999999999
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 9,
+      "rep": 2,
+      "arm": "current",
+      "ms": 29.93560000000025
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 9,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 30.73010000000022
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 23,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 27.08779999999979
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 23,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 54.30560000000014
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 23,
+      "rep": 0,
+      "arm": "current",
+      "ms": 26.7487000000001
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 23,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 54.066499999999905
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 23,
+      "rep": 1,
+      "arm": "current",
+      "ms": 26.993099999999686
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 23,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 31.292899999999918
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 23,
+      "rep": 2,
+      "arm": "current",
+      "ms": 27.67450000000008
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 23,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 26.83159999999998
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 23,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 53.46260000000029
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 38,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 54.4373999999998
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 38,
+      "rep": 0,
+      "arm": "current",
+      "ms": 28.26949999999988
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 38,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 27.251999999999953
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 38,
+      "rep": 1,
+      "arm": "current",
+      "ms": 27.84979999999996
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 38,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 27.73530000000028
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 38,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 53.810199999999895
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 38,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 26.773999999999887
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 38,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 55.03639999999996
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 38,
+      "rep": 2,
+      "arm": "current",
+      "ms": 27.100299999999606
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 52,
+      "rep": 0,
+      "arm": "current",
+      "ms": 28.504999999999654
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 52,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 27.76110000000017
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 52,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 54.59360000000015
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 52,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 30.025700000000143
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 52,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 63.088500000000295
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 52,
+      "rep": 1,
+      "arm": "current",
+      "ms": 31.590599999999995
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 52,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 55.640699999999924
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 52,
+      "rep": 2,
+      "arm": "current",
+      "ms": 27.503799999999956
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 52,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 27.651100000000042
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 67,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 27.480400000000373
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 67,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 54.59910000000036
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 67,
+      "rep": 0,
+      "arm": "current",
+      "ms": 28.01380000000063
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 67,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 55.49510000000009
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 67,
+      "rep": 1,
+      "arm": "current",
+      "ms": 28.093800000000556
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 67,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 30.11160000000018
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 67,
+      "rep": 2,
+      "arm": "current",
+      "ms": 27.97939999999926
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 67,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 27.792600000000675
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 67,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 57.228399999999965
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 81,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 52.919700000000375
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 81,
+      "rep": 0,
+      "arm": "current",
+      "ms": 26.705400000000736
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 81,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 27.423900000000685
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 81,
+      "rep": 1,
+      "arm": "current",
+      "ms": 27.059399999999187
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 81,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 27.804000000000087
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 81,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 59.34900000000016
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 81,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 31.1841000000004
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 81,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 58.79519999999957
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-160021431-sphere4-7",
+      "ply": 81,
+      "rep": 2,
+      "arm": "current",
+      "ms": 26.887899999999718
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 9,
+      "rep": 0,
+      "arm": "current",
+      "ms": 30.298499999999876
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 9,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 28.63220000000001
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 9,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 56.54660000000058
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 9,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 31.17199999999957
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 9,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 66.77680000000055
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 9,
+      "rep": 1,
+      "arm": "current",
+      "ms": 27.1854000000003
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 9,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 53.368099999999686
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 9,
+      "rep": 2,
+      "arm": "current",
+      "ms": 28.72859999999946
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 9,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 28.462499999999636
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 25,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 27.603799999999865
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 25,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 54.488900000000285
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 25,
+      "rep": 0,
+      "arm": "current",
+      "ms": 27.76760000000013
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 25,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 53.549300000000585
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 25,
+      "rep": 1,
+      "arm": "current",
+      "ms": 31.312399999999798
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 25,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 27.756599999999708
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 25,
+      "rep": 2,
+      "arm": "current",
+      "ms": 26.890800000000127
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 25,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 27.20300000000043
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 25,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 55.637799999999515
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 40,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 58.57170000000042
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 40,
+      "rep": 0,
+      "arm": "current",
+      "ms": 28.77009999999973
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 40,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 28.210699999999633
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 40,
+      "rep": 1,
+      "arm": "current",
+      "ms": 28.167199999999866
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 40,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 27.397399999999834
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 40,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 55.78740000000016
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 40,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 28.2529999999997
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 40,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 54.02419999999984
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 40,
+      "rep": 2,
+      "arm": "current",
+      "ms": 27.529099999999744
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 56,
+      "rep": 0,
+      "arm": "current",
+      "ms": 28.02179999999953
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 56,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 28.58719999999994
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 56,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 57.659599999999955
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 56,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 31.929399999999987
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 56,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 61.487700000000586
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 56,
+      "rep": 1,
+      "arm": "current",
+      "ms": 27.76220000000012
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 56,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 54.80949999999939
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 56,
+      "rep": 2,
+      "arm": "current",
+      "ms": 27.462099999999737
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 56,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 27.485899999999674
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 71,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 28.346199999999953
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 71,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 54.560599999999795
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 71,
+      "rep": 0,
+      "arm": "current",
+      "ms": 27.430199999999786
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 71,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 54.03719999999976
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 71,
+      "rep": 1,
+      "arm": "current",
+      "ms": 27.574800000000323
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 71,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 27.247699999999895
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 71,
+      "rep": 2,
+      "arm": "current",
+      "ms": 27.448199999999815
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 71,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 27.68040000000019
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 71,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 55.109300000000076
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 86,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 44.50700000000052
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 86,
+      "rep": 0,
+      "arm": "current",
+      "ms": 24.95349999999962
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 86,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 24.89469999999983
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 86,
+      "rep": 1,
+      "arm": "current",
+      "ms": 24.832800000000134
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 86,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 25.019999999999527
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 86,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 45.100399999999354
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 86,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 24.693199999999706
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 86,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 43.97519999999986
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-4",
+      "ply": 86,
+      "rep": 2,
+      "arm": "current",
+      "ms": 25.29280000000017
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 10,
+      "rep": 0,
+      "arm": "current",
+      "ms": 26.25969999999961
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 10,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 27.162600000000566
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 10,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 53.363500000000386
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 10,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 26.958299999999326
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 10,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 61.02720000000045
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 10,
+      "rep": 1,
+      "arm": "current",
+      "ms": 29.740499999999884
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 10,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 59.9979000000003
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 10,
+      "rep": 2,
+      "arm": "current",
+      "ms": 26.78770000000077
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 10,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 26.59019999999964
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 26,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 27.406999999999243
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 26,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 54.69959999999992
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 26,
+      "rep": 0,
+      "arm": "current",
+      "ms": 27.481000000000677
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 26,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 54.34029999999984
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 26,
+      "rep": 1,
+      "arm": "current",
+      "ms": 27.211299999999937
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 26,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 27.39969999999994
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 26,
+      "rep": 2,
+      "arm": "current",
+      "ms": 27.07250000000022
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 26,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 27.256000000000313
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 26,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 54.03560000000016
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 43,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 54.04690000000028
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 43,
+      "rep": 0,
+      "arm": "current",
+      "ms": 26.814899999999398
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 43,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 27.752300000000105
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 43,
+      "rep": 1,
+      "arm": "current",
+      "ms": 28.1212000000005
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 43,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 27.573999999999614
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 43,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 54.243900000000394
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 43,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 30.1899999999996
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 43,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 54.152100000000246
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 43,
+      "rep": 2,
+      "arm": "current",
+      "ms": 28.40020000000004
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 59,
+      "rep": 0,
+      "arm": "current",
+      "ms": 27.925599999999577
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 59,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 27.172199999999975
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 59,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 53.6875
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 59,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 27.984800000000178
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 59,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 66.29429999999957
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 59,
+      "rep": 1,
+      "arm": "current",
+      "ms": 35.95129999999972
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 59,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 60.2503999999999
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 59,
+      "rep": 2,
+      "arm": "current",
+      "ms": 27.508299999999508
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 59,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 27.473799999999756
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 75,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 27.809400000000096
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 75,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 54.53279999999995
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 75,
+      "rep": 0,
+      "arm": "current",
+      "ms": 28.069499999999607
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 75,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 54.504000000000815
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 75,
+      "rep": 1,
+      "arm": "current",
+      "ms": 27.712900000000445
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 75,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 29.110500000000684
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 75,
+      "rep": 2,
+      "arm": "current",
+      "ms": 28.3166999999994
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 75,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 28.52979999999843
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 75,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 55.828199999999924
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 91,
+      "rep": 0,
+      "arm": "double-budget",
+      "ms": 50.714500000000044
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 91,
+      "rep": 0,
+      "arm": "current",
+      "ms": 26.551499999999578
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 91,
+      "rep": 0,
+      "arm": "reduced-fpu",
+      "ms": 26.158299999999144
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 91,
+      "rep": 1,
+      "arm": "current",
+      "ms": 25.424199999999473
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 91,
+      "rep": 1,
+      "arm": "reduced-fpu",
+      "ms": 25.684700000001612
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 91,
+      "rep": 1,
+      "arm": "double-budget",
+      "ms": 51.1828000000005
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 91,
+      "rep": 2,
+      "arm": "reduced-fpu",
+      "ms": 25.107299999999668
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 91,
+      "rep": 2,
+      "arm": "double-budget",
+      "ms": 50.85069999999905
+    },
+    {
+      "game": "selfplay-b0d6a8fc3b98-317034761-sphere4-7",
+      "ply": 91,
+      "rep": 2,
+      "arm": "current",
+      "ms": 25.134399999999005
+    }
+  ]
+}

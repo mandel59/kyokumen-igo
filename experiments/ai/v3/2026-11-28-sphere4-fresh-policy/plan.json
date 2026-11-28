@@ -1,0 +1,55 @@
+{
+  "base": "541f6520285373cbbfe5c563ca25a8f72299bfa1",
+  "variants": [
+    "current",
+    "fresh-policy",
+    "reduced-fpu"
+  ],
+  "board": "sphere4",
+  "baseline": "dist/models/v3",
+  "model": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+  "wasm": "3ed0381555c915c16a8bf3d83e3f03bd1c16dcc12edb2f7b41f3c9181be2e095",
+  "parent": "experiments/ai/v3/2026-10-29-curve-retention/data/workspace/CompletedQ-r0-model",
+  "selfplaySeeds": [
+    160021431,
+    317034761
+  ],
+  "gamesPerSeed": 8,
+  "heldOutIndices": [
+    4,
+    7
+  ],
+  "studentVisits": 64,
+  "teacherVisits": 256,
+  "rootsPerThird": 8,
+  "teacherPolicyPriorMix": 0.25,
+  "train": {
+    "seed": 182016323,
+    "epochs": 6,
+    "samples": 512,
+    "batch": 32,
+    "lr": 0.0003,
+    "minLR": 0.00003,
+    "ema": 0.95
+  },
+  "pilotSeeds": [
+    148211001,
+    1407213337,
+    70471611,
+    223741007
+  ],
+  "holdoutSeeds": [
+    792180121,
+    208550173,
+    1604821079,
+    84967557,
+    1863787759,
+    417443327,
+    1621761357,
+    370159911
+  ],
+  "pilotPairsPerSeed": 6,
+  "holdoutPairsPerSeed": 8,
+  "bootstrapSeed": 95213823,
+  "decision": "Identical paired openings and 64 visits in each pilot arm (48 games per arm), no capped games, >=26/48. Advance only highest score, ties favor fresh-policy. Independent 128 games on disjoint openings; paired bootstrap 95% lower bound > 50% to qualify for product validation. No deployment. Collect 16 complete selfplay games; per game sample uniformly up to 8 eligible roots per chronological third; search both noise-free budgets using the same model and seeds; policy-only learning (last EMA)."
+}

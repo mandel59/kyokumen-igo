@@ -306,6 +306,12 @@
       "architecture": "v3",
       "title": "曲面盤の探索勝率学習と球面4の再評価",
       "path": "v3/2026-11-28-curve-search-value/"
+    },
+    {
+      "id": "v3/2026-11-28-sphere4-fresh-policy",
+      "architecture": "v3",
+      "title": "球面4の新規自己対局で方策・探索設定・訪問数を比較",
+      "path": "v3/2026-11-28-sphere4-fresh-policy/"
     }
   ]
 }
