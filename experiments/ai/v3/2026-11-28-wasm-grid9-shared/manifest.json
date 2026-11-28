@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-11-28-wasm-grid9-shared",
+  "architecture": "v3",
+  "title": "9路盤のWASM高速化と専用モデルの重み共有",
+  "source": {
+    "baseCommit": "35a88d32ed3981fff34e279aeef8b87a1f0f4717"
+  },
+  "variants": [
+    "dense",
+    "tiles",
+    "gather"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "51edea04694b277e7db281110765793af57aff82471111a64fc915cc22c95a7f"
+  },
+  "result": {
+    "path": "data/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/bench.mjs",
+      "sha256": "4eac17e97ce46d31da1333f911adb4eb0370775e181a1c1fac67675d8138ad85"
+    },
+    {
+      "path": "data/build.py",
+      "sha256": "176c2cb53714f0d95911f99861e1646df2afe1cb26fa15c069acd33f4a32da5b"
+    },
+    {
+      "path": "data/edge-plane-holdout.json",
+      "sha256": "d199aa69047476ee3160849e59b78b09e5e6940d1ce78363a025e62c8c61f12f"
+    },
+    {
+      "path": "data/edge-plane-integration.json",
+      "sha256": "f45e38b6b1c30413c6acb56d8b712b98ea6a646c7ec0384dd94e865a580d99da"
+    },
+    {
+      "path": "data/edge-plane-screen.json",
+      "sha256": "649abe53fe9f43846e32c51c84a5e601d3826adc02f9283565c1d8615697bfb1"
+    },
+    {
+      "path": "data/edge-torus-holdout.json",
+      "sha256": "36b5d81ac9956862c5406efcb3b5430e01a6970b46d219cb1920bb5fd33b3f9a"
+    },
+    {
+      "path": "data/edge-torus-integration.json",
+      "sha256": "764edbd4a7187bda282bb69fa7f97267b5340f597aab57d56064f934e49ecce4"
+    },
+    {
+      "path": "data/edge-torus-screen.json",
+      "sha256": "ca0edad7c729ff47d2ebb3ba9667b89fa02b141776cf1d81cd70efaea1d7ad42"
+    },
+    {
+      "path": "data/firefox-plane-holdout.json",
+      "sha256": "1d495259d8551d96b6c4e828406949f82abcac4ed6365c9257eb6043bc1a3b80"
+    },
+    {
+      "path": "data/firefox-plane-integration.json",
+      "sha256": "7e6a696eea6dcaacd8ae30afcacad1ac2e18be3cbd644f13bcab35cebe863690"
+    },
+    {
+      "path": "data/firefox-plane-screen.json",
+      "sha256": "87d811880f4a19ef2cb5b7c5b16b28d1c990837529a6e6a058e600c44bc9fd3e"
+    },
+    {
+      "path": "data/firefox-torus-holdout.json",
+      "sha256": "ce582ee455bfbb55afa0d9d0a29b131125073fb428ec5e1b1924c6e5da8d3569"
+    },
+    {
+      "path": "data/firefox-torus-integration.json",
+      "sha256": "5f171cecd90463bf327fda7454516ff11853b94af23aa688830766f7972a20eb"
+    },
+    {
+      "path": "data/firefox-torus-screen.json",
+      "sha256": "c63bf0efe385e9c53214dd200c26dfe8acd8fb62f048609144875c63e8cc7d3b"
+    },
+    {
+      "path": "data/install.mjs",
+      "sha256": "299d94aba78db3f8f0fedd62ebc8418b11a404b0b1bd083af0cffa9233979a1a"
+    },
+    {
+      "path": "data/integration.js",
+      "sha256": "da6f16f881e28b80396e3b15ed9ada1a0e1ceff9686de0537f0e5c788173e585"
+    },
+    {
+      "path": "data/pack_existing.py",
+      "sha256": "7b68fefff8f9acf800df6cc56649a4bc45d3a16117e405ed65159c2f8af7a4ef"
+    },
+    {
+      "path": "data/shared_weights.py",
+      "sha256": "7366930cef6ae61718627c2781794a5254e6bcdb4933f1cd7e5f019847d9d32a"
+    },
+    {
+      "path": "data/summarize.mjs",
+      "sha256": "1fea05b7db90af68b9f4e40859b7fa5d7aafac52d548de8c19796d09cf038c92"
+    },
+    {
+      "path": "data/summary.json",
+      "sha256": "53c11bc3cc990f2a758e3fc960c35981bb1336951a286edf1cfd5314860f1c81"
+    },
+    {
+      "path": "data/worker.js",
+      "sha256": "e1052f17defaf94609f5e30e6ba5fad0f3b4e76162be80d733a017dd3287e9a9"
+    }
+  ]
+}

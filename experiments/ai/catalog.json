@@ -264,6 +264,12 @@
       "architecture": "v3",
       "title": "トーラス11と平面11のWASM推論",
       "path": "v3/2026-11-28-wasm-grid11/"
+    },
+    {
+      "id": "v3/2026-11-28-wasm-grid9-shared",
+      "architecture": "v3",
+      "title": "9路盤のWASM高速化と専用モデルの重み共有",
+      "path": "v3/2026-11-28-wasm-grid9-shared/"
     }
   ]
 }

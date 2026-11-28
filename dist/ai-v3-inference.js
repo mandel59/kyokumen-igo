@@ -158,8 +158,12 @@ export async function createV3Inference({
   else throw error;
   session=await open(selected);
  }
- const fixedBoard=compact?createFixedBoardRunner(manifest,async (descriptor,signal)=>
-  ort.InferenceSession.create(await modelBytes(descriptor,signal),{executionProviders:['wasm']})):null;
+ const compactWeights=compact?bytes:null;
+ const fixedBoard=compact?createFixedBoardRunner(manifest,async (descriptor,signal)=>{
+  const options={executionProviders:['wasm']};
+  if(descriptor.compactSha256)options.externalData=[{path:'compact.onnx',data:compactWeights}];
+  return ort.InferenceSession.create(await modelBytes(descriptor,signal),options);
+ }):null;
  let disposal,finishEvaluation;
  return {
   get backend(){return selected;},runtime:variant,get compact(){return Boolean(compact);},manifest,batchSize,

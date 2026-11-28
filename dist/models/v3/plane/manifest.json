@@ -49,9 +49,17 @@
     "sha256": "5af9762344db7ead6c0cbae1b9589d32315261f3a8f5cadf56efbe0abf6754ac"
   },
   "grid11": {
-    "kind": "plane",
     "model": "plane11.onnx",
     "sourceSha256": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
-    "sha256": "90c6cb4578c5da3961251b83509a71f32d6a08050b009b9927b59f0c61530eaa"
+    "compactSha256": "5af9762344db7ead6c0cbae1b9589d32315261f3a8f5cadf56efbe0abf6754ac",
+    "sha256": "9388424ae1fb7040a049ec5edd466b8790065d3bfe9a694ddbe2b8b8799a95a0",
+    "kind": "plane"
+  },
+  "grid9": {
+    "model": "plane9.onnx",
+    "sourceSha256": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+    "compactSha256": "5af9762344db7ead6c0cbae1b9589d32315261f3a8f5cadf56efbe0abf6754ac",
+    "sha256": "0dcc7628644b41e22b0d57cb6a49f279b87ace8e2903f5ad12872b8ae74a916b",
+    "kind": "plane"
   }
 }

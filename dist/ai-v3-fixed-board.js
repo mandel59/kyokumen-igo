@@ -31,11 +31,15 @@ export function createFixedBoardRunner(manifest,open) {
  function register(descriptor,kind,size,points) {
   if (descriptor?.model!==kind+size+'.onnx' || descriptor.sourceSha256!==manifest.sha256 ||
       !/^[a-f0-9]{64}$/.test(descriptor.sha256)) return;
+  if (descriptor.compactSha256!==undefined &&
+      (!/^[a-f0-9]{64}$/.test(descriptor.compactSha256) || descriptor.compactSha256!==manifest.compact?.sha256)) return;
   boards.set(points,{kind,size,points,descriptor,disabled:false});
  }
  register(manifest.sphere5,'sphere',5,153);
- if (manifest.grid11?.kind==='plane'||manifest.grid11?.kind==='torus')
-  register(manifest.grid11,manifest.grid11.kind,11,122);
+ for (const size of [9,11]) {
+  const grid=manifest['grid'+size];
+  if (grid?.kind==='plane'||grid?.kind==='torus') register(grid,grid.kind,size,size*size+1);
+ }
  if (!boards.size) return null;
 
  let state,source,matched,closing=Promise.resolve();

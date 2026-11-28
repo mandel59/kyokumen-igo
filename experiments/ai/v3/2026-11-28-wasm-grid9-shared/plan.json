@@ -1,0 +1,25 @@
+{
+  "base": "35a88d32ed3981fff34e279aeef8b87a1f0f4717",
+  "boards": [
+    "torus9",
+    "plane9"
+  ],
+  "variants": [
+    "dense",
+    "tiles",
+    "gather"
+  ],
+  "fixtures": [
+    {
+      "game": 0,
+      "opening": 0
+    },
+    {
+      "game": 2,
+      "opening": 12
+    }
+  ],
+  "timing": "64 visits seed 17, opening/mid/three quarters, two rotations of all six orders per position on Edge and regular Firefox, separately for each board and fixture.",
+  "adoption": "All final moves equal, four raw outputs <=2e-4 error at batch 1/4/8. Each board requires each fixture in each browser to have median <=90% of the current generic session, P95 <=103%. Choose best geometric mean median ratio from passing candidates.",
+  "weights": "Reference the tensor bytes of the verified compact.onnx using ONNX external data. Reconstruct and compare every initializer and the entire original graph before shipping. Existing sphere5, torus11 and plane11 may use shared graphs if actual browser runs match and fetch no extra copy of the compact weights."
+}

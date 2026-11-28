@@ -36,6 +36,23 @@ test('equal-sized boards and partial masks cannot select the wrong weights',asyn
  await runner.dispose();
 });
 
+test('an external-data graph requires its exact compact base, while standalone graphs still work',async()=>{
+ const grid9={...descriptor('plane',9),compactSha256:sha};
+ const open=async()=>({run:async()=>9,release:async()=>{}});
+ assert.equal(createFixedBoardRunner({sha256:sha,grid9},open),null);
+ assert.equal(createFixedBoardRunner({sha256:sha,grid9,compact:{sha256:'2'.repeat(64)}},open),null);
+ const runner=createFixedBoardRunner({sha256:sha,grid9,compact:{sha256:sha}},open);
+ const plane=feedsFor('plane',9);
+ assert.equal(await runner.run(feedsFor('torus',9),[]),undefined);
+ assert.equal(await runner.run(plane,[]),undefined);
+ await new Promise(resolve=>setImmediate(resolve));
+ assert.equal(await runner.run(plane,[]),9);
+ await runner.dispose();
+ const standalone=createFixedBoardRunner({sha256:sha,grid11:descriptor('plane',11)},open);
+ assert.ok(standalone);
+ await standalone.dispose();
+});
+
 test('switching from a pending open retires it before another specialized session starts',async()=>{
  const started=[],released=[];
  let finish;

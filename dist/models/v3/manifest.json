@@ -70,12 +70,21 @@
   "sphere5": {
     "model": "sphere5.onnx",
     "sourceSha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
-    "sha256": "d8567048948f77f16b31bfb4f64e9481fbc9e110472700179086fc9efdf55839"
+    "compactSha256": "98bdb6e19595a8cd62afebe94cd6a1911b2faa5682b0357ce52e207ed3d2a27f",
+    "sha256": "1d3dc23e4e706a2d1795840e7364ad55c8bc4e3693639abf9a409a4c7356681f"
   },
   "grid11": {
-    "kind": "torus",
     "model": "torus11.onnx",
     "sourceSha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
-    "sha256": "10184881faa44feaf9f59b15fcb9e9f18b535abd79aad684dd56a3ec48eb33a0"
+    "compactSha256": "98bdb6e19595a8cd62afebe94cd6a1911b2faa5682b0357ce52e207ed3d2a27f",
+    "sha256": "3124e46ea69752a6192bad47f06ea5961dd7498535e75072064038124a3afa61",
+    "kind": "torus"
+  },
+  "grid9": {
+    "model": "torus9.onnx",
+    "sourceSha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+    "compactSha256": "98bdb6e19595a8cd62afebe94cd6a1911b2faa5682b0357ce52e207ed3d2a27f",
+    "sha256": "fcaace6a7b867efd4d89f53be62846b2279eb724e890db19a2268ba9ac9df292",
+    "kind": "torus"
   }
 }
