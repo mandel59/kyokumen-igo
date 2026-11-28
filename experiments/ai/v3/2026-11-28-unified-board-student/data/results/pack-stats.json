@@ -1,0 +1,10 @@
+{
+  "sourceModelAssetsBytes": 7442265,
+  "sourceModelAssetsGzip": 6771113,
+  "sourceFp32Gzip": 2243796,
+  "independentBytePlaneFp32Gzip": 2062875,
+  "sharedBaseAndDeltasGzip": 1736315,
+  "packedBytes": 1751311,
+  "templates": 2,
+  "effectiveWeights": 5
+}

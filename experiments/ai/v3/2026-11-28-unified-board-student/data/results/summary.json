@@ -1,0 +1,169 @@
+{
+  "model": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+  "visits": 64,
+  "footprint": {
+    "specialists": 5,
+    "student": 1,
+    "specialistFp32Bytes": 2418100,
+    "studentFp32Bytes": 483620,
+    "parametersPerMove": 120905
+  },
+  "boards": {
+    "sphere3": {
+      "board": "sphere3",
+      "opponent": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+      "student": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+      "wins": 102,
+      "losses": 90,
+      "draws": 0,
+      "games": 192,
+      "scoreRate": 0.53125,
+      "interval95": [
+        0.46875,
+        0.59375
+      ],
+      "lowerOneSided95": 0.4791666666666667,
+      "noninferior": true
+    },
+    "sphere4": {
+      "board": "sphere4",
+      "opponent": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
+      "student": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+      "wins": 93,
+      "losses": 99,
+      "draws": 0,
+      "games": 192,
+      "scoreRate": 0.484375,
+      "interval95": [
+        0.4166666666666667,
+        0.5572916666666666
+      ],
+      "lowerOneSided95": 0.4270833333333333,
+      "noninferior": false
+    },
+    "sphere5": {
+      "board": "sphere5",
+      "opponent": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+      "student": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+      "wins": 94,
+      "losses": 98,
+      "draws": 0,
+      "games": 192,
+      "scoreRate": 0.4895833333333333,
+      "interval95": [
+        0.421875,
+        0.5572916666666666
+      ],
+      "lowerOneSided95": 0.4322916666666667,
+      "noninferior": false
+    },
+    "torus7": {
+      "board": "torus7",
+      "opponent": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+      "student": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+      "wins": 89,
+      "losses": 103,
+      "draws": 0,
+      "games": 192,
+      "scoreRate": 0.4635416666666667,
+      "interval95": [
+        0.4010416666666667,
+        0.5260416666666666
+      ],
+      "lowerOneSided95": 0.4114583333333333,
+      "noninferior": false
+    },
+    "torus9": {
+      "board": "torus9",
+      "opponent": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+      "student": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+      "wins": 116,
+      "losses": 76,
+      "draws": 0,
+      "games": 192,
+      "scoreRate": 0.6041666666666666,
+      "interval95": [
+        0.5364583333333334,
+        0.671875
+      ],
+      "lowerOneSided95": 0.546875,
+      "noninferior": true
+    },
+    "torus11": {
+      "board": "torus11",
+      "opponent": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+      "student": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+      "wins": 96,
+      "losses": 96,
+      "draws": 0,
+      "games": 192,
+      "scoreRate": 0.5,
+      "interval95": [
+        0.4322916666666667,
+        0.5677083333333334
+      ],
+      "lowerOneSided95": 0.4479166666666667,
+      "noninferior": false
+    },
+    "plane7": {
+      "board": "plane7",
+      "opponent": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",
+      "student": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+      "wins": 91,
+      "losses": 101,
+      "draws": 0,
+      "games": 192,
+      "scoreRate": 0.4739583333333333,
+      "interval95": [
+        0.4114583333333333,
+        0.5364583333333334
+      ],
+      "lowerOneSided95": 0.421875,
+      "noninferior": false
+    },
+    "plane9": {
+      "board": "plane9",
+      "opponent": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff",
+      "student": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+      "wins": 112,
+      "losses": 80,
+      "draws": 0,
+      "games": 192,
+      "scoreRate": 0.5833333333333334,
+      "interval95": [
+        0.515625,
+        0.6510416666666666
+      ],
+      "lowerOneSided95": 0.5260416666666666,
+      "noninferior": true
+    },
+    "plane11": {
+      "board": "plane11",
+      "opponent": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",
+      "student": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+      "wins": 103,
+      "losses": 89,
+      "draws": 0,
+      "games": 192,
+      "scoreRate": 0.5364583333333334,
+      "interval95": [
+        0.4739583333333333,
+        0.6041666666666666
+      ],
+      "lowerOneSided95": 0.4791666666666667,
+      "noninferior": true
+    }
+  },
+  "total": {
+    "games": 1728,
+    "wins": 896,
+    "losses": 832,
+    "draws": 0,
+    "scoreRate": 0.5185185185185185,
+    "interval95": [
+      0.49710648148148145,
+      0.5399305555555556
+    ]
+  },
+  "passed": false
+}

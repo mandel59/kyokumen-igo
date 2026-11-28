@@ -1,0 +1,12 @@
+{
+  "tested": false,
+  "primaryPassed": false,
+  "eligibleBoards": [
+    "sphere3",
+    "torus9",
+    "plane9",
+    "plane11"
+  ],
+  "proposedModelCount": 5,
+  "reason": "Insufficient reduction under the fixed selection rule"
+}

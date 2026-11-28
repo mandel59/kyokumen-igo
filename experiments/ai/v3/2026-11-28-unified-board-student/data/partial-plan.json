@@ -1,0 +1,5 @@
+{
+  "design": "Contingency specified before primary arena. Preserve the above single-network primary test without substitution. Only if primary fails: use the same student on boards that cleared the predefined 45% one-sided primary floor, keep original qualified experts elsewhere. Proceed only if fewer than five distinct weights remain and at least two distinct experts are replaced. Test all changed boards again on 96 new pairs vs the old experts. No primary scores enter confirmation. Identical network/board/seed has known 50% expected head-to-head on unchanged boards by colour symmetry. Equal-weight full-package lower 95% must exceed 50% and every changed board's one-sided lower must exceed 45% to qualify. No further subset selection or release.",
+  "stage": "partial-unified-6379fd8-independent",
+  "pairs": 96
+}

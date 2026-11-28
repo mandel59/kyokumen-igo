@@ -1,0 +1,195 @@
+{
+  "browser": "158.0.4370.45",
+  "condition": "separate decoder and fresh localhost fetch for every board/format",
+  "results": [
+    {
+      "board": "sphere3",
+      "format": "weights.f32",
+      "bytes": 744720,
+      "ms": 76.69999992847443,
+      "outputBytes": 483620
+    },
+    {
+      "board": "sphere3",
+      "format": "model.onnx",
+      "bytes": 748800,
+      "ms": 52.799999952316284,
+      "outputBytes": 502401
+    },
+    {
+      "board": "sphere3",
+      "format": "compact.onnx",
+      "bytes": 748818,
+      "ms": 61.300000071525574,
+      "outputBytes": 502432
+    },
+    {
+      "board": "sphere4",
+      "format": "weights.f32",
+      "bytes": 741844,
+      "ms": 68.29999995231628,
+      "outputBytes": 483620
+    },
+    {
+      "board": "sphere4",
+      "format": "model.onnx",
+      "bytes": 745924,
+      "ms": 37.89999997615814,
+      "outputBytes": 502401
+    },
+    {
+      "board": "sphere4",
+      "format": "compact.onnx",
+      "bytes": 745942,
+      "ms": 46.5,
+      "outputBytes": 502432
+    },
+    {
+      "board": "sphere5",
+      "format": "weights.f32",
+      "bytes": 744720,
+      "ms": 42.5,
+      "outputBytes": 483620
+    },
+    {
+      "board": "sphere5",
+      "format": "model.onnx",
+      "bytes": 748800,
+      "ms": 36.200000047683716,
+      "outputBytes": 502401
+    },
+    {
+      "board": "sphere5",
+      "format": "compact.onnx",
+      "bytes": 748818,
+      "ms": 46.700000047683716,
+      "outputBytes": 502432
+    },
+    {
+      "board": "torus7",
+      "format": "weights.f32",
+      "bytes": 419426,
+      "ms": 24.59999990463257,
+      "outputBytes": 483620
+    },
+    {
+      "board": "torus7",
+      "format": "model.onnx",
+      "bytes": 423506,
+      "ms": 21.5,
+      "outputBytes": 502401
+    },
+    {
+      "board": "torus7",
+      "format": "compact.onnx",
+      "bytes": 423524,
+      "ms": 31.800000071525574,
+      "outputBytes": 502432
+    },
+    {
+      "board": "torus9",
+      "format": "weights.f32",
+      "bytes": 419426,
+      "ms": 26.100000023841858,
+      "outputBytes": 483620
+    },
+    {
+      "board": "torus9",
+      "format": "model.onnx",
+      "bytes": 423506,
+      "ms": 21.199999928474426,
+      "outputBytes": 502401
+    },
+    {
+      "board": "torus9",
+      "format": "compact.onnx",
+      "bytes": 423524,
+      "ms": 29.399999976158142,
+      "outputBytes": 502432
+    },
+    {
+      "board": "torus11",
+      "format": "weights.f32",
+      "bytes": 744720,
+      "ms": 39.700000047683716,
+      "outputBytes": 483620
+    },
+    {
+      "board": "torus11",
+      "format": "model.onnx",
+      "bytes": 748800,
+      "ms": 36.60000002384186,
+      "outputBytes": 502401
+    },
+    {
+      "board": "torus11",
+      "format": "compact.onnx",
+      "bytes": 748818,
+      "ms": 63.799999952316284,
+      "outputBytes": 502432
+    },
+    {
+      "board": "plane7",
+      "format": "weights.f32",
+      "bytes": 760518,
+      "ms": 42.39999997615814,
+      "outputBytes": 483620
+    },
+    {
+      "board": "plane7",
+      "format": "model.onnx",
+      "bytes": 764598,
+      "ms": 35.60000002384186,
+      "outputBytes": 502401
+    },
+    {
+      "board": "plane7",
+      "format": "compact.onnx",
+      "bytes": 764616,
+      "ms": 51.5,
+      "outputBytes": 502432
+    },
+    {
+      "board": "plane9",
+      "format": "weights.f32",
+      "bytes": 754329,
+      "ms": 71.80000007152557,
+      "outputBytes": 483620
+    },
+    {
+      "board": "plane9",
+      "format": "model.onnx",
+      "bytes": 758409,
+      "ms": 48.5,
+      "outputBytes": 502401
+    },
+    {
+      "board": "plane9",
+      "format": "compact.onnx",
+      "bytes": 758427,
+      "ms": 61,
+      "outputBytes": 502432
+    },
+    {
+      "board": "plane11",
+      "format": "weights.f32",
+      "bytes": 760518,
+      "ms": 41.199999928474426,
+      "outputBytes": 483620
+    },
+    {
+      "board": "plane11",
+      "format": "model.onnx",
+      "bytes": 764598,
+      "ms": 49.60000002384186,
+      "outputBytes": 502401
+    },
+    {
+      "board": "plane11",
+      "format": "compact.onnx",
+      "bytes": 764616,
+      "ms": 31.5,
+      "outputBytes": 502432
+    }
+  ]
+}

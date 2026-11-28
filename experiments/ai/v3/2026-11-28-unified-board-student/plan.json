@@ -1,0 +1,34 @@
+{
+  "base": "6379fd8b2303fc5945c41e14a86403152b127dea",
+  "variants": [
+    "qualified-specialists",
+    "averaged-initialization",
+    "distilled-student"
+  ],
+  "previous": "experiments/ai/v3/2026-11-28-all-board-continuation",
+  "boards": [
+    "sphere3",
+    "sphere4",
+    "sphere5",
+    "torus7",
+    "torus9",
+    "torus11",
+    "plane7",
+    "plane9",
+    "plane11"
+  ],
+  "expertVisits": 1024,
+  "visits": 64,
+  "rootsPerGame": 8,
+  "seed": 87204361,
+  "epochs": 16,
+  "steps": 80,
+  "batch": 64,
+  "lr": 0.00016,
+  "retention": 1.5,
+  "ema": 0.97,
+  "pairs": 96,
+  "niFloor": 0.45,
+  "gateStage": "unified-6379fd8-independent",
+  "design": "One shared 120905-parameter GraphNet. Board-balanced arithmetic mean of the aligned qualified checkpoints initializes a student. Fixed 16 epochs with supervised deep search/outcomes and board-routed four-output specialist distillation; inference has no routes. Add reanalysis of 8 evenly spaced roots per game from prior screen (48 complete games/board); retain prior train/validation splits. Last EMA only. Fixed independent 96 colour-swapped pairs/board at 64 visits against qualified specialists. Equal-board stratified paired two-sided 95% lower > .5 for overall gain, and every board one-sided 95% pair bootstrap lower > .45 for noninferiority (intersection-union); complete all games. No post-hoc board substitutions or deployment."
+}

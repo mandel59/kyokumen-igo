@@ -336,6 +336,12 @@
       "architecture": "v3",
       "title": "公開モデルから全9盤種の継続学習",
       "path": "v3/2026-11-28-all-board-continuation/"
+    },
+    {
+      "id": "v3/2026-11-28-unified-board-student",
+      "architecture": "v3",
+      "title": "盤別モデルの単一GNNへの蒸留と可逆パック",
+      "path": "v3/2026-11-28-unified-board-student/"
     }
   ]
 }

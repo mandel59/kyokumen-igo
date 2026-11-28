@@ -1,0 +1,4042 @@
+{
+  "cpu": "AMD Ryzen 7 3700X 8-Core Processor             ",
+  "backend": "native ONNX CPU, single thread, warmed",
+  "totalPairs": 288,
+  "fullPairs": 288,
+  "specialistMedianMs": 29.217149999999833,
+  "studentMedianMs": 29.096499999999537,
+  "samples": [
+    {
+      "board": "sphere3",
+      "k": 0,
+      "ply": 11,
+      "rep": 0,
+      "specialist": {
+        "ms": 18.15009999999998,
+        "visits": 64
+      },
+      "student": {
+        "ms": 16.50569999999999,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 0,
+      "ply": 11,
+      "rep": 1,
+      "student": {
+        "ms": 18.906900000000007,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 17.388800000000003,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 0,
+      "ply": 11,
+      "rep": 2,
+      "specialist": {
+        "ms": 17.126100000000008,
+        "visits": 64
+      },
+      "student": {
+        "ms": 17.625599999999963,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 0,
+      "ply": 11,
+      "rep": 3,
+      "student": {
+        "ms": 16.510899999999992,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 20.5068,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 1,
+      "ply": 23,
+      "rep": 0,
+      "student": {
+        "ms": 17.897000000000048,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 16.7038,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 1,
+      "ply": 23,
+      "rep": 1,
+      "specialist": {
+        "ms": 16.29540000000003,
+        "visits": 64
+      },
+      "student": {
+        "ms": 17.133800000000008,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 1,
+      "ply": 23,
+      "rep": 2,
+      "student": {
+        "ms": 16.34219999999999,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 24.411099999999976,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 1,
+      "ply": 23,
+      "rep": 3,
+      "specialist": {
+        "ms": 19.89319999999998,
+        "visits": 64
+      },
+      "student": {
+        "ms": 18.631200000000035,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 2,
+      "ply": 41,
+      "rep": 0,
+      "specialist": {
+        "ms": 20.0625,
+        "visits": 64
+      },
+      "student": {
+        "ms": 18.220199999999977,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 2,
+      "ply": 41,
+      "rep": 1,
+      "student": {
+        "ms": 17.62850000000003,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 17.368000000000052,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 2,
+      "ply": 41,
+      "rep": 2,
+      "specialist": {
+        "ms": 17.310100000000034,
+        "visits": 64
+      },
+      "student": {
+        "ms": 20.993000000000052,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 2,
+      "ply": 41,
+      "rep": 3,
+      "student": {
+        "ms": 20.206199999999967,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 22.853399999999965,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 3,
+      "ply": 13,
+      "rep": 0,
+      "student": {
+        "ms": 20.35360000000003,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 18.845199999999977,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 3,
+      "ply": 13,
+      "rep": 1,
+      "specialist": {
+        "ms": 18.70060000000001,
+        "visits": 64
+      },
+      "student": {
+        "ms": 17.499799999999937,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 3,
+      "ply": 13,
+      "rep": 2,
+      "student": {
+        "ms": 19.857099999999946,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 18.75909999999999,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 3,
+      "ply": 13,
+      "rep": 3,
+      "specialist": {
+        "ms": 17.52819999999997,
+        "visits": 64
+      },
+      "student": {
+        "ms": 16.441299999999956,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 4,
+      "ply": 22,
+      "rep": 0,
+      "specialist": {
+        "ms": 17.487799999999993,
+        "visits": 64
+      },
+      "student": {
+        "ms": 18.30250000000001,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 4,
+      "ply": 22,
+      "rep": 1,
+      "student": {
+        "ms": 16.465299999999957,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 17.991899999999987,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 4,
+      "ply": 22,
+      "rep": 2,
+      "specialist": {
+        "ms": 16.307199999999966,
+        "visits": 64
+      },
+      "student": {
+        "ms": 17.182199999999966,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 4,
+      "ply": 22,
+      "rep": 3,
+      "student": {
+        "ms": 16.494199999999978,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 16.778600000000097,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 5,
+      "ply": 39,
+      "rep": 0,
+      "student": {
+        "ms": 18.254600000000096,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 16.803999999999974,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 5,
+      "ply": 39,
+      "rep": 1,
+      "specialist": {
+        "ms": 17.111600000000067,
+        "visits": 64
+      },
+      "student": {
+        "ms": 17.51019999999994,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 5,
+      "ply": 39,
+      "rep": 2,
+      "student": {
+        "ms": 17.657799999999952,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 16.63220000000001,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 5,
+      "ply": 39,
+      "rep": 3,
+      "specialist": {
+        "ms": 16.24929999999995,
+        "visits": 64
+      },
+      "student": {
+        "ms": 16.258800000000065,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 6,
+      "ply": 13,
+      "rep": 0,
+      "specialist": {
+        "ms": 16.47420000000011,
+        "visits": 64
+      },
+      "student": {
+        "ms": 17.05399999999986,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 6,
+      "ply": 13,
+      "rep": 1,
+      "student": {
+        "ms": 17.431600000000117,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 16.89890000000014,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 6,
+      "ply": 13,
+      "rep": 2,
+      "specialist": {
+        "ms": 16.781799999999976,
+        "visits": 64
+      },
+      "student": {
+        "ms": 19.838200000000143,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 6,
+      "ply": 13,
+      "rep": 3,
+      "student": {
+        "ms": 17.45880000000011,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 16.569500000000062,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 7,
+      "ply": 20,
+      "rep": 0,
+      "student": {
+        "ms": 16.957799999999907,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 17.519999999999982,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 7,
+      "ply": 20,
+      "rep": 1,
+      "specialist": {
+        "ms": 17.26200000000017,
+        "visits": 64
+      },
+      "student": {
+        "ms": 17.22259999999983,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 7,
+      "ply": 20,
+      "rep": 2,
+      "student": {
+        "ms": 16.654700000000048,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 17.51830000000018,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere3",
+      "k": 7,
+      "ply": 20,
+      "rep": 3,
+      "specialist": {
+        "ms": 17.635999999999967,
+        "visits": 64
+      },
+      "student": {
+        "ms": 17.03819999999996,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 0,
+      "ply": 21,
+      "rep": 0,
+      "specialist": {
+        "ms": 29.77040000000011,
+        "visits": 64
+      },
+      "student": {
+        "ms": 32.434600000000046,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 0,
+      "ply": 21,
+      "rep": 1,
+      "student": {
+        "ms": 31.429300000000012,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 28.98960000000011,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 0,
+      "ply": 21,
+      "rep": 2,
+      "specialist": {
+        "ms": 30.967699999999923,
+        "visits": 64
+      },
+      "student": {
+        "ms": 31.438500000000204,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 0,
+      "ply": 21,
+      "rep": 3,
+      "student": {
+        "ms": 32.21349999999984,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 29.2663,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 1,
+      "ply": 43,
+      "rep": 0,
+      "student": {
+        "ms": 28.53340000000003,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 28.14709999999991,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 1,
+      "ply": 43,
+      "rep": 1,
+      "specialist": {
+        "ms": 27.72490000000016,
+        "visits": 64
+      },
+      "student": {
+        "ms": 29.12830000000008,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 1,
+      "ply": 43,
+      "rep": 2,
+      "student": {
+        "ms": 28.643600000000106,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 31.005299999999806,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 1,
+      "ply": 43,
+      "rep": 3,
+      "specialist": {
+        "ms": 29.492899999999963,
+        "visits": 64
+      },
+      "student": {
+        "ms": 35.567800000000034,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 2,
+      "ply": 58,
+      "rep": 0,
+      "specialist": {
+        "ms": 30.463799999999992,
+        "visits": 64
+      },
+      "student": {
+        "ms": 28.986199999999826,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 2,
+      "ply": 58,
+      "rep": 1,
+      "student": {
+        "ms": 33.05470000000014,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 35.11820000000034,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 2,
+      "ply": 58,
+      "rep": 2,
+      "specialist": {
+        "ms": 38.68119999999999,
+        "visits": 64
+      },
+      "student": {
+        "ms": 31.91190000000006,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 2,
+      "ply": 58,
+      "rep": 3,
+      "student": {
+        "ms": 29.541600000000017,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 29.61239999999998,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 3,
+      "ply": 21,
+      "rep": 0,
+      "student": {
+        "ms": 27.845200000000204,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 27.85030000000006,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 3,
+      "ply": 21,
+      "rep": 1,
+      "specialist": {
+        "ms": 28.59770000000026,
+        "visits": 64
+      },
+      "student": {
+        "ms": 28.690900000000056,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 3,
+      "ply": 21,
+      "rep": 2,
+      "student": {
+        "ms": 29.872299999999996,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 28.560699999999997,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 3,
+      "ply": 21,
+      "rep": 3,
+      "specialist": {
+        "ms": 30.163700000000063,
+        "visits": 64
+      },
+      "student": {
+        "ms": 30.272399999999834,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 4,
+      "ply": 43,
+      "rep": 0,
+      "specialist": {
+        "ms": 32.801000000000386,
+        "visits": 64
+      },
+      "student": {
+        "ms": 35.45550000000003,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 4,
+      "ply": 43,
+      "rep": 1,
+      "student": {
+        "ms": 39.41579999999976,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 41.690599999999904,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 4,
+      "ply": 43,
+      "rep": 2,
+      "specialist": {
+        "ms": 43.378099999999904,
+        "visits": 64
+      },
+      "student": {
+        "ms": 38.61210000000028,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 4,
+      "ply": 43,
+      "rep": 3,
+      "student": {
+        "ms": 41.93820000000005,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 42.830999999999676,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 5,
+      "ply": 63,
+      "rep": 0,
+      "student": {
+        "ms": 42.77359999999999,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 42.825700000000325,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 5,
+      "ply": 63,
+      "rep": 1,
+      "specialist": {
+        "ms": 42.465999999999894,
+        "visits": 64
+      },
+      "student": {
+        "ms": 47.551400000000285,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 5,
+      "ply": 63,
+      "rep": 2,
+      "student": {
+        "ms": 46.09090000000015,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 44.01140000000032,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 5,
+      "ply": 63,
+      "rep": 3,
+      "specialist": {
+        "ms": 41.46990000000005,
+        "visits": 64
+      },
+      "student": {
+        "ms": 40.29780000000028,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 6,
+      "ply": 19,
+      "rep": 0,
+      "specialist": {
+        "ms": 39.238200000000234,
+        "visits": 64
+      },
+      "student": {
+        "ms": 39.49350000000004,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 6,
+      "ply": 19,
+      "rep": 1,
+      "student": {
+        "ms": 36.772199999999884,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 36.11610000000019,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 6,
+      "ply": 19,
+      "rep": 2,
+      "specialist": {
+        "ms": 35.50960000000032,
+        "visits": 64
+      },
+      "student": {
+        "ms": 30.200000000000273,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 6,
+      "ply": 19,
+      "rep": 3,
+      "student": {
+        "ms": 28.410100000000057,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 29.42789999999968,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 7,
+      "ply": 45,
+      "rep": 0,
+      "student": {
+        "ms": 29.526499999999942,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 32.80600000000004,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 7,
+      "ply": 45,
+      "rep": 1,
+      "specialist": {
+        "ms": 29.455599999999777,
+        "visits": 64
+      },
+      "student": {
+        "ms": 29.221399999999903,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 7,
+      "ply": 45,
+      "rep": 2,
+      "student": {
+        "ms": 28.594300000000203,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 29.55769999999984,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere4",
+      "k": 7,
+      "ply": 45,
+      "rep": 3,
+      "specialist": {
+        "ms": 29.483700000000226,
+        "visits": 64
+      },
+      "student": {
+        "ms": 30.81790000000001,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 0,
+      "ply": 27,
+      "rep": 0,
+      "specialist": {
+        "ms": 50.67000000000007,
+        "visits": 64
+      },
+      "student": {
+        "ms": 50.041699999999764,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 0,
+      "ply": 27,
+      "rep": 1,
+      "student": {
+        "ms": 48.979399999999714,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 47.28849999999966,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 0,
+      "ply": 27,
+      "rep": 2,
+      "specialist": {
+        "ms": 44.78810000000021,
+        "visits": 64
+      },
+      "student": {
+        "ms": 48.23090000000002,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 0,
+      "ply": 27,
+      "rep": 3,
+      "student": {
+        "ms": 46.31450000000041,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 46.774999999999636,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 1,
+      "ply": 67,
+      "rep": 0,
+      "student": {
+        "ms": 46.24629999999979,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 46.02559999999994,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 1,
+      "ply": 67,
+      "rep": 1,
+      "specialist": {
+        "ms": 46.65869999999995,
+        "visits": 64
+      },
+      "student": {
+        "ms": 48.46600000000035,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 1,
+      "ply": 67,
+      "rep": 2,
+      "student": {
+        "ms": 48.91989999999987,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 45.747299999999996,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 1,
+      "ply": 67,
+      "rep": 3,
+      "specialist": {
+        "ms": 45.3753999999999,
+        "visits": 64
+      },
+      "student": {
+        "ms": 47.80029999999988,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 2,
+      "ply": 92,
+      "rep": 0,
+      "specialist": {
+        "ms": 48.13679999999931,
+        "visits": 64
+      },
+      "student": {
+        "ms": 48.47140000000036,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 2,
+      "ply": 92,
+      "rep": 1,
+      "student": {
+        "ms": 51.174699999999575,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 55.653299999999945,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 2,
+      "ply": 92,
+      "rep": 2,
+      "specialist": {
+        "ms": 50.96630000000005,
+        "visits": 64
+      },
+      "student": {
+        "ms": 47.550499999999374,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 2,
+      "ply": 92,
+      "rep": 3,
+      "student": {
+        "ms": 46.5607,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 48.7497000000003,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 3,
+      "ply": 30,
+      "rep": 0,
+      "student": {
+        "ms": 49.72159999999985,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 48.904199999999946,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 3,
+      "ply": 30,
+      "rep": 1,
+      "specialist": {
+        "ms": 48.881900000000314,
+        "visits": 64
+      },
+      "student": {
+        "ms": 50.746900000000096,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 3,
+      "ply": 30,
+      "rep": 2,
+      "student": {
+        "ms": 47.6238000000003,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 47.07939999999962,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 3,
+      "ply": 30,
+      "rep": 3,
+      "specialist": {
+        "ms": 48.15149999999994,
+        "visits": 64
+      },
+      "student": {
+        "ms": 48.66659999999956,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 4,
+      "ply": 59,
+      "rep": 0,
+      "specialist": {
+        "ms": 48.544199999999364,
+        "visits": 64
+      },
+      "student": {
+        "ms": 45.6241,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 4,
+      "ply": 59,
+      "rep": 1,
+      "student": {
+        "ms": 47.64900000000034,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 47.99380000000019,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 4,
+      "ply": 59,
+      "rep": 2,
+      "specialist": {
+        "ms": 51.022500000000036,
+        "visits": 64
+      },
+      "student": {
+        "ms": 49.04830000000038,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 4,
+      "ply": 59,
+      "rep": 3,
+      "student": {
+        "ms": 54.52340000000004,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 59.3753999999999,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 5,
+      "ply": 91,
+      "rep": 0,
+      "student": {
+        "ms": 70.97400000000016,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 49.53759999999966,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 5,
+      "ply": 91,
+      "rep": 1,
+      "specialist": {
+        "ms": 50.90490000000045,
+        "visits": 64
+      },
+      "student": {
+        "ms": 50.88580000000002,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 5,
+      "ply": 91,
+      "rep": 2,
+      "student": {
+        "ms": 67.19280000000072,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 59.1222000000007,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 5,
+      "ply": 91,
+      "rep": 3,
+      "specialist": {
+        "ms": 52.09810000000016,
+        "visits": 64
+      },
+      "student": {
+        "ms": 51.109700000000885,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 6,
+      "ply": 32,
+      "rep": 0,
+      "specialist": {
+        "ms": 53.2529999999997,
+        "visits": 64
+      },
+      "student": {
+        "ms": 53.73920000000089,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 6,
+      "ply": 32,
+      "rep": 1,
+      "student": {
+        "ms": 52.890699999999924,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 52.21910000000025,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 6,
+      "ply": 32,
+      "rep": 2,
+      "specialist": {
+        "ms": 48.341599999999744,
+        "visits": 64
+      },
+      "student": {
+        "ms": 50.285799999999654,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 6,
+      "ply": 32,
+      "rep": 3,
+      "student": {
+        "ms": 53.50560000000041,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 51.05159999999978,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 7,
+      "ply": 62,
+      "rep": 0,
+      "student": {
+        "ms": 54.824500000000626,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 56.24250000000029,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 7,
+      "ply": 62,
+      "rep": 1,
+      "specialist": {
+        "ms": 55.66830000000027,
+        "visits": 64
+      },
+      "student": {
+        "ms": 54.37490000000071,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 7,
+      "ply": 62,
+      "rep": 2,
+      "student": {
+        "ms": 53.528699999999844,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 56.88270000000011,
+        "visits": 64
+      }
+    },
+    {
+      "board": "sphere5",
+      "k": 7,
+      "ply": 62,
+      "rep": 3,
+      "specialist": {
+        "ms": 48.73409999999967,
+        "visits": 64
+      },
+      "student": {
+        "ms": 51.067299999999705,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 0,
+      "ply": 11,
+      "rep": 0,
+      "specialist": {
+        "ms": 16.66730000000007,
+        "visits": 64
+      },
+      "student": {
+        "ms": 15.620600000000195,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 0,
+      "ply": 11,
+      "rep": 1,
+      "student": {
+        "ms": 15.804600000000391,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 14.52980000000025,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 0,
+      "ply": 11,
+      "rep": 2,
+      "specialist": {
+        "ms": 14.596399999999448,
+        "visits": 64
+      },
+      "student": {
+        "ms": 14.608900000000176,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 0,
+      "ply": 11,
+      "rep": 3,
+      "student": {
+        "ms": 19.98160000000007,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 21.15229999999974,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 1,
+      "ply": 19,
+      "rep": 0,
+      "student": {
+        "ms": 19.69840000000022,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 19.559699999999793,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 1,
+      "ply": 19,
+      "rep": 1,
+      "specialist": {
+        "ms": 22.796900000000278,
+        "visits": 64
+      },
+      "student": {
+        "ms": 22.493000000000393,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 1,
+      "ply": 19,
+      "rep": 2,
+      "student": {
+        "ms": 17.65229999999974,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 19.52179999999953,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 1,
+      "ply": 19,
+      "rep": 3,
+      "specialist": {
+        "ms": 17.763199999999415,
+        "visits": 64
+      },
+      "student": {
+        "ms": 18.04399999999987,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 2,
+      "ply": 32,
+      "rep": 0,
+      "specialist": {
+        "ms": 16.480199999999968,
+        "visits": 64
+      },
+      "student": {
+        "ms": 17.586699999999837,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 2,
+      "ply": 32,
+      "rep": 1,
+      "student": {
+        "ms": 17.134100000000217,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 16.269400000000132,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 2,
+      "ply": 32,
+      "rep": 2,
+      "specialist": {
+        "ms": 19.52890000000025,
+        "visits": 64
+      },
+      "student": {
+        "ms": 18.42540000000008,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 2,
+      "ply": 32,
+      "rep": 3,
+      "student": {
+        "ms": 18.466099999999642,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 17.780499999999847,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 3,
+      "ply": 12,
+      "rep": 0,
+      "student": {
+        "ms": 17.74279999999999,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 16.91060000000016,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 3,
+      "ply": 12,
+      "rep": 1,
+      "specialist": {
+        "ms": 19.3738000000003,
+        "visits": 64
+      },
+      "student": {
+        "ms": 19.382400000000416,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 3,
+      "ply": 12,
+      "rep": 2,
+      "student": {
+        "ms": 22.503600000000006,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 17.049699999999575,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 3,
+      "ply": 12,
+      "rep": 3,
+      "specialist": {
+        "ms": 21.368100000000595,
+        "visits": 64
+      },
+      "student": {
+        "ms": 19.3761999999997,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 4,
+      "ply": 24,
+      "rep": 0,
+      "specialist": {
+        "ms": 19.561499999999796,
+        "visits": 64
+      },
+      "student": {
+        "ms": 18.018199999999524,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 4,
+      "ply": 24,
+      "rep": 1,
+      "student": {
+        "ms": 21.067000000000007,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 21.00630000000001,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 4,
+      "ply": 24,
+      "rep": 2,
+      "specialist": {
+        "ms": 17.809699999999793,
+        "visits": 64
+      },
+      "student": {
+        "ms": 18.915500000000065,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 4,
+      "ply": 24,
+      "rep": 3,
+      "student": {
+        "ms": 17.121000000000095,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 15.645199999999932,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 5,
+      "ply": 39,
+      "rep": 0,
+      "student": {
+        "ms": 16.687299999999595,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 21.009399999999914,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 5,
+      "ply": 39,
+      "rep": 1,
+      "specialist": {
+        "ms": 23.935899999999492,
+        "visits": 64
+      },
+      "student": {
+        "ms": 21.883600000000115,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 5,
+      "ply": 39,
+      "rep": 2,
+      "student": {
+        "ms": 20.145700000000033,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 17.27389999999923,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 5,
+      "ply": 39,
+      "rep": 3,
+      "specialist": {
+        "ms": 17.45299999999952,
+        "visits": 64
+      },
+      "student": {
+        "ms": 17.120299999999588,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 6,
+      "ply": 11,
+      "rep": 0,
+      "specialist": {
+        "ms": 18.6208000000006,
+        "visits": 64
+      },
+      "student": {
+        "ms": 20.610599999999977,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 6,
+      "ply": 11,
+      "rep": 1,
+      "student": {
+        "ms": 18.50760000000082,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 16.893299999999726,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 6,
+      "ply": 11,
+      "rep": 2,
+      "specialist": {
+        "ms": 17.97530000000006,
+        "visits": 64
+      },
+      "student": {
+        "ms": 16.266599999999926,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 6,
+      "ply": 11,
+      "rep": 3,
+      "student": {
+        "ms": 19.022799999999734,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 21.47769999999946,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 7,
+      "ply": 25,
+      "rep": 0,
+      "student": {
+        "ms": 17.095499999999447,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 19.580700000000434,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 7,
+      "ply": 25,
+      "rep": 1,
+      "specialist": {
+        "ms": 20.102200000001176,
+        "visits": 64
+      },
+      "student": {
+        "ms": 17.204099999999016,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 7,
+      "ply": 25,
+      "rep": 2,
+      "student": {
+        "ms": 16.675499999999374,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 19.193199999999706,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus7",
+      "k": 7,
+      "ply": 25,
+      "rep": 3,
+      "specialist": {
+        "ms": 18.35109999999986,
+        "visits": 64
+      },
+      "student": {
+        "ms": 17.639400000000023,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 0,
+      "ply": 17,
+      "rep": 0,
+      "specialist": {
+        "ms": 26.959100000000035,
+        "visits": 64
+      },
+      "student": {
+        "ms": 25.8778999999995,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 0,
+      "ply": 17,
+      "rep": 1,
+      "student": {
+        "ms": 25.427700000000186,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 27.62120000000141,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 0,
+      "ply": 17,
+      "rep": 2,
+      "specialist": {
+        "ms": 24.39140000000043,
+        "visits": 64
+      },
+      "student": {
+        "ms": 24.52469999999994,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 0,
+      "ply": 17,
+      "rep": 3,
+      "student": {
+        "ms": 25.689899999999398,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 25.393700000000536,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 1,
+      "ply": 38,
+      "rep": 0,
+      "student": {
+        "ms": 29.85820000000058,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 28.405099999999948,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 1,
+      "ply": 38,
+      "rep": 1,
+      "specialist": {
+        "ms": 29.167999999999665,
+        "visits": 64
+      },
+      "student": {
+        "ms": 28.16439999999966,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 1,
+      "ply": 38,
+      "rep": 2,
+      "student": {
+        "ms": 29.939400000001115,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 35.06750000000102,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 1,
+      "ply": 38,
+      "rep": 3,
+      "specialist": {
+        "ms": 27.726300000000265,
+        "visits": 64
+      },
+      "student": {
+        "ms": 29.157999999999447,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 2,
+      "ply": 54,
+      "rep": 0,
+      "specialist": {
+        "ms": 28.10190000000148,
+        "visits": 64
+      },
+      "student": {
+        "ms": 27.287500000000364,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 2,
+      "ply": 54,
+      "rep": 1,
+      "student": {
+        "ms": 26.749799999999595,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 24.622699999999895,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 2,
+      "ply": 54,
+      "rep": 2,
+      "specialist": {
+        "ms": 25.2484000000004,
+        "visits": 64
+      },
+      "student": {
+        "ms": 29.567000000000917,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 2,
+      "ply": 54,
+      "rep": 3,
+      "student": {
+        "ms": 27.730099999998856,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 25.304700000000594,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 3,
+      "ply": 15,
+      "rep": 0,
+      "student": {
+        "ms": 27.16319999999905,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 24.920099999999366,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 3,
+      "ply": 15,
+      "rep": 1,
+      "specialist": {
+        "ms": 26.395800000000236,
+        "visits": 64
+      },
+      "student": {
+        "ms": 27.17489999999998,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 3,
+      "ply": 15,
+      "rep": 2,
+      "student": {
+        "ms": 24.578999999999724,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 26.782999999999447,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 3,
+      "ply": 15,
+      "rep": 3,
+      "specialist": {
+        "ms": 26.44750000000022,
+        "visits": 64
+      },
+      "student": {
+        "ms": 26.253700000001118,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 4,
+      "ply": 32,
+      "rep": 0,
+      "specialist": {
+        "ms": 28.313899999999194,
+        "visits": 64
+      },
+      "student": {
+        "ms": 34.46780000000035,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 4,
+      "ply": 32,
+      "rep": 1,
+      "student": {
+        "ms": 33.6320999999989,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 29.756400000000212,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 4,
+      "ply": 32,
+      "rep": 2,
+      "specialist": {
+        "ms": 29.515199999999822,
+        "visits": 64
+      },
+      "student": {
+        "ms": 34.169299999999566,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 4,
+      "ply": 32,
+      "rep": 3,
+      "student": {
+        "ms": 33.508599999999205,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 25.47990000000027,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 5,
+      "ply": 61,
+      "rep": 0,
+      "student": {
+        "ms": 34.08250000000044,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 33.85270000000128,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 5,
+      "ply": 61,
+      "rep": 1,
+      "specialist": {
+        "ms": 30.340000000000146,
+        "visits": 64
+      },
+      "student": {
+        "ms": 30.624400000000605,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 5,
+      "ply": 61,
+      "rep": 2,
+      "student": {
+        "ms": 32.54950000000099,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 36.68299999999908,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 5,
+      "ply": 61,
+      "rep": 3,
+      "specialist": {
+        "ms": 36.63379999999961,
+        "visits": 64
+      },
+      "student": {
+        "ms": 36.10769999999866,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 6,
+      "ply": 18,
+      "rep": 0,
+      "specialist": {
+        "ms": 33.6924999999992,
+        "visits": 64
+      },
+      "student": {
+        "ms": 35.78280000000086,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 6,
+      "ply": 18,
+      "rep": 1,
+      "student": {
+        "ms": 31.607599999999366,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 30.39680000000044,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 6,
+      "ply": 18,
+      "rep": 2,
+      "specialist": {
+        "ms": 34.30630000000019,
+        "visits": 64
+      },
+      "student": {
+        "ms": 30.83680000000095,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 6,
+      "ply": 18,
+      "rep": 3,
+      "student": {
+        "ms": 29.24829999999929,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 25.997300000000905,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 7,
+      "ply": 33,
+      "rep": 0,
+      "student": {
+        "ms": 27.640400000000227,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 30.64179999999942,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 7,
+      "ply": 33,
+      "rep": 1,
+      "specialist": {
+        "ms": 29.6221000000005,
+        "visits": 64
+      },
+      "student": {
+        "ms": 27.20340000000033,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 7,
+      "ply": 33,
+      "rep": 2,
+      "student": {
+        "ms": 27.55920000000151,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 26.35230000000047,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus9",
+      "k": 7,
+      "ply": 33,
+      "rep": 3,
+      "specialist": {
+        "ms": 24.188599999999497,
+        "visits": 64
+      },
+      "student": {
+        "ms": 26.11359999999877,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 0,
+      "ply": 25,
+      "rep": 0,
+      "specialist": {
+        "ms": 41.95900000000074,
+        "visits": 64
+      },
+      "student": {
+        "ms": 42.021199999999226,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 0,
+      "ply": 25,
+      "rep": 1,
+      "student": {
+        "ms": 40.265699999999924,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 38.47609999999986,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 0,
+      "ply": 25,
+      "rep": 2,
+      "specialist": {
+        "ms": 40.1166000000012,
+        "visits": 64
+      },
+      "student": {
+        "ms": 41.532499999999345,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 0,
+      "ply": 25,
+      "rep": 3,
+      "student": {
+        "ms": 42.197699999998804,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 50.923899999999776,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 1,
+      "ply": 48,
+      "rep": 0,
+      "student": {
+        "ms": 46.39760000000024,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 51.590400000000955,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 1,
+      "ply": 48,
+      "rep": 1,
+      "specialist": {
+        "ms": 46.55409999999938,
+        "visits": 64
+      },
+      "student": {
+        "ms": 45.27050000000054,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 1,
+      "ply": 48,
+      "rep": 2,
+      "student": {
+        "ms": 40.402500000000146,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 39.08380000000034,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 1,
+      "ply": 48,
+      "rep": 3,
+      "specialist": {
+        "ms": 46.215400000000955,
+        "visits": 64
+      },
+      "student": {
+        "ms": 48.29409999999916,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 2,
+      "ply": 72,
+      "rep": 0,
+      "specialist": {
+        "ms": 49.18260000000009,
+        "visits": 64
+      },
+      "student": {
+        "ms": 45.91570000000138,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 2,
+      "ply": 72,
+      "rep": 1,
+      "student": {
+        "ms": 37.453300000001036,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 37.63639999999941,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 2,
+      "ply": 72,
+      "rep": 2,
+      "specialist": {
+        "ms": 39.05450000000019,
+        "visits": 64
+      },
+      "student": {
+        "ms": 36.25760000000082,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 2,
+      "ply": 72,
+      "rep": 3,
+      "student": {
+        "ms": 36.49589999999989,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 37.60399999999936,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 3,
+      "ply": 24,
+      "rep": 0,
+      "student": {
+        "ms": 35.82749999999942,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 40.143700000000536,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 3,
+      "ply": 24,
+      "rep": 1,
+      "specialist": {
+        "ms": 37.209899999999834,
+        "visits": 64
+      },
+      "student": {
+        "ms": 41.022399999999834,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 3,
+      "ply": 24,
+      "rep": 2,
+      "student": {
+        "ms": 42.69480000000112,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 39.43790000000081,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 3,
+      "ply": 24,
+      "rep": 3,
+      "specialist": {
+        "ms": 39.77950000000055,
+        "visits": 64
+      },
+      "student": {
+        "ms": 42.081599999999526,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 4,
+      "ply": 52,
+      "rep": 0,
+      "specialist": {
+        "ms": 40.31600000000071,
+        "visits": 64
+      },
+      "student": {
+        "ms": 38.26159999999982,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 4,
+      "ply": 52,
+      "rep": 1,
+      "student": {
+        "ms": 38.33270000000084,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 40.72229999999945,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 4,
+      "ply": 52,
+      "rep": 2,
+      "specialist": {
+        "ms": 37.65360000000146,
+        "visits": 64
+      },
+      "student": {
+        "ms": 35.30779999999868,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 4,
+      "ply": 52,
+      "rep": 3,
+      "student": {
+        "ms": 35.233900000001086,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 36.81160000000091,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 5,
+      "ply": 78,
+      "rep": 0,
+      "student": {
+        "ms": 38.82630000000063,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 38.429699999998775,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 5,
+      "ply": 78,
+      "rep": 1,
+      "specialist": {
+        "ms": 47.697299999999814,
+        "visits": 64
+      },
+      "student": {
+        "ms": 47.7487000000001,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 5,
+      "ply": 78,
+      "rep": 2,
+      "student": {
+        "ms": 46.37850000000071,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 45.32239999999911,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 5,
+      "ply": 78,
+      "rep": 3,
+      "specialist": {
+        "ms": 41.80019999999968,
+        "visits": 64
+      },
+      "student": {
+        "ms": 36.576600000000326,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 6,
+      "ply": 24,
+      "rep": 0,
+      "specialist": {
+        "ms": 40.00069999999869,
+        "visits": 64
+      },
+      "student": {
+        "ms": 35.62830000000031,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 6,
+      "ply": 24,
+      "rep": 1,
+      "student": {
+        "ms": 35.47860000000037,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 35.386099999999715,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 6,
+      "ply": 24,
+      "rep": 2,
+      "specialist": {
+        "ms": 34.96280000000115,
+        "visits": 64
+      },
+      "student": {
+        "ms": 35.59739999999874,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 6,
+      "ply": 24,
+      "rep": 3,
+      "student": {
+        "ms": 38.95859999999993,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 36.51230000000032,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 7,
+      "ply": 48,
+      "rep": 0,
+      "student": {
+        "ms": 37.873600000000806,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 35.55779999999868,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 7,
+      "ply": 48,
+      "rep": 1,
+      "specialist": {
+        "ms": 38.490999999999985,
+        "visits": 64
+      },
+      "student": {
+        "ms": 34.91649999999936,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 7,
+      "ply": 48,
+      "rep": 2,
+      "student": {
+        "ms": 34.96519999999873,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 35.29149999999936,
+        "visits": 64
+      }
+    },
+    {
+      "board": "torus11",
+      "k": 7,
+      "ply": 48,
+      "rep": 3,
+      "specialist": {
+        "ms": 38.72679999999855,
+        "visits": 64
+      },
+      "student": {
+        "ms": 34.30740000000151,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 0,
+      "ply": 9,
+      "rep": 0,
+      "specialist": {
+        "ms": 13.98660000000018,
+        "visits": 64
+      },
+      "student": {
+        "ms": 14.78689999999915,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 0,
+      "ply": 9,
+      "rep": 1,
+      "student": {
+        "ms": 14.310299999999188,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 18.12909999999829,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 0,
+      "ply": 9,
+      "rep": 2,
+      "specialist": {
+        "ms": 18.45430000000124,
+        "visits": 64
+      },
+      "student": {
+        "ms": 15.3757999999998,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 0,
+      "ply": 9,
+      "rep": 3,
+      "student": {
+        "ms": 15.607200000000375,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 15.718200000001161,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 1,
+      "ply": 19,
+      "rep": 0,
+      "student": {
+        "ms": 15.062799999999697,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 15.901299999999537,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 1,
+      "ply": 19,
+      "rep": 1,
+      "specialist": {
+        "ms": 14.887199999999211,
+        "visits": 64
+      },
+      "student": {
+        "ms": 15.007800000001225,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 1,
+      "ply": 19,
+      "rep": 2,
+      "student": {
+        "ms": 13.926900000000387,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 14.428399999998874,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 1,
+      "ply": 19,
+      "rep": 3,
+      "specialist": {
+        "ms": 14.011200000000827,
+        "visits": 64
+      },
+      "student": {
+        "ms": 14.143299999999726,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 2,
+      "ply": 27,
+      "rep": 0,
+      "specialist": {
+        "ms": 14.871900000000096,
+        "visits": 64
+      },
+      "student": {
+        "ms": 14.322500000000218,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 2,
+      "ply": 27,
+      "rep": 1,
+      "student": {
+        "ms": 14.525299999999334,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 14.315200000000914,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 2,
+      "ply": 27,
+      "rep": 2,
+      "specialist": {
+        "ms": 14.521200000001045,
+        "visits": 64
+      },
+      "student": {
+        "ms": 16.716699999999037,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 2,
+      "ply": 27,
+      "rep": 3,
+      "student": {
+        "ms": 14.170400000000882,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 14.606500000001688,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 3,
+      "ply": 11,
+      "rep": 0,
+      "student": {
+        "ms": 14.140399999998408,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 14.49880000000121,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 3,
+      "ply": 11,
+      "rep": 1,
+      "specialist": {
+        "ms": 14.71600000000035,
+        "visits": 64
+      },
+      "student": {
+        "ms": 14.455800000001545,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 3,
+      "ply": 11,
+      "rep": 2,
+      "student": {
+        "ms": 14.057499999998981,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 15.690099999999802,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 3,
+      "ply": 11,
+      "rep": 3,
+      "specialist": {
+        "ms": 19.92710000000079,
+        "visits": 64
+      },
+      "student": {
+        "ms": 23.677299999999377,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 4,
+      "ply": 25,
+      "rep": 0,
+      "specialist": {
+        "ms": 16.07930000000124,
+        "visits": 64
+      },
+      "student": {
+        "ms": 14.953000000001339,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 4,
+      "ply": 25,
+      "rep": 1,
+      "student": {
+        "ms": 14.910499999999956,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 15.316100000000006,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 4,
+      "ply": 25,
+      "rep": 2,
+      "specialist": {
+        "ms": 15.092000000000553,
+        "visits": 64
+      },
+      "student": {
+        "ms": 16.841200000000754,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 4,
+      "ply": 25,
+      "rep": 3,
+      "student": {
+        "ms": 21.983099999999467,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 26.34940000000097,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 5,
+      "ply": 29,
+      "rep": 0,
+      "student": {
+        "ms": 24.197299999999814,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 22.782099999998536,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 5,
+      "ply": 29,
+      "rep": 1,
+      "specialist": {
+        "ms": 20.90190000000075,
+        "visits": 64
+      },
+      "student": {
+        "ms": 19.13000000000102,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 5,
+      "ply": 29,
+      "rep": 2,
+      "student": {
+        "ms": 20.101000000000568,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 20.20130000000063,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 5,
+      "ply": 29,
+      "rep": 3,
+      "specialist": {
+        "ms": 21.897499999999127,
+        "visits": 64
+      },
+      "student": {
+        "ms": 19.143199999998615,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 6,
+      "ply": 14,
+      "rep": 0,
+      "specialist": {
+        "ms": 18.774900000000343,
+        "visits": 64
+      },
+      "student": {
+        "ms": 20.511899999999514,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 6,
+      "ply": 14,
+      "rep": 1,
+      "student": {
+        "ms": 18.77890000000116,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 21.33719999999994,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 6,
+      "ply": 14,
+      "rep": 2,
+      "specialist": {
+        "ms": 22.969900000000052,
+        "visits": 64
+      },
+      "student": {
+        "ms": 21.545500000000175,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 6,
+      "ply": 14,
+      "rep": 3,
+      "student": {
+        "ms": 20.651700000000346,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 21.61119999999937,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 7,
+      "ply": 21,
+      "rep": 0,
+      "student": {
+        "ms": 22.353500000001077,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 17.60189999999966,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 7,
+      "ply": 21,
+      "rep": 1,
+      "specialist": {
+        "ms": 20.33169999999882,
+        "visits": 64
+      },
+      "student": {
+        "ms": 22.60410000000047,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 7,
+      "ply": 21,
+      "rep": 2,
+      "student": {
+        "ms": 22.125700000000506,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 16.8132999999998,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane7",
+      "k": 7,
+      "ply": 21,
+      "rep": 3,
+      "specialist": {
+        "ms": 19.590899999999237,
+        "visits": 64
+      },
+      "student": {
+        "ms": 19.004699999999502,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 0,
+      "ply": 15,
+      "rep": 0,
+      "specialist": {
+        "ms": 30.154199999999037,
+        "visits": 64
+      },
+      "student": {
+        "ms": 31.9424999999992,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 0,
+      "ply": 15,
+      "rep": 1,
+      "student": {
+        "ms": 33.51440000000002,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 29.964900000000853,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 0,
+      "ply": 15,
+      "rep": 2,
+      "specialist": {
+        "ms": 29.89419999999882,
+        "visits": 64
+      },
+      "student": {
+        "ms": 30.45930000000044,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 0,
+      "ply": 15,
+      "rep": 3,
+      "student": {
+        "ms": 26.083300000000236,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 28.684000000001106,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 1,
+      "ply": 34,
+      "rep": 0,
+      "student": {
+        "ms": 32.19270000000142,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 26.60490000000027,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 1,
+      "ply": 34,
+      "rep": 1,
+      "specialist": {
+        "ms": 25.473500000000058,
+        "visits": 64
+      },
+      "student": {
+        "ms": 28.80029999999897,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 1,
+      "ply": 34,
+      "rep": 2,
+      "student": {
+        "ms": 27.257900000000518,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 30.485599999999977,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 1,
+      "ply": 34,
+      "rep": 3,
+      "specialist": {
+        "ms": 34.34510000000046,
+        "visits": 64
+      },
+      "student": {
+        "ms": 31.922699999999168,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 2,
+      "ply": 49,
+      "rep": 0,
+      "specialist": {
+        "ms": 31.976599999999962,
+        "visits": 64
+      },
+      "student": {
+        "ms": 29.064699999998993,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 2,
+      "ply": 49,
+      "rep": 1,
+      "student": {
+        "ms": 27.327100000000428,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 32.71030000000064,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 2,
+      "ply": 49,
+      "rep": 2,
+      "specialist": {
+        "ms": 27.199800000000323,
+        "visits": 64
+      },
+      "student": {
+        "ms": 24.353299999998853,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 2,
+      "ply": 49,
+      "rep": 3,
+      "student": {
+        "ms": 25.465400000000955,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 26.53990000000158,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 3,
+      "ply": 17,
+      "rep": 0,
+      "student": {
+        "ms": 28.636099999999715,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 22.852100000000064,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 3,
+      "ply": 17,
+      "rep": 1,
+      "specialist": {
+        "ms": 25.11579999999958,
+        "visits": 64
+      },
+      "student": {
+        "ms": 23.562299999999595,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 3,
+      "ply": 17,
+      "rep": 2,
+      "student": {
+        "ms": 22.957099999999627,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 23.06129999999939,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 3,
+      "ply": 17,
+      "rep": 3,
+      "specialist": {
+        "ms": 23.674000000000888,
+        "visits": 64
+      },
+      "student": {
+        "ms": 23.82840000000033,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 4,
+      "ply": 34,
+      "rep": 0,
+      "specialist": {
+        "ms": 22.58270000000084,
+        "visits": 64
+      },
+      "student": {
+        "ms": 24.155099999999948,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 4,
+      "ply": 34,
+      "rep": 1,
+      "student": {
+        "ms": 23.336200000001554,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 23.559400000000096,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 4,
+      "ply": 34,
+      "rep": 2,
+      "specialist": {
+        "ms": 22.910299999999552,
+        "visits": 64
+      },
+      "student": {
+        "ms": 22.32459999999992,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 4,
+      "ply": 34,
+      "rep": 3,
+      "student": {
+        "ms": 23.08680000000095,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 27.66229999999996,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 5,
+      "ply": 57,
+      "rep": 0,
+      "student": {
+        "ms": 23.291300000000774,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 24.037599999999657,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 5,
+      "ply": 57,
+      "rep": 1,
+      "specialist": {
+        "ms": 23.686999999999898,
+        "visits": 64
+      },
+      "student": {
+        "ms": 27.65990000000056,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 5,
+      "ply": 57,
+      "rep": 2,
+      "student": {
+        "ms": 22.954100000000835,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 22.474599999999555,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 5,
+      "ply": 57,
+      "rep": 3,
+      "specialist": {
+        "ms": 22.708700000001045,
+        "visits": 64
+      },
+      "student": {
+        "ms": 24.211600000000544,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 6,
+      "ply": 16,
+      "rep": 0,
+      "specialist": {
+        "ms": 33.210399999999936,
+        "visits": 64
+      },
+      "student": {
+        "ms": 32.138199999999415,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 6,
+      "ply": 16,
+      "rep": 1,
+      "student": {
+        "ms": 33.39990000000034,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 33.80580000000009,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 6,
+      "ply": 16,
+      "rep": 2,
+      "specialist": {
+        "ms": 31.624700000000303,
+        "visits": 64
+      },
+      "student": {
+        "ms": 28.189300000000003,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 6,
+      "ply": 16,
+      "rep": 3,
+      "student": {
+        "ms": 28.76510000000053,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 24.58890000000065,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 7,
+      "ply": 30,
+      "rep": 0,
+      "student": {
+        "ms": 24.89099999999962,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 23.93739999999889,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 7,
+      "ply": 30,
+      "rep": 1,
+      "specialist": {
+        "ms": 26.494200000001,
+        "visits": 64
+      },
+      "student": {
+        "ms": 23.887300000000323,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 7,
+      "ply": 30,
+      "rep": 2,
+      "student": {
+        "ms": 25.155300000000352,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 26.76339999999982,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane9",
+      "k": 7,
+      "ply": 30,
+      "rep": 3,
+      "specialist": {
+        "ms": 27.096299999999246,
+        "visits": 64
+      },
+      "student": {
+        "ms": 25.308399999999892,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 0,
+      "ply": 23,
+      "rep": 0,
+      "specialist": {
+        "ms": 35.321100000001024,
+        "visits": 64
+      },
+      "student": {
+        "ms": 34.81919999999991,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 0,
+      "ply": 23,
+      "rep": 1,
+      "student": {
+        "ms": 34.28580000000147,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 34.21230000000105,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 0,
+      "ply": 23,
+      "rep": 2,
+      "specialist": {
+        "ms": 35.27150000000074,
+        "visits": 64
+      },
+      "student": {
+        "ms": 34.68109999999979,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 0,
+      "ply": 23,
+      "rep": 3,
+      "student": {
+        "ms": 33.660500000001775,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 33.70929999999862,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 1,
+      "ply": 51,
+      "rep": 0,
+      "student": {
+        "ms": 37.425499999997555,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 34.689800000000105,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 1,
+      "ply": 51,
+      "rep": 1,
+      "specialist": {
+        "ms": 34.969099999998434,
+        "visits": 64
+      },
+      "student": {
+        "ms": 34.338000000003376,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 1,
+      "ply": 51,
+      "rep": 2,
+      "student": {
+        "ms": 34.421699999998964,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 37.44040000000314,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 1,
+      "ply": 51,
+      "rep": 3,
+      "specialist": {
+        "ms": 36.487999999997555,
+        "visits": 64
+      },
+      "student": {
+        "ms": 41.68399999999747,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 2,
+      "ply": 70,
+      "rep": 0,
+      "specialist": {
+        "ms": 50.88940000000002,
+        "visits": 64
+      },
+      "student": {
+        "ms": 39.56100000000151,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 2,
+      "ply": 70,
+      "rep": 1,
+      "student": {
+        "ms": 36.776200000000244,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 35.409999999999854,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 2,
+      "ply": 70,
+      "rep": 2,
+      "specialist": {
+        "ms": 35.022900000003574,
+        "visits": 64
+      },
+      "student": {
+        "ms": 35.972499999999854,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 2,
+      "ply": 70,
+      "rep": 3,
+      "student": {
+        "ms": 48.349999999998545,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 50.57069999999658,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 3,
+      "ply": 23,
+      "rep": 0,
+      "student": {
+        "ms": 45.012399999999616,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 43.14730000000054,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 3,
+      "ply": 23,
+      "rep": 1,
+      "specialist": {
+        "ms": 41.097499999999854,
+        "visits": 64
+      },
+      "student": {
+        "ms": 39.43710000000283,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 3,
+      "ply": 23,
+      "rep": 2,
+      "student": {
+        "ms": 41.11599999999817,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 34.04110000000219,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 3,
+      "ply": 23,
+      "rep": 3,
+      "specialist": {
+        "ms": 35.55420000000231,
+        "visits": 64
+      },
+      "student": {
+        "ms": 39.34530000000086,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 4,
+      "ply": 56,
+      "rep": 0,
+      "specialist": {
+        "ms": 39.91560000000027,
+        "visits": 64
+      },
+      "student": {
+        "ms": 39.07679999999891,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 4,
+      "ply": 56,
+      "rep": 1,
+      "student": {
+        "ms": 37.209500000000844,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 35.32480000000214,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 4,
+      "ply": 56,
+      "rep": 2,
+      "specialist": {
+        "ms": 34.18660000000091,
+        "visits": 64
+      },
+      "student": {
+        "ms": 34.20209999999861,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 4,
+      "ply": 56,
+      "rep": 3,
+      "student": {
+        "ms": 34.86360000000059,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 36.83640000000014,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 5,
+      "ply": 68,
+      "rep": 0,
+      "student": {
+        "ms": 36.29869999999937,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 40.21559999999954,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 5,
+      "ply": 68,
+      "rep": 1,
+      "specialist": {
+        "ms": 35.674299999998766,
+        "visits": 64
+      },
+      "student": {
+        "ms": 36.00409999999829,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 5,
+      "ply": 68,
+      "rep": 2,
+      "student": {
+        "ms": 36.58009999999922,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 39.75840000000244,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 5,
+      "ply": 68,
+      "rep": 3,
+      "specialist": {
+        "ms": 44.3125,
+        "visits": 64
+      },
+      "student": {
+        "ms": 42.831600000001345,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 6,
+      "ply": 22,
+      "rep": 0,
+      "specialist": {
+        "ms": 42.12779999999839,
+        "visits": 64
+      },
+      "student": {
+        "ms": 47.36990000000151,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 6,
+      "ply": 22,
+      "rep": 1,
+      "student": {
+        "ms": 44.09900000000198,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 40.88790000000154,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 6,
+      "ply": 22,
+      "rep": 2,
+      "specialist": {
+        "ms": 37.3794999999991,
+        "visits": 64
+      },
+      "student": {
+        "ms": 35.01690000000235,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 6,
+      "ply": 22,
+      "rep": 3,
+      "student": {
+        "ms": 35.76169999999911,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 34.79740000000311,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 7,
+      "ply": 53,
+      "rep": 0,
+      "student": {
+        "ms": 35.59720000000016,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 35.210399999999936,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 7,
+      "ply": 53,
+      "rep": 1,
+      "specialist": {
+        "ms": 34.48619999999937,
+        "visits": 64
+      },
+      "student": {
+        "ms": 34.358500000002095,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 7,
+      "ply": 53,
+      "rep": 2,
+      "student": {
+        "ms": 34.07419999999911,
+        "visits": 64
+      },
+      "specialist": {
+        "ms": 34.798500000000786,
+        "visits": 64
+      }
+    },
+    {
+      "board": "plane11",
+      "k": 7,
+      "ply": 53,
+      "rep": 3,
+      "specialist": {
+        "ms": 35.73809999999867,
+        "visits": 64
+      },
+      "student": {
+        "ms": 35.121500000001106,
+        "visits": 64
+      }
+    }
+  ]
+}
