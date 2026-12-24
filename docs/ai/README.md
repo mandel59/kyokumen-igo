@@ -18,15 +18,17 @@ v2 の深さ 1〜3 手の試走は、v2 の探索量を減らした比較条件�
 
 通常はKyokugo AI v2をWorker内のWASMで実行します。WASMを利用できない場合は同じRustから生成したJS版v2へ切り替え、Workerを利用できない場合も同じ生成JSを画面側で実行します。手書きJS版v1は比較・検証用であり、アプリからは呼びません。
 
-v3は `?ai=v3` で試す実験実装です。[KataGoの平面盤方策を蒸留した小型モデル](../../experiments/ai/v3/2026-10-27-katago-distillation/README.md)を採用しています。独立384局と全9盤のCPU/WASM・WebGPU速度基準を通過しました。[仕様](architectures/v3.md)と[開発手順](../../tools/ai-gnn/README.md)を参照してください。
+v3 は「アプリ情報」→「AI」または `?ai=v3` で試せます。全9盤で5組の重みを使い分け、[トーラス9路と平面9路](../../experiments/ai/v3/2026-12-24-grid9-strength/README.md)は同じ重みと盤別の隣接関係を使います。[仕様](architectures/v3.md)と[開発手順](../../tools/ai-gnn/README.md)を参照してください。
 
 | 盤 | アーキテクチャ | v2 の係数 |
 | --- | --- | --- |
 | 球面・小／標準／大 | Kyokugo AI v2 | `v2-original` |
 | トーラス 7×7／9×9 | Kyokugo AI v2 | `v2-tuned-20261021` |
 | トーラス 11×11 | Kyokugo AI v2 | `v2-original` |
+| 平面 7×7／9×9 | Kyokugo AI v2 | `v2-tuned-20261021` |
+| 平面 11×11 | Kyokugo AI v2 | `v2-original` |
 
-配信構成を `v2-deployed-20261021` と呼びます。係数の候補を全盤へ適用した評価結果と、盤別に採用した配信構成の成績は区別します。根拠は [v2 の調整実験](../../experiments/ai/v2/2026-10-21-tuning/README.md) にあります。
+現行の `v2-tactical-20261224` は、[従来の係数](../../experiments/ai/v2/2026-10-21-tuning/README.md)に加え、球面とトーラスの深さ 4 で[連の呼吸点と手番に応じた探索](../../experiments/ai/v2/2026-12-24-tactical-search/README.md)を使います。平面は同じ交点数のトーラスと係数を共有し、探索方法は従来のままです。
 
 ## 読み進め方
 

@@ -41,8 +41,9 @@ try{
     globalThis.Worker=class extends NativeWorker{constructor(...args){super(...args);this.addEventListener('message',e=>workerReplies.push(e.data));}};
    }
   },mode);
-  const page=await context.newPage();await page.goto(base);
+  const page=await context.newPage();
   const loading=mode==='cancel-load'?page.waitForRequest('**/ai-engine.generated.js'):null;
+  await page.goto(base);
   await page.locator('#board').press('Enter');
   if(mode==='generated-failure'){
    await page.waitForFunction(()=>document.getElementById('status').textContent.includes('AIを実行できませんでした'));
@@ -55,7 +56,10 @@ try{
   }else await page.waitForFunction(()=>document.getElementById('moveCount').textContent==='2 手');
   const replies=await page.evaluate(()=>workerReplies),generatedLoads=requests.filter(x=>x==='/ai-engine.generated.js').length;
   if(mode==='normal'){assert.equal(generatedLoads,0,'Normal WASM games must not download generated JS');assert.equal(replies[0].backend,'wasm');}
-  else assert.equal(generatedLoads,1,'Generated module is fetched lazily and reused');
+  // A failed startup import clears fallbackAI. The first turn may retry
+  // once if the browser does not cache a rejected dynamic import.
+  else if(mode==='generated-failure')assert.ok(generatedLoads===1||generatedLoads===2,'At most one retry after a 404');
+  else assert.equal(generatedLoads,1,mode+': generated module is fetched lazily and reused');
   if(['missing','corrupt','unsupported'].includes(mode))assert.equal(replies[0].backend,'generated-js');
   if(mode==='unsupported'||mode==='no-worker')assert.equal(requests.filter(x=>x==='/ai-engine.wasm').length,0);
   assert.equal(requests.some(x=>x.includes('legacy-v1')),false);

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "v3/2026-12-24-grid9-strength",
+  "architecture": "v3",
+  "title": "トーラス9路・平面9路での統合モデルの独立評価",
+  "source": {
+    "baseCommit": "a6151bb61f72e4ef8a759ec2646be6566d6a3edb"
+  },
+  "variants": [
+    "previous board routes",
+    "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "2da4bc7d70487518ca72947816e29ada3c6b69d9f29e5d05e1766cb366536734"
+  },
+  "result": {
+    "torus9": "data/torus9/summary.json",
+    "plane9": "data/plane9/summary.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/browser.json",
+      "sha256": "a2682f938b5f286e1092ebdf32f3fb8e48221c38ee9665d40ced85696fd72e21"
+    },
+    {
+      "path": "data/confirm.mjs",
+      "sha256": "e1f21e3b25da66f9ea65a11c3513d614ccbfe5dec42aba85db08676f18d1ffc3"
+    },
+    {
+      "path": "data/package.mjs",
+      "sha256": "4b8fe9524182e8fc232524cf72a16ac01c9634d3bcd6d905b7663fe0d516839e"
+    },
+    {
+      "path": "data/plane9/matches.jsonl.gz",
+      "sha256": "4e8a09d54898a47ea7bc928e811b70fd70cbbe681fc18cd53ddf488e508b1a5c"
+    },
+    {
+      "path": "data/plane9/summary.json",
+      "sha256": "3c3f3a76fb30aa00cfdc4e4195715a45a5146e9797876e218d987ef842a6f9ae"
+    },
+    {
+      "path": "data/torus9/matches.jsonl.gz",
+      "sha256": "ce377a7233088751fdfb5c9208e55d37f7d30d4c90e0fc12c30493ea1b0b6a86"
+    },
+    {
+      "path": "data/torus9/summary.json",
+      "sha256": "81fb19a40eedd603af97dd59b669d65bb03500718b5f4b910174b8155fca6af4"
+    }
+  ]
+}

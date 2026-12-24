@@ -127,7 +127,7 @@ fn tune_robust(out:&str,generations:usize,population:usize,seed:u64) {
  let baseline=Player::search(Params::legacy());let mut champion=baseline;
  let mut mean=baseline.params.values;let mut spread:[f64;N]=std::array::from_fn(|k|(BOUNDS[k].2-BOUNDS[k].1)/6.0);
  for k in 5..N {spread[k]=0.0;}
- let static_seed=Params {values:[1.0,6.988,1.307,2.382,0.413,2.0,20.0,3.0,24.0,0.8,0.3,-0.1,16.0]};
+ let static_seed=Params::tuned();
  let greedy=Player {params:Params::legacy(),greedy:true,profile:false};
  let mut rng=Rng::new(seed);let started=Instant::now();let mut logs=Vec::new();
  for generation in 0..generations {

@@ -1,6 +1,6 @@
 # Kyokugo AI の WASM / Worker 運用
 
-Kyokugo AI v2 の着手計算を Rust / WASM で実行し、Web Worker 内で実行します。配信物は `dist/ai-engine.wasm`（62,360 bytes）と、同じWASMから生成した `dist/ai-engine.generated.js`（435,752 bytes、gzip 63,318 bytes）です。
+Kyokugo AI v2 は Web Worker 内で Rust / WASM による着手計算を行います。配信物は `dist/ai-engine.wasm`（64,156 bytes）と、同じ WASM から生成した `dist/ai-engine.generated.js`（448,216 bytes）です。[2026年12月の戦術評価と速度測定](../../experiments/ai/v2/2026-12-24-tactical-search/README.md)を参照してください。
 
 ## WASM に移す範囲
 

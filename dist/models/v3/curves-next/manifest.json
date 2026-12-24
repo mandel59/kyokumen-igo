@@ -41,7 +41,7 @@
     "study": "experiments/ai/v3/2026-11-28-all-board-continuation",
     "visits": 64
   },
-  "weightPack": "../pack-f6dac439ce20ec75/index.json",
+  "weightPack": "../pack-61e6cb2eb094837b/index.json",
   "sphere5": {
     "model": "sphere5.onnx",
     "sourceSha256": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",

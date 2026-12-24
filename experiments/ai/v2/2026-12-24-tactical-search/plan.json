@@ -1,0 +1,14 @@
+{
+  "base": "a6151bb61f72e4ef8a759ec2646be6566d6a3edb",
+  "baseline": "3b35675e8fef721d14c583a403cbb11687e61529350d51aa46e77a89534b7f86",
+  "variants": ["ordering", "ordering-and-evaluation"],
+  "boards": ["sphere3","sphere4","sphere5","torus7","torus9","torus11","plane7","plane9","plane11"],
+  "depth": 4,
+  "komi": 6.5,
+  "development": {"pairs": 6, "seed": 2026122401},
+  "confirmation": {"pairs": 24, "seed": 2026122402},
+  "bootstrapSeed": 2026122403,
+  "conditions": "WASM, 4 random legal moves, swapped colours, same turn seeds, 20 times board size in plies, no time limit.",
+  "selection": "Among variants that finish every game and beat baseline overall, advance highest development score, preferring ordering if tied. If neither passes revisit the design with a new plan.",
+  "acceptance": "On independent confirmation require all games complete, 95% board-stratified paired bootstrap lower bound above 50% and score at least 45% per topology (all sizes combined)."
+}

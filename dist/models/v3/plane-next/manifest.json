@@ -40,7 +40,7 @@
     "study": "experiments/ai/v3/2026-11-28-all-board-continuation",
     "visits": 64
   },
-  "weightPack": "../pack-f6dac439ce20ec75/index.json",
+  "weightPack": "../pack-61e6cb2eb094837b/index.json",
   "grid11": {
     "model": "plane11.onnx",
     "sourceSha256": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",

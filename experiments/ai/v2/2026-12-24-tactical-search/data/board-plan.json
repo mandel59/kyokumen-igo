@@ -1,0 +1,9 @@
+{
+  "reason": "The initial confirmation failed overall and is exploratory for this second phase. Keep the full tactical ordering on small boards. On larger boards restore the six-liberty cap, avoid unconditional cutting and connecting bonuses, and keep the original influence shape. Reassess only on fresh openings.",
+  "variant": "adaptive",
+  "pairs": 96,
+  "seed": 2026122411,
+  "bootstrapSeed": 2026122412,
+  "acceptance": "Per board, require all games complete, 95% paired bootstrap lower bound above 50% and one-sided exact sign test on swept pairs p <= 0.05/9. Keep baseline on every other board. No early stopping.",
+  "conditions": "Same baseline, budget, komi, opening procedure and cap as plan.json."
+}

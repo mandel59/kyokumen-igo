@@ -1,10 +1,41 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 import {Game,createTopology} from './dist/engine.js';
 import {aiPosition,AI_BOARDS} from './dist/ai-position.js';
 import {decodeRecord} from './dist/record.js';
 import {createV3Search} from './dist/ai-v3-search.js';
 import {createVisitPacer} from './dist/ai-v3-pacing.js';
+import {createWeightPack} from './dist/ai-v3-pack.js';
+import {v3ModelRoute} from './dist/ai-v3-routing.js';
+
+// Check the actual package, including the two distinct fixed graphs that
+// share a 9x9 network. A missing file must not silently fall back to v2.
+{
+ const url=new URL('./dist/models/v3/manifest.json',import.meta.url);
+ const bundle=JSON.parse(readFileSync(url)),indexURL=new URL(bundle.weightPack,url);
+ const index=JSON.parse(readFileSync(indexURL));
+ const unpack=await createWeightPack(index,file=>readFileSync(new URL(file,indexURL)));
+ const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
+ for(const [kind,size] of AI_BOARDS){
+  const board=kind+size,route=v3ModelRoute(url,bundle,kind,size);
+  const model=JSON.parse(readFileSync(route.manifestURL));
+  assert.equal(model.sha256,route.expectedModelSha256,board);
+  assert.equal(model.sha256,index.boards[board],board);
+  assert.equal(new URL(model.weightPack,route.manifestURL).href,indexURL.href);
+  for(const format of [model,model.compact,model.webgpu]){
+   assert.equal(sha(await unpack(model.sha256,format.model)),format.sha256,board+' '+format.model);
+  }
+  if(size===9){
+   assert.equal(model.sha256,bundle.sourceComponents.grid9.sha256);
+   assert.equal(model.grid9.kind,kind);
+   assert.equal(model.grid9.model,board+'.onnx');
+   assert.equal(model.grid9.sourceSha256,model.sha256);
+   assert.equal(model.grid9.compactSha256,model.compact.sha256);
+   assert.equal(sha(readFileSync(new URL(model.grid9.model,route.manifestURL))),model.grid9.sha256);
+  }
+ }
+}
 // A rate belongs to the same game and calibrated preset only.
 {
  const pacer=createVisitPacer(),budget={backend:'wasm',maxSimulations:256,budgetMs:100};

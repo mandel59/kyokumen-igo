@@ -1,0 +1,622 @@
+{
+  "cpu": {
+    "selected": "wasm",
+    "runtime": "wasm",
+    "adapterInfo": null,
+    "differences": {
+      "policy": 0.00000286102294921875,
+      "wdl": 9.5367431640625e-7,
+      "score": 6.332993507385254e-8,
+      "ownership": 4.76837158203125e-7
+    },
+    "coldMs": 621.1000000238419,
+    "warmBatchMs": [
+      4.199999928474426,
+      2.700000047683716,
+      2.5,
+      2.299999952316284,
+      2.5
+    ],
+    "batchParity": [
+      {
+        "count": 8,
+        "maxError": 0.00000286102294921875
+      },
+      {
+        "count": 1,
+        "maxError": 0.0000019073486328125
+      },
+      {
+        "count": 4,
+        "maxError": 0.00000286102294921875
+      },
+      {
+        "count": 8,
+        "maxError": 0.00000286102294921875
+      }
+    ],
+    "planeParity": [],
+    "capacityParity": [],
+    "permutationError": 0.00000286102294921875,
+    "concurrentRejected": true,
+    "gpuChecksumFallback": false,
+    "gpuExecutionFallback": false,
+    "turns": [
+      {
+        "kind": "sphere",
+        "size": 3,
+        "simulations": 64,
+        "elapsedMs": 66.60000002384186,
+        "batches": 9
+      },
+      {
+        "kind": "sphere",
+        "size": 4,
+        "simulations": 64,
+        "elapsedMs": 112.59999990463257,
+        "batches": 9
+      },
+      {
+        "kind": "sphere",
+        "size": 5,
+        "simulations": 64,
+        "elapsedMs": 194.60000002384186,
+        "batches": 9
+      },
+      {
+        "kind": "torus",
+        "size": 7,
+        "simulations": 64,
+        "elapsedMs": 44.89999997615814,
+        "batches": 9
+      },
+      {
+        "kind": "torus",
+        "size": 9,
+        "simulations": 64,
+        "elapsedMs": 106,
+        "batches": 9
+      },
+      {
+        "kind": "torus",
+        "size": 11,
+        "simulations": 64,
+        "elapsedMs": 136.30000007152557,
+        "batches": 9
+      },
+      {
+        "kind": "plane",
+        "size": 7,
+        "simulations": 64,
+        "elapsedMs": 48.299999952316284,
+        "batches": 9
+      },
+      {
+        "kind": "plane",
+        "size": 9,
+        "simulations": 64,
+        "elapsedMs": 88.40000009536743,
+        "batches": 9
+      },
+      {
+        "kind": "plane",
+        "size": 11,
+        "simulations": 64,
+        "elapsedMs": 144.39999997615814,
+        "batches": 9
+      }
+    ],
+    "cancelled": true,
+    "routingParity": [
+      {
+        "kind": "sphere",
+        "size": 3,
+        "model": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+        "move": 9,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "sphere",
+        "size": 4,
+        "model": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
+        "move": 12,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "sphere",
+        "size": 5,
+        "model": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+        "move": 111,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "torus",
+        "size": 7,
+        "model": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+        "move": 3,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "torus",
+        "size": 9,
+        "model": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+        "move": 79,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "torus",
+        "size": 11,
+        "model": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+        "move": 71,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "plane",
+        "size": 7,
+        "model": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",
+        "move": 24,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "plane",
+        "size": 9,
+        "model": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+        "move": 40,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "plane",
+        "size": 11,
+        "model": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",
+        "move": 83,
+        "maxPolicyError": 0
+      }
+    ],
+    "tactics": {
+      "pocketAvoided": 3,
+      "eyePointsAvoided": 6
+    },
+    "endgame": [
+      {
+        "ply": 164,
+        "move": 82,
+        "provenLoss": false,
+        "lossMarginLowerBound": 0,
+        "batches": 4,
+        "elapsedMs": 95.59999990463257
+      },
+      {
+        "ply": 166,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 1.5,
+        "batches": 1,
+        "elapsedMs": 3.5
+      },
+      {
+        "ply": 168,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 1.5,
+        "batches": 1,
+        "elapsedMs": 5.199999928474426
+      },
+      {
+        "ply": 184,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 19.5,
+        "batches": 1,
+        "elapsedMs": 4
+      },
+      {
+        "ply": 210,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 45.5,
+        "batches": 1,
+        "elapsedMs": 3.6999999284744263
+      },
+      {
+        "ply": 228,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 63.5,
+        "batches": 1,
+        "elapsedMs": 3
+      }
+    ]
+  },
+  "gpu": {
+    "selected": "webgpu",
+    "runtime": "wgsl",
+    "adapterInfo": {
+      "vendor": "nvidia",
+      "architecture": "blackwell",
+      "device": "",
+      "description": ""
+    },
+    "differences": {
+      "policy": 0.000002384185791015625,
+      "wdl": 9.5367431640625e-7,
+      "score": 9.685754776000977e-8,
+      "ownership": 5.662441253662109e-7
+    },
+    "coldMs": 564.3999999761581,
+    "warmBatchMs": [
+      3.700000047683716,
+      3.5,
+      2.899999976158142,
+      4.200000047683716,
+      4.399999976158142
+    ],
+    "batchParity": [
+      {
+        "count": 8,
+        "maxError": 0.000002384185791015625
+      },
+      {
+        "count": 1,
+        "maxError": 0.0000019073486328125
+      },
+      {
+        "count": 4,
+        "maxError": 0.000002384185791015625
+      },
+      {
+        "count": 8,
+        "maxError": 0.000002384185791015625
+      }
+    ],
+    "planeParity": [
+      {
+        "size": 7,
+        "maxError": 0.000003814697265625
+      },
+      {
+        "size": 9,
+        "maxError": 0.0000019073486328125
+      },
+      {
+        "size": 11,
+        "maxError": 0.000001430511474609375
+      }
+    ],
+    "capacityParity": [
+      {
+        "batchSize": 1,
+        "maxError": 0.0000019073486328125
+      },
+      {
+        "batchSize": 4,
+        "maxError": 0.000002384185791015625
+      }
+    ],
+    "permutationError": 0.0000019073486328125,
+    "concurrentRejected": true,
+    "gpuChecksumFallback": true,
+    "gpuExecutionFallback": true,
+    "turns": [
+      {
+        "kind": "sphere",
+        "size": 3,
+        "simulations": 64,
+        "elapsedMs": 38.299999952316284,
+        "batches": 9
+      },
+      {
+        "kind": "sphere",
+        "size": 4,
+        "simulations": 64,
+        "elapsedMs": 34.200000047683716,
+        "batches": 9
+      },
+      {
+        "kind": "sphere",
+        "size": 5,
+        "simulations": 64,
+        "elapsedMs": 35.39999997615814,
+        "batches": 9
+      },
+      {
+        "kind": "torus",
+        "size": 7,
+        "simulations": 64,
+        "elapsedMs": 34,
+        "batches": 9
+      },
+      {
+        "kind": "torus",
+        "size": 9,
+        "simulations": 64,
+        "elapsedMs": 37.299999952316284,
+        "batches": 9
+      },
+      {
+        "kind": "torus",
+        "size": 11,
+        "simulations": 64,
+        "elapsedMs": 37.199999928474426,
+        "batches": 9
+      },
+      {
+        "kind": "plane",
+        "size": 7,
+        "simulations": 64,
+        "elapsedMs": 34.60000002384186,
+        "batches": 9
+      },
+      {
+        "kind": "plane",
+        "size": 9,
+        "simulations": 64,
+        "elapsedMs": 35.10000002384186,
+        "batches": 9
+      },
+      {
+        "kind": "plane",
+        "size": 11,
+        "simulations": 64,
+        "elapsedMs": 35.300000071525574,
+        "batches": 9
+      }
+    ],
+    "cancelled": true,
+    "routingParity": [
+      {
+        "kind": "sphere",
+        "size": 3,
+        "model": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+        "move": 42,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "sphere",
+        "size": 4,
+        "model": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b",
+        "move": 72,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "sphere",
+        "size": 5,
+        "model": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+        "move": 87,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "torus",
+        "size": 7,
+        "model": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+        "move": 13,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "torus",
+        "size": 9,
+        "model": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+        "move": 79,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "torus",
+        "size": 11,
+        "model": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b",
+        "move": 24,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "plane",
+        "size": 7,
+        "model": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",
+        "move": 24,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "plane",
+        "size": 9,
+        "model": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+        "move": 40,
+        "maxPolicyError": 0
+      },
+      {
+        "kind": "plane",
+        "size": 11,
+        "model": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",
+        "move": 39,
+        "maxPolicyError": 0
+      }
+    ],
+    "tactics": {
+      "pocketAvoided": 3,
+      "eyePointsAvoided": 6
+    },
+    "endgame": [
+      {
+        "ply": 164,
+        "move": 94,
+        "provenLoss": false,
+        "lossMarginLowerBound": 0,
+        "batches": 9,
+        "elapsedMs": 39.700000047683716
+      },
+      {
+        "ply": 166,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 1.5,
+        "batches": 1,
+        "elapsedMs": 4.100000023841858
+      },
+      {
+        "ply": 168,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 1.5,
+        "batches": 1,
+        "elapsedMs": 5.799999952316284
+      },
+      {
+        "ply": 184,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 19.5,
+        "batches": 1,
+        "elapsedMs": 5.100000023841858
+      },
+      {
+        "ply": 210,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 45.5,
+        "batches": 1,
+        "elapsedMs": 4.5
+      },
+      {
+        "ply": 228,
+        "move": null,
+        "provenLoss": true,
+        "lossMarginLowerBound": 63.5,
+        "batches": 1,
+        "elapsedMs": 3.700000047683716
+      }
+    ]
+  },
+  "production": {
+    "kind": "plane",
+    "size": 7,
+    "id": 1,
+    "move": 24,
+    "backend": "v3-webgpu",
+    "simulations": 64,
+    "searchStats": {
+      "requestedVisits": 64,
+      "plannedVisits": 64,
+      "budgetMs": null,
+      "elapsedMs": 32.800000071525574,
+      "stopReason": "visits"
+    },
+    "modelSha256": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c"
+  },
+  "productionTurns": [
+    {
+      "kind": "plane",
+      "size": 7,
+      "id": 1,
+      "move": 24,
+      "backend": "v3-webgpu",
+      "simulations": 64,
+      "searchStats": {
+        "requestedVisits": 64,
+        "plannedVisits": 64,
+        "budgetMs": null,
+        "elapsedMs": 32.800000071525574,
+        "stopReason": "visits"
+      },
+      "modelSha256": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c"
+    },
+    {
+      "kind": "plane",
+      "size": 9,
+      "id": 2,
+      "move": 40,
+      "backend": "v3-webgpu",
+      "simulations": 64,
+      "searchStats": {
+        "requestedVisits": 64,
+        "plannedVisits": 64,
+        "budgetMs": null,
+        "elapsedMs": 33.299999952316284,
+        "stopReason": "visits"
+      },
+      "modelSha256": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830"
+    },
+    {
+      "kind": "plane",
+      "size": 11,
+      "id": 3,
+      "move": 39,
+      "backend": "v3-webgpu",
+      "simulations": 64,
+      "searchStats": {
+        "requestedVisits": 64,
+        "plannedVisits": 64,
+        "budgetMs": null,
+        "elapsedMs": 37.10000002384186,
+        "stopReason": "visits"
+      },
+      "modelSha256": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c"
+    },
+    {
+      "kind": "sphere",
+      "size": 4,
+      "id": 4,
+      "move": 72,
+      "backend": "v3-webgpu",
+      "simulations": 64,
+      "searchStats": {
+        "requestedVisits": 64,
+        "plannedVisits": 64,
+        "budgetMs": null,
+        "elapsedMs": 33.700000047683716,
+        "stopReason": "visits"
+      },
+      "modelSha256": "f647ce63c606b9637b9e48ef2eeee5a4ee309e735a637accd855bd7678ea275b"
+    },
+    {
+      "kind": "sphere",
+      "size": 5,
+      "id": 5,
+      "move": 111,
+      "backend": "v3-webgpu",
+      "simulations": 64,
+      "searchStats": {
+        "requestedVisits": 64,
+        "plannedVisits": 64,
+        "budgetMs": null,
+        "elapsedMs": 34.40000009536743,
+        "stopReason": "visits"
+      },
+      "modelSha256": "2032e33c9413b102561d0638875708d09be15a7446565d88a1276a59289f2c2b"
+    },
+    {
+      "kind": "torus",
+      "size": 7,
+      "id": 6,
+      "move": 23,
+      "backend": "v3-webgpu",
+      "simulations": 64,
+      "searchStats": {
+        "requestedVisits": 64,
+        "plannedVisits": 64,
+        "budgetMs": null,
+        "elapsedMs": 35.10000002384186,
+        "stopReason": "visits"
+      },
+      "modelSha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af"
+    }
+  ],
+  "cancelledWorkerResult": {
+    "id": 101,
+    "move": 24,
+    "backend": "v3-webgpu",
+    "simulations": 64,
+    "searchStats": {
+      "requestedVisits": 64,
+      "plannedVisits": 64,
+      "budgetMs": null,
+      "elapsedMs": 31.399999976158142,
+      "stopReason": "visits"
+    },
+    "modelSha256": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c"
+  },
+  "environment": {
+    "node": "v26.13.0",
+    "browser": "159.0.4402.78",
+    "platform": "win32",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor             ",
+    "modelSha256": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+    "searchSha256": "3ed0381555c915c16a8bf3d83e3f03bd1c16dcc12edb2f7b41f3c9181be2e095"
+  }
+}

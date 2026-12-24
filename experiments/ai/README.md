@@ -6,6 +6,8 @@
 
 | 実験 ID | 対象 | 報告書 |
 | --- | --- | --- |
+| v2/2026-12-24-tactical-search | 連の呼吸点と手番に応じた探索・盤別の採用判定 | [記録](v2/2026-12-24-tactical-search/README.md) |
+| v3/2026-12-24-grid9-strength | トーラス9路・平面9路での統合モデルの独立評価 | [記録](v3/2026-12-24-grid9-strength/README.md) |
 | v1/2026-10-20-tuning | v1 の係数調整 | [記録](v1/2026-10-20-tuning/README.md) |
 | v1/2026-10-21-wasm-benchmark | v1 の JS / WASM 比較 | [記録](v1/2026-10-21-wasm-benchmark/README.md) |
 | v1/2026-10-21-komi | v1 のコミ評価 | [記録](v1/2026-10-21-komi/README.md) |

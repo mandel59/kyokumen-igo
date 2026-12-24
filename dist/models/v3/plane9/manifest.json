@@ -1,0 +1,50 @@
+{
+  "architecture": "v3",
+  "featureVersion": 1,
+  "points": 160,
+  "channels": 32,
+  "globals": 8,
+  "hidden": 64,
+  "blocks": 6,
+  "parameters": 120905,
+  "model": "model.onnx",
+  "sha256": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+  "status": "experimental",
+  "trainPositions": 9965,
+  "webgpu": {
+    "formatVersion": 1,
+    "model": "weights.f32",
+    "sha256": "d0a178732a8692f6343f3efb273e65d90158f394abe451677297e076e383e242",
+    "sourceSha256": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830"
+  },
+  "search": {
+    "fpu": 1
+  },
+  "compact": {
+    "model": "compact.onnx",
+    "sourceSha256": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+    "sha256": "00ccf0a1e91df2f4c9c6546ff2b36d2928ce8dac31603484c8ef271cb2594a1a"
+  },
+  "teacherProvenance": {
+    "name": "kata1-b10c128-s1141046784-d204142634.txt.gz",
+    "url": "https://media.katagotraining.org/uploaded/networks/models/kata1/kata1-b10c128-s1141046784-d204142634.txt.gz",
+    "sha256": "3d8a24697ba25fe4da39af4c2b6bd405907b0ad8295322f5a550fa2d8fe4a2f4",
+    "license": "https://katagotraining.org/network_license/"
+  },
+  "accepted": true,
+  "acceptedBoards": [
+    "plane9"
+  ],
+  "acceptance": {
+    "study": "experiments/ai/v3/2026-12-24-grid9-strength",
+    "visits": 64
+  },
+  "weightPack": "../pack-61e6cb2eb094837b/index.json",
+  "grid9": {
+    "model": "plane9.onnx",
+    "sourceSha256": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+    "compactSha256": "00ccf0a1e91df2f4c9c6546ff2b36d2928ce8dac31603484c8ef271cb2594a1a",
+    "sha256": "0dcc7628644b41e22b0d57cb6a49f279b87ace8e2903f5ad12872b8ae74a916b",
+    "kind": "plane"
+  }
+}

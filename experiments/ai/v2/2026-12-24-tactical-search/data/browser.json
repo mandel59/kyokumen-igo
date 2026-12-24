@@ -1,0 +1,626 @@
+{
+  "schemaVersion": 1,
+  "environment": {
+    "browser": "159.0.4402.78",
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor             "
+  },
+  "scenarios": [
+    {
+      "mode": "normal",
+      "generatedLoads": 0,
+      "backend": "wasm"
+    },
+    {
+      "mode": "missing",
+      "generatedLoads": 1,
+      "backend": "generated-js"
+    },
+    {
+      "mode": "corrupt",
+      "generatedLoads": 1,
+      "backend": "generated-js"
+    },
+    {
+      "mode": "unsupported",
+      "generatedLoads": 1,
+      "backend": "generated-js"
+    },
+    {
+      "mode": "no-worker",
+      "generatedLoads": 1,
+      "backend": "main-thread-generated-js"
+    },
+    {
+      "mode": "worker-error",
+      "generatedLoads": 1,
+      "backend": "main-thread-generated-js"
+    },
+    {
+      "mode": "generated-failure",
+      "generatedLoads": 2,
+      "backend": "main-thread-generated-js"
+    },
+    {
+      "mode": "cancel-load",
+      "generatedLoads": 1,
+      "backend": "main-thread-generated-js"
+    }
+  ],
+  "sizes": {
+    "ai-engine.wasm": {
+      "bytes": 64156,
+      "gzipBytes": 24858,
+      "sha256": "d86131aedba94f9b2be93bd4b770c3cdb36d4088bc6b6dc679d525d921300229"
+    },
+    "ai-engine.generated.js": {
+      "bytes": 448216,
+      "gzipBytes": 64877,
+      "sha256": "09c955a0522638563ae2af43241c929afd3f4d2927458a473e7e38b40387a649"
+    }
+  },
+  "performance": {
+    "wasmInitMs": 7.700000047683716,
+    "jsInitMs": 10.100000023841858,
+    "depth": 4,
+    "positions": 18,
+    "rounds": 3,
+    "summary": {
+      "wasm": {
+        "samples": 54,
+        "meanMs": 5.055555553347976,
+        "p95Ms": 10.5
+      },
+      "js": {
+        "samples": 54,
+        "meanMs": 32.47592593122412,
+        "p95Ms": 96.89999997615814
+      }
+    },
+    "samples": {
+      "wasm": [
+        {
+          "board": "sphere3",
+          "phase": "opening",
+          "elapsedMs": 3.4000000953674316
+        },
+        {
+          "board": "sphere3",
+          "phase": "middle",
+          "elapsedMs": 5.100000023841858
+        },
+        {
+          "board": "sphere3",
+          "phase": "late",
+          "elapsedMs": 3.799999952316284
+        },
+        {
+          "board": "sphere4",
+          "phase": "opening",
+          "elapsedMs": 7.699999928474426
+        },
+        {
+          "board": "sphere4",
+          "phase": "middle",
+          "elapsedMs": 3.5
+        },
+        {
+          "board": "sphere4",
+          "phase": "late",
+          "elapsedMs": 4
+        },
+        {
+          "board": "sphere5",
+          "phase": "opening",
+          "elapsedMs": 8.899999976158142
+        },
+        {
+          "board": "sphere5",
+          "phase": "middle",
+          "elapsedMs": 8.399999976158142
+        },
+        {
+          "board": "sphere5",
+          "phase": "late",
+          "elapsedMs": 10.700000047683716
+        },
+        {
+          "board": "torus7",
+          "phase": "opening",
+          "elapsedMs": 3.600000023841858
+        },
+        {
+          "board": "torus7",
+          "phase": "middle",
+          "elapsedMs": 4.200000047683716
+        },
+        {
+          "board": "torus7",
+          "phase": "late",
+          "elapsedMs": 1.600000023841858
+        },
+        {
+          "board": "torus9",
+          "phase": "opening",
+          "elapsedMs": 2.600000023841858
+        },
+        {
+          "board": "torus9",
+          "phase": "middle",
+          "elapsedMs": 3.6999999284744263
+        },
+        {
+          "board": "torus9",
+          "phase": "late",
+          "elapsedMs": 5
+        },
+        {
+          "board": "torus11",
+          "phase": "opening",
+          "elapsedMs": 4.199999928474426
+        },
+        {
+          "board": "torus11",
+          "phase": "middle",
+          "elapsedMs": 7.599999904632568
+        },
+        {
+          "board": "torus11",
+          "phase": "late",
+          "elapsedMs": 6.900000095367432
+        },
+        {
+          "board": "sphere3",
+          "phase": "opening",
+          "elapsedMs": 2.9000000953674316
+        },
+        {
+          "board": "sphere3",
+          "phase": "middle",
+          "elapsedMs": 3.600000023841858
+        },
+        {
+          "board": "sphere3",
+          "phase": "late",
+          "elapsedMs": 2.6999999284744263
+        },
+        {
+          "board": "sphere4",
+          "phase": "opening",
+          "elapsedMs": 5.399999976158142
+        },
+        {
+          "board": "sphere4",
+          "phase": "middle",
+          "elapsedMs": 3.4000000953674316
+        },
+        {
+          "board": "sphere4",
+          "phase": "late",
+          "elapsedMs": 3.200000047683716
+        },
+        {
+          "board": "sphere5",
+          "phase": "opening",
+          "elapsedMs": 7.399999976158142
+        },
+        {
+          "board": "sphere5",
+          "phase": "middle",
+          "elapsedMs": 7.199999928474426
+        },
+        {
+          "board": "sphere5",
+          "phase": "late",
+          "elapsedMs": 10.5
+        },
+        {
+          "board": "torus7",
+          "phase": "opening",
+          "elapsedMs": 2.200000047683716
+        },
+        {
+          "board": "torus7",
+          "phase": "middle",
+          "elapsedMs": 5.899999976158142
+        },
+        {
+          "board": "torus7",
+          "phase": "late",
+          "elapsedMs": 1.8000000715255737
+        },
+        {
+          "board": "torus9",
+          "phase": "opening",
+          "elapsedMs": 2.899999976158142
+        },
+        {
+          "board": "torus9",
+          "phase": "middle",
+          "elapsedMs": 3.5999999046325684
+        },
+        {
+          "board": "torus9",
+          "phase": "late",
+          "elapsedMs": 5.100000023841858
+        },
+        {
+          "board": "torus11",
+          "phase": "opening",
+          "elapsedMs": 5.100000023841858
+        },
+        {
+          "board": "torus11",
+          "phase": "middle",
+          "elapsedMs": 7.5
+        },
+        {
+          "board": "torus11",
+          "phase": "late",
+          "elapsedMs": 7.899999976158142
+        },
+        {
+          "board": "sphere3",
+          "phase": "opening",
+          "elapsedMs": 3.600000023841858
+        },
+        {
+          "board": "sphere3",
+          "phase": "middle",
+          "elapsedMs": 4.899999976158142
+        },
+        {
+          "board": "sphere3",
+          "phase": "late",
+          "elapsedMs": 3.1999999284744263
+        },
+        {
+          "board": "sphere4",
+          "phase": "opening",
+          "elapsedMs": 5.800000071525574
+        },
+        {
+          "board": "sphere4",
+          "phase": "middle",
+          "elapsedMs": 3.299999952316284
+        },
+        {
+          "board": "sphere4",
+          "phase": "late",
+          "elapsedMs": 3
+        },
+        {
+          "board": "sphere5",
+          "phase": "opening",
+          "elapsedMs": 7.800000071525574
+        },
+        {
+          "board": "sphere5",
+          "phase": "middle",
+          "elapsedMs": 7.399999976158142
+        },
+        {
+          "board": "sphere5",
+          "phase": "late",
+          "elapsedMs": 11.799999952316284
+        },
+        {
+          "board": "torus7",
+          "phase": "opening",
+          "elapsedMs": 2.0999999046325684
+        },
+        {
+          "board": "torus7",
+          "phase": "middle",
+          "elapsedMs": 5.299999952316284
+        },
+        {
+          "board": "torus7",
+          "phase": "late",
+          "elapsedMs": 1.5
+        },
+        {
+          "board": "torus9",
+          "phase": "opening",
+          "elapsedMs": 2.700000047683716
+        },
+        {
+          "board": "torus9",
+          "phase": "middle",
+          "elapsedMs": 3.5
+        },
+        {
+          "board": "torus9",
+          "phase": "late",
+          "elapsedMs": 5
+        },
+        {
+          "board": "torus11",
+          "phase": "opening",
+          "elapsedMs": 4.100000023841858
+        },
+        {
+          "board": "torus11",
+          "phase": "middle",
+          "elapsedMs": 7.5
+        },
+        {
+          "board": "torus11",
+          "phase": "late",
+          "elapsedMs": 7.299999952316284
+        }
+      ],
+      "js": [
+        {
+          "board": "sphere3",
+          "phase": "opening",
+          "elapsedMs": 41.199999928474426
+        },
+        {
+          "board": "sphere3",
+          "phase": "middle",
+          "elapsedMs": 25.200000047683716
+        },
+        {
+          "board": "sphere3",
+          "phase": "late",
+          "elapsedMs": 13.700000047683716
+        },
+        {
+          "board": "sphere4",
+          "phase": "opening",
+          "elapsedMs": 77.70000004768372
+        },
+        {
+          "board": "sphere4",
+          "phase": "middle",
+          "elapsedMs": 18.299999952316284
+        },
+        {
+          "board": "sphere4",
+          "phase": "late",
+          "elapsedMs": 12.600000023841858
+        },
+        {
+          "board": "sphere5",
+          "phase": "opening",
+          "elapsedMs": 106
+        },
+        {
+          "board": "sphere5",
+          "phase": "middle",
+          "elapsedMs": 39
+        },
+        {
+          "board": "sphere5",
+          "phase": "late",
+          "elapsedMs": 48
+        },
+        {
+          "board": "torus7",
+          "phase": "opening",
+          "elapsedMs": 27.399999976158142
+        },
+        {
+          "board": "torus7",
+          "phase": "middle",
+          "elapsedMs": 27.399999976158142
+        },
+        {
+          "board": "torus7",
+          "phase": "late",
+          "elapsedMs": 4.899999976158142
+        },
+        {
+          "board": "torus9",
+          "phase": "opening",
+          "elapsedMs": 31.399999976158142
+        },
+        {
+          "board": "torus9",
+          "phase": "middle",
+          "elapsedMs": 16.600000023841858
+        },
+        {
+          "board": "torus9",
+          "phase": "late",
+          "elapsedMs": 17.200000047683716
+        },
+        {
+          "board": "torus11",
+          "phase": "opening",
+          "elapsedMs": 45.90000009536743
+        },
+        {
+          "board": "torus11",
+          "phase": "middle",
+          "elapsedMs": 36.90000009536743
+        },
+        {
+          "board": "torus11",
+          "phase": "late",
+          "elapsedMs": 24.5
+        },
+        {
+          "board": "sphere3",
+          "phase": "opening",
+          "elapsedMs": 30.59999990463257
+        },
+        {
+          "board": "sphere3",
+          "phase": "middle",
+          "elapsedMs": 17.799999952316284
+        },
+        {
+          "board": "sphere3",
+          "phase": "late",
+          "elapsedMs": 10
+        },
+        {
+          "board": "sphere4",
+          "phase": "opening",
+          "elapsedMs": 64.60000002384186
+        },
+        {
+          "board": "sphere4",
+          "phase": "middle",
+          "elapsedMs": 16.5
+        },
+        {
+          "board": "sphere4",
+          "phase": "late",
+          "elapsedMs": 11.099999904632568
+        },
+        {
+          "board": "sphere5",
+          "phase": "opening",
+          "elapsedMs": 96.89999997615814
+        },
+        {
+          "board": "sphere5",
+          "phase": "middle",
+          "elapsedMs": 36.800000071525574
+        },
+        {
+          "board": "sphere5",
+          "phase": "late",
+          "elapsedMs": 38.60000002384186
+        },
+        {
+          "board": "torus7",
+          "phase": "opening",
+          "elapsedMs": 23
+        },
+        {
+          "board": "torus7",
+          "phase": "middle",
+          "elapsedMs": 27.600000023841858
+        },
+        {
+          "board": "torus7",
+          "phase": "late",
+          "elapsedMs": 6.799999952316284
+        },
+        {
+          "board": "torus9",
+          "phase": "opening",
+          "elapsedMs": 31.199999928474426
+        },
+        {
+          "board": "torus9",
+          "phase": "middle",
+          "elapsedMs": 16.90000009536743
+        },
+        {
+          "board": "torus9",
+          "phase": "late",
+          "elapsedMs": 17.5
+        },
+        {
+          "board": "torus11",
+          "phase": "opening",
+          "elapsedMs": 53.5
+        },
+        {
+          "board": "torus11",
+          "phase": "middle",
+          "elapsedMs": 39.299999952316284
+        },
+        {
+          "board": "torus11",
+          "phase": "late",
+          "elapsedMs": 28.100000023841858
+        },
+        {
+          "board": "sphere3",
+          "phase": "opening",
+          "elapsedMs": 36.800000071525574
+        },
+        {
+          "board": "sphere3",
+          "phase": "middle",
+          "elapsedMs": 23
+        },
+        {
+          "board": "sphere3",
+          "phase": "late",
+          "elapsedMs": 10.100000023841858
+        },
+        {
+          "board": "sphere4",
+          "phase": "opening",
+          "elapsedMs": 65.29999995231628
+        },
+        {
+          "board": "sphere4",
+          "phase": "middle",
+          "elapsedMs": 16.700000047683716
+        },
+        {
+          "board": "sphere4",
+          "phase": "late",
+          "elapsedMs": 11.299999952316284
+        },
+        {
+          "board": "sphere5",
+          "phase": "opening",
+          "elapsedMs": 98.29999995231628
+        },
+        {
+          "board": "sphere5",
+          "phase": "middle",
+          "elapsedMs": 39.90000009536743
+        },
+        {
+          "board": "sphere5",
+          "phase": "late",
+          "elapsedMs": 38.700000047683716
+        },
+        {
+          "board": "torus7",
+          "phase": "opening",
+          "elapsedMs": 24.300000071525574
+        },
+        {
+          "board": "torus7",
+          "phase": "middle",
+          "elapsedMs": 27.5
+        },
+        {
+          "board": "torus7",
+          "phase": "late",
+          "elapsedMs": 5
+        },
+        {
+          "board": "torus9",
+          "phase": "opening",
+          "elapsedMs": 32.60000002384186
+        },
+        {
+          "board": "torus9",
+          "phase": "middle",
+          "elapsedMs": 17.699999928474426
+        },
+        {
+          "board": "torus9",
+          "phase": "late",
+          "elapsedMs": 18.200000047683716
+        },
+        {
+          "board": "torus11",
+          "phase": "opening",
+          "elapsedMs": 45.5
+        },
+        {
+          "board": "torus11",
+          "phase": "middle",
+          "elapsedMs": 36.89999997615814
+        },
+        {
+          "board": "torus11",
+          "phase": "late",
+          "elapsedMs": 25.200000047683716
+        }
+      ]
+    }
+  }
+}

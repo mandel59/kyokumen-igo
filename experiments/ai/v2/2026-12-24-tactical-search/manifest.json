@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "v2/2026-12-24-tactical-search",
+  "architecture": "v2",
+  "title": "連の呼吸点と手番に応じた探索・盤別の採用判定",
+  "source": {
+    "baseCommit": "a6151bb61f72e4ef8a759ec2646be6566d6a3edb",
+    "patch": "data/source.patch"
+  },
+  "variants": [
+    "baseline",
+    "ordering",
+    "ordering-and-evaluation",
+    "adaptive",
+    "v2-tactical-20261224"
+  ],
+  "plan": {
+    "path": "plan.json",
+    "sha256": "a43b98cd6212cb696f044b3c4f997282e7384f5358e4d8712361db2f34959135"
+  },
+  "result": {
+    "path": "data/boards-adaptive.json",
+    "release": "data/release-adaptive.json"
+  },
+  "artifacts": [
+    {
+      "path": "data/adaptive.patch",
+      "sha256": "4d011649a4af445be296ef2b7a66ec2ec3bf8fedf90d4514fe3a775a8c512ab7"
+    },
+    {
+      "path": "data/board-plan.json",
+      "sha256": "7b5f8c40e54d64ae805e12a4a18c2f6e8cbf5c35c0436b1dd13c9723d6c0421a"
+    },
+    {
+      "path": "data/boards-adaptive.json",
+      "sha256": "99c70af21b37ec3df10c1dc885a3f25b1dce7198ce78fed28812900ceb0393b1"
+    },
+    {
+      "path": "data/browser.json",
+      "sha256": "6a33aa1d834411d31a63dac5ca6d542850d7f140a1928848649743ec67c24dd4"
+    },
+    {
+      "path": "data/confirmation-ordering-and-evaluation.json",
+      "sha256": "2e48632e6443ba0b16e36456ad4a7333dfd0f1b091a5e527ca8e49ee59b210a1"
+    },
+    {
+      "path": "data/development-ordering-and-evaluation.json",
+      "sha256": "4c89099f266bc17a36952c9f45b89918a0873c855d3edfaf7cd5e5f68ddb5e6a"
+    },
+    {
+      "path": "data/development-ordering.json",
+      "sha256": "51cd19db944c130fb1b0a39336558eeb1babe66393cbe94ae52558e2e99eab33"
+    },
+    {
+      "path": "data/match.mjs",
+      "sha256": "4953261a677b0a3ae4c3bff953a0933b2e1766da4a620feef6f7ed16ea2e6da7"
+    },
+    {
+      "path": "data/native.json",
+      "sha256": "1e2a7c4643c8bb86ae72e7890b44641bd9868e7ab437e2760c50b19c4de42b96"
+    },
+    {
+      "path": "data/ordering-and-evaluation.patch",
+      "sha256": "caeb466ed6b6c04479c810079866694dd52047a1b319f3c860951f7c9337e4d4"
+    },
+    {
+      "path": "data/ordering.patch",
+      "sha256": "6c0e1e1b3f899e31442368b6efd0da915c415874e9cf446fdfe3d86a19dd1929"
+    },
+    {
+      "path": "data/reference.rs",
+      "sha256": "7bd5c6643e8862684b171392a5ca52ed4bcd1a9a3f095d0a1f0132f2bc199eb6"
+    },
+    {
+      "path": "data/release-adaptive.json",
+      "sha256": "e767427dfa7baf7ae756106fbcee20eae32b711a4c4343c181799340e6dfbb3b"
+    },
+    {
+      "path": "data/source.patch",
+      "sha256": "f062604634e1179a2cef757782b779ddab83a85389fe2ba0630a3a5584d5389a"
+    },
+    {
+      "path": "data/speed-after.json",
+      "sha256": "00c7210033ff20cfc4fd9a301c1f1a32da9c3f71ec9b7e69bdc830fefee7bdd7"
+    },
+    {
+      "path": "data/speed-before.json",
+      "sha256": "1e3d4eedeb672ea930d19f7570ccc49c5ef4cd98d6c7e3dba8b7f8059f420aa1"
+    }
+  ]
+}

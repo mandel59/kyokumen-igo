@@ -1,0 +1,112 @@
+diff --git a/tools/ai-tuner/src/search.rs b/tools/ai-tuner/src/search.rs
+index d621fba..393663d 100644
+--- a/tools/ai-tuner/src/search.rs
++++ b/tools/ai-tuner/src/search.rs
+@@ -1,5 +1,4 @@
+ // Kyokugo AI v2: selective alpha-beta search on the graph board. No learned model.
+-// This evaluator is experimental; strength must be measured against the shipped greedy AI.
+ use crate::board::{Game, Scratch};
+ use crate::rng::Rng;
+ use crate::endgame;
+@@ -57,7 +56,9 @@ fn black_value(game: &Game, scratch: &mut Scratch, params: &Params) -> f64 {
+     for i in 0..n {
+         if game.board[i]==0 {
+             let f=influence[i] as f64;
+-            value+=influence_weight*f/(f.abs()+softness);
++            value+=influence_weight*if n<=56 {
++                f*f.abs()/(f*f+softness*softness)
++            } else {f/(f.abs()+softness)};
+         }
+     }
+     let mut seen=vec![false;n];
+@@ -68,34 +69,77 @@ fn black_value(game: &Game, scratch: &mut Scratch, params: &Params) -> f64 {
+         let size=scratch.stones.len() as f64;
+         for &p in &scratch.stones {seen[p]=true;}
+         let color=if stone==1 {1.0}else{-1.0};
+-        value-=color*match liberties {0|1=>atari_per_stone*size+atari_bias,2=>two_liberty_per_stone*size,_=>0.0};
++        // A group in atari with the next move can still extend or capture.
++        // Count the immediate threat less heavily than an actual capture.
++        let danger=match liberties {
++            0|1 if stone==game.turn=>0.45*atari_per_stone*size+0.25*atari_bias,
++            0|1=>atari_per_stone*size+0.5*atari_bias,
++            2=>two_liberty_per_stone*size+0.5,
++            3=>0.1*size,
++            _=>0.0,
++        };
++        value-=color*danger;
+     }
+     value
+ }
+-fn candidates(game:&Game,scratch:&mut Scratch,width:usize,random:Option<&mut Rng>,params:&Params)->Vec<Candidate> {
+-    let [_,_,_,_,_,save_per_stone,save_cap,kill_per_stone,kill_cap,liberty,enemy_adjacent,friend_adjacent,self_atari_penalty]=params.values;
+-    let t=game.topology;let n=t.len();
+-    let mut urgent=vec![0.0;n];let mut seen=vec![false;n];
++#[derive(Clone, Copy, Default)]
++struct Contact {
++    friends: u8,
++    enemies: u8,
++    urgency: f64,
++}
++
++// Count each chain once at each of its liberties. A bend in a single chain
++// is neither a cut nor a connection, even when it touches a point twice.
++fn contacts(game: &Game, scratch: &mut Scratch, params: &Params) -> Vec<Contact> {
++    let [_,_,_,_,_,save_per_stone,save_cap,kill_per_stone,kill_cap,..]=params.values;
++    let t=game.topology;
++    let n=t.len();
++    let mut result=vec![Contact::default();n];
++    let mut seen=vec![false;n];
++    let mut last_chain=vec![n;n];
+     for i in 0..n {
+         if game.board[i]==0||seen[i] {continue;}
+         let liberties=scratch.group(&game.board,&t.neighbors,i);
+-        for &p in &scratch.stones {seen[p]=true;}
+-        if liberties==1 {
+-            let size=scratch.stones.len() as f64;
+-            let last=scratch.stones.iter().flat_map(|&p|t.neighbors[p].iter()).find(|&&q|game.board[q]==0).copied().unwrap();
+-            urgent[last]+=if game.board[i]==game.turn {(size*save_per_stone).min(save_cap)}else{(size*kill_per_stone).min(kill_cap)};
++        let size=scratch.stones.len() as f64;
++        let friend=game.board[i]==game.turn;
++        let urgency=match (liberties,friend) {
++            (1,true)=>3.0+(size*save_per_stone).min(save_cap),
++            (1,false)=>(size*kill_per_stone).min(kill_cap),
++            (2,true)=>1.0+0.5*size.min(6.0),
++            (2,false)=>2.0+0.6*size.min(6.0),
++            _=>0.0,
++        };
++        for &p in &scratch.stones {
++            seen[p]=true;
++            for &q in &t.neighbors[p] {
++                if game.board[q]!=0 || last_chain[q]==i {continue;}
++                last_chain[q]=i;
++                let c=&mut result[q];
++                if friend {c.friends+=1;} else {c.enemies+=1;}
++                c.urgency+=urgency;
++            }
+         }
+     }
++    result
++}
++
++fn candidates(game:&Game,scratch:&mut Scratch,width:usize,random:Option<&mut Rng>,params:&Params)->Vec<Candidate> {
++    let [_,_,_,_,_,_,_,_,_,liberty,enemy_adjacent,friend_adjacent,self_atari_penalty]=params.values;
++    let t=game.topology;
+     let mut random=random;
+     let mut choices=Vec::new();
+-    for i in 0..n {
++    for (i,c) in contacts(game,scratch,params).iter().enumerate() {
+         if game.board[i]!=0 {continue;}
+         let neighbors=&t.neighbors[i];
+         let friends=neighbors.iter().filter(|&&p|game.board[p]==game.turn).count();
+         let enemies=neighbors.iter().filter(|&&p|game.board[p]==3-game.turn).count();
+-        if friends==neighbors.len()&&urgent[i]==0.0 {continue;}
++        if friends==neighbors.len()&&c.friends==1 {continue;}
+         let Some(m)=game.analyze(i,scratch)else{continue};
+-        let mut value=m.captured as f64*12.0+urgent[i]+m.liberties.min(6) as f64*liberty;
++        let small=t.len()<=56;
++        let mut value=m.captured as f64*12.0+c.urgency+m.liberties.min(if small {4}else{6}) as f64*liberty;
++        if small&&c.friends>1 {value+=1.4;}
++        if small&&c.enemies>1 {value+=1.6;}
+         value+=enemies as f64*enemy_adjacent+friends as f64*friend_adjacent;
+         if m.liberties==1&&m.captured==0 {value-=self_atari_penalty;}
+         if let Some(rng)=random.as_deref_mut(){value+=rng.f64()*0.05;}

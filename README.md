@@ -88,7 +88,9 @@ python3 -m http.server --directory dist 8000
 
 一手評価のアーキテクチャを **Kyokugo AI v1**、最大 4 手探索のアーキテクチャを **Kyokugo AI v2** と呼びます。仕様・現在の配信構成は [AI 文書](docs/ai/README.md)、評価結果と保存データは [実験索引](experiments/ai/README.md)、実行方法は [開発ツール](tools/ai-tuner/README.md) にまとめています。
 
-実験版の **Kyokugo AI v3** は小型 GNN とバッチ MCTS を組み合わせ、`?ai=v3` で試せます。WebGPU 推論・初期学習モデル・uv による学習手順は [v3 開発](tools/ai-gnn/README.md) を参照してください。通常対局への採用はまだ行っていません。
+標準の v2 では、球面とトーラスで深さ 4 を選ぶと、アタリになる一手前から攻めと守りを読みます。[曲面6盤の比較](experiments/ai/v2/2026-12-24-tactical-search/README.md)で旧版に762勝390敗でした。平面と深さ 1〜3 は従来の設定です。
+
+実験版の **Kyokugo AI v3** は小型 GNN とバッチ MCTS を組み合わせ、「アプリ情報」→「AI」または `?ai=v3` で試せます。トーラス9路と平面9路は[独立対局で選んだ共通モデル](experiments/ai/v3/2026-12-24-grid9-strength/README.md)を使います。WebGPU 推論・初期学習モデル・uv による学習手順は [v3 開発](tools/ai-gnn/README.md) を参照してください。
 
 ### WASM 実装
 

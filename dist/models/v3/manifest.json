@@ -66,6 +66,12 @@
       "prefix": "data/results/models/plane/candidate/",
       "sha256": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c",
       "weightsSha256": "f5949a68a5690c652840132deab71888f94790965bfb8898fcf0aad09aaa96bf"
+    },
+    "grid9": {
+      "archive": "experiments/ai/v3/2026-11-28-unified-board-student",
+      "prefix": "data/results/student/",
+      "sha256": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+      "weightsSha256": "9c7b0c0315f41d4b2c6c6681afac22808beeb00af97473da6dfdb3f2ad0d69a9"
     }
   },
   "acceptance": {
@@ -122,7 +128,15 @@
     "plane11": {
       "manifest": "plane-next/manifest.json",
       "sha256": "96e63a4d463e1b4dc9ce6bc94ad7284e2b56713b50ea9e33d5a694faefe39b0c"
+    },
+    "torus9": {
+      "manifest": "torus9/manifest.json",
+      "sha256": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830"
+    },
+    "plane9": {
+      "manifest": "plane9/manifest.json",
+      "sha256": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830"
     }
   },
-  "weightPack": "pack-f6dac439ce20ec75/index.json"
+  "weightPack": "pack-61e6cb2eb094837b/index.json"
 }

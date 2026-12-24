@@ -61,6 +61,5 @@
     "compactSha256": "5af9762344db7ead6c0cbae1b9589d32315261f3a8f5cadf56efbe0abf6754ac",
     "sha256": "0dcc7628644b41e22b0d57cb6a49f279b87ace8e2903f5ad12872b8ae74a916b",
     "kind": "plane"
-  },
-  "weightPack": "../pack-f6dac439ce20ec75/index.json"
+  }
 }

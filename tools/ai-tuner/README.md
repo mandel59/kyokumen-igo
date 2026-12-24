@@ -51,7 +51,7 @@ rustc --edition 2021 -C opt-level=3 -C lto=fat -C codegen-units=1 -A dead_code t
 
 robust は一手評価の v1 も相手に含め、候補順位を固定して静的評価の 5 係数を調整します。tune は初期の 13 係数の探索方式です。比較相手への過適合を含む結果は [v2 調整実験](../../experiments/ai/v2/2026-10-21-tuning/README.md) に記録しています。SEARCH_THREADS 環境変数で並列数を指定できます。
 
-search-study.rs は v2-original を固定して深さを比較する履歴実験用ランナーです。現行の配信構成の評価には search-tune の deployed を使います。
+search-study.rs は v2-original を固定して深さを比較する履歴実験用ランナーです。search-tune の deployed は 2026年10月の構成を再現します。現行の配信構成は [v2 の戦術探索の比較手順](../../experiments/ai/v2/2026-12-24-tactical-search/README.md)で配信用 WASM を直接評価できます。
 
 ## 再集計と採用判定
 

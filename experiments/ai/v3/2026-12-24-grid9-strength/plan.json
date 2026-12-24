@@ -1,0 +1,18 @@
+{
+  "base": "a6151bb61f72e4ef8a759ec2646be6566d6a3edb",
+  "student": "experiments/ai/v3/2026-11-28-unified-board-student/data/results",
+  "hash": "883663a6cb731b879ab1668a6332a733248b6688239153e45f33871ca7a81830",
+  "opponents": {
+    "torus9": "b0d6a8fc3b984a0337b3e65f8b65f6a9325d6e63592448f377e0a2920760e5af",
+    "plane9": "df7de3ab83ce3ea0253b55de3c4515c2641bf6e780123f76513c40de69b03fff"
+  },
+  "selection": "Only boards with a score above 55% in the earlier unified study. Test strength separately, without requiring fewer model files.",
+  "stage": "grid9-strength-20261224",
+  "gateSeed": 1625798723,
+  "bootstrapSeed": 42589013,
+  "pairs": 192,
+  "visits": 64,
+  "komi": 6.5,
+  "conditions": "Use all-board-continuation assessment, 4 random legal moves, swapped colours, 20 x points ply cap, no early stopping.",
+  "accept": "Per board require all games complete, paired bootstrap 95% lower bound above 0.50 and one-sided exact sign test for sweeps p <= 0.025."
+}
